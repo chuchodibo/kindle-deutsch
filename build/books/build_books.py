@@ -235,6 +235,47 @@ def extract_books():
                 "chapters": sm_chs,
             })
 
+    # 6. Marcus Aurelius — Selbstbetrachtungen (Meditations, B2)
+    med_path = TEXTS_DIR / "selbstbetrachtungen.txt"
+    if med_path.exists():
+        med_raw = strip_gutenberg(med_path.read_text(encoding="utf-8"))
+        med_books = [
+            ("Erstes Buch", "Quyển 1 — Lòng biết ơn: Marcus Aurelius ghi lại những đức tính ông học được từ ông nội, cha mẹ, thầy cô và các triết gia Khắc kỷ."),
+            ("Zweites Buch", "Quyển 2 — Viết bên sông Gran: suy ngẫm về bổn phận mỗi sáng thức dậy, sự ngắn ngủi của đời người và cách giữ tâm trí bất động."),
+            ("Drittes Buch", "Quyển 3 — Viết tại Carnuntum: tập trung vào hiện tại, đừng để tâm trí lang thang vào những chuyện phù phiếm."),
+            ("Viertes Buch", "Quyển 4 — Thành trì nội tâm: tìm sự bình an ngay bên trong chính mình, chấp nhận quy luật biến đổi của tự nhiên."),
+            ("Fünftes Buch", "Quyển 5 — Bổn phận con người: vượt qua sự lười biếng buổi sáng, sống hòa hợp với lý trí và cộng đồng."),
+            ("Sechstes Buch", "Quyển 6 — Lý trí và công bằng: phân tích sự vật đúng bản chất để không bị ảo tưởng hay phán xét chi phối."),
+            ("Siebentes Buch", "Quyển 7 — Dũng cảm và tự chủ: đối diện với nghịch cảnh, giữ lòng nhân ái ngay cả khi người khác cư xử sai trái."),
+            ("Achtes Buch", "Quyển 8 — Tự do đích thực: nhận rõ điều gì nằm trong tầm kiểm soát của ta và điều gì không."),
+            ("Neuntes Buch", "Quyển 9 — Cộng đồng và thời gian: mọi con người sinh ra để hỗ trợ nhau; đừng lo âu về tương lai."),
+            ("Zehntes Buch", "Quyển 10 — Hòa hợp với vũ trụ: đón nhận mọi biến cố như một phần tất yếu của tự nhiên."),
+            ("Elftes Buch", "Quyển 11 — Tính nhất quán của tâm hồn: chín phương thuốc Khắc kỷ chống lại cơn giận dữ."),
+            ("Zwölftes Buch", "Quyển 12 — Khép lại hành trình: nhìn đời từ trên cao, sống ngay thẳng từng ngày như thể đó là ngày cuối cùng."),
+        ]
+        m_pos = []
+        for h, intro in med_books:
+            m = re.search(rf"^\s*{re.escape(h)}\s*$", med_raw, re.M)
+            if m:
+                m_pos.append((m.start(), m.end(), h, intro))
+        m_pos.sort()
+        med_chs = []
+        for i, (st, en, h, intro) in enumerate(m_pos):
+            nxt = m_pos[i + 1][0] if i + 1 < len(m_pos) else len(med_raw)
+            paras = split_paragraphs(med_raw[en:nxt])
+            if paras:
+                med_chs.append({"title": h, "intro_vi": intro, "paragraphs": paras})
+        if med_chs:
+            books.append({
+                "filename": "06_B2_Marc_Aurel_Selbstbetrachtungen.epub",
+                "title": "Selbstbetrachtungen — Meditations (B2)",
+                "author": "Marcus Aurelius (Marc Aurel)",
+                "level": "B2",
+                "threshold": 2800,
+                "bio_vi": "Marcus Aurelius (121–180 SCN) là Hoàng đế La Mã và là đại diện tiêu biểu của triết học Khắc kỷ (Stoizismus). 'Selbstbetrachtungen' (Suy tưởng / Meditations) gồm 12 quyển nhật ký ngắn gọn, súc tích — rất hợp đọc mỗi ngày 3–5 đoạn trên Kindle để luyện tiếng Đức B2 cùng tư duy sâu sắc.",
+                "chapters": med_chs,
+            })
+
     return books
 
 
@@ -512,11 +553,15 @@ def write_book_epub(book, nlp, by_lp, by_l):
 
 
 def main():
+    import sys
+    filt = sys.argv[1].lower() if len(sys.argv) > 1 else None
     print("Loading spaCy de_core_news_md and lexicon...", flush=True)
     nlp = spacy.load("de_core_news_md", disable=["ner"])
     by_lp, by_l = load_lexicon()
     books = extract_books()
     for b in books:
+        if filt and filt not in b["filename"].lower():
+            continue
         write_book_epub(b, nlp, by_lp, by_l)
     print("All books built!", flush=True)
 

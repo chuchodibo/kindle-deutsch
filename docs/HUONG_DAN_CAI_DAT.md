@@ -20,12 +20,13 @@ Hệ thống **Kindle-Deutsch** được thiết kế riêng cho **Kindle 10th G
    - Tự động tra kho từ vựng tối ưu bộ nhớ (binary search trực tiếp trên đĩa, gần như 0 MB RAM) và tạo file **EPUB3 có chú thích popup Việt–Anh** + bảng **Wortschatz** cuối mỗi bài, lưu vào `/mnt/us/documents/Deutsch/3_Zeitung/YYYY-MM-DD_Zeitung.epub`.
    - Kèm thêm cấu hình **News Downloader** (`koreader/news/feed_config.lua`) với các nguồn RSS tiếng Đức đã kiểm thử sẵn.
 
-3. **5 Tiểu thuyết kinh điển tiếng Đức có chú thích NLP (A2 → B2)** (`documents/Deutsch/1_Bücher/`):
+3. **6 Tác phẩm kinh điển tiếng Đức có chú thích NLP (A2 → B2)** (`documents/Deutsch/1_Bücher/`):
    - `01_A2_Grimm_Maerchen.epub` — 8 truyện cổ tích chọn lọc của anh em nhà Grimm
    - `02_A2-B1_Hebel_Kalendergeschichten.epub` — 6 truyện ngắn hóm hỉnh kinh điển (*Kannitverstan, Unverhofftes Wiedersehen...*)
    - `03_B1_Storm_Immensee.epub` — Theodor Storm, *Immensee*
    - `04_B1-B2_Kafka_Die_Verwandlung.epub` — Franz Kafka, *Die Verwandlung* (Hóa thân)
    - `05_B2_Hoffmann_Der_Sandmann.epub` — E.T.A. Hoffmann, *Der Sandmann*
+   - `06_B2_Marc_Aurel_Selbstbetrachtungen.epub` — Marcus Aurelius, *Selbstbetrachtungen* (Meditations — 12 quyển Suy tưởng Khắc kỷ)
    - Mỗi chương đều có: giới thiệu tiếng Việt, **Wortschatz trước khi đọc**, **popup chú thích từ vựng & ngữ pháp tiếng Việt** (Präteritum bất quy tắc, Konjunktiv I/II, động từ tách được, mệnh đề phụ Nebensatz), bảng **Wortschatz** và hộp **Grammatik im Kapitel** cuối chương.
 
 4. **Bộ 3 sách Ngữ pháp & Lộ trình A2 → B2 bằng tiếng Việt** (`documents/Deutsch/2_Grammatik/`):
