@@ -5,15 +5,16 @@ local DataStorage = require("datastorage")
 local Dispatcher = require("dispatcher")
 local InfoMessage = require("ui/widget/infomessage")
 local NetworkMgr = require("ui/network/manager")
-local ReaderUI = require("apps/reader/readerui")
 local UIManager = require("ui/uimanager")
 local WidgetContainer = require("ui/widget/container/widgetcontainer")
 local lfs = require("libs/libkoreader-lfs")
 local logger = require("logger")
 local _ = require("gettext")
 
-local plugin_dir = debug.getinfo(1, "S").source:match("@(.*/)")
-package.path = plugin_dir .. "?.lua;" .. package.path
+local plugin_dir = (debug.getinfo(1, "S").source or ""):match("@?(.*/)")
+if plugin_dir then
+    package.path = plugin_dir .. "?.lua;" .. package.path
+end
 
 local Lexicon = require("lexicon")
 local Sources = require("sources")
@@ -176,7 +177,8 @@ function DeutschLernen:downloadToday()
         return
     end
 
-    local lex_path = plugin_dir .. "data/gloss_compact.tsv"
+    local base_dir = self.path and (self.path .. "/") or plugin_dir or "/mnt/us/koreader/plugins/deutschlernen.koplugin/"
+    local lex_path = base_dir .. "data/gloss_compact.tsv"
     local lex = Lexicon.open(lex_path)
 
     local dir = self:getOutputDir()
@@ -203,6 +205,7 @@ function DeutschLernen:downloadToday()
         ok_text = _("Đọc ngay"),
         cancel_text = _("Để sau"),
         ok_callback = function()
+            local ReaderUI = require("apps/reader/readerui")
             ReaderUI:showReader(out_path)
         end,
     })
@@ -235,6 +238,7 @@ function DeutschLernen:addToMainMenu(menu_items)
                 callback = function()
                     local latest = self:getLatestFile()
                     if latest then
+                        local ReaderUI = require("apps/reader/readerui")
                         ReaderUI:showReader(latest)
                     else
                         UIManager:show(InfoMessage:new{
