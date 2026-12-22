@@ -1,0 +1,1751 @@
+# Croatian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid " - p. %1/%2"
+msgstr " - str. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" sažetak knjige, strukturiran u posebne odjeljke poput Likova, Lokacija, Tema, Pojmova i koncepata, Vremenske crte i Ponovnog uranjanja."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Možda će vas zanimati ove teme:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - odaberite radnju"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 rukovatelj ne podržava testiranje veze"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Prevedi' kao bilješka"
+
+msgid "(No response)"
+msgstr "(Nema odgovora)"
+
+msgid "(empty response body)"
+msgstr "(prazno tijelo odgovora)"
+
+msgid "(none)"
+msgstr "(nijedno)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Dodati ovaj gumb u izbornik oznaka?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Datoteka AI bilješki:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API zauzet</b>\n"
+"Pokušaji %1/%2 ... Ponovni pokušaj za (%d s)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API pogreška</b>\n"
+"%1\n"
+"\n"
+"<b>Pružatelj:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Pokušajte s drugim pružateljem u dijaloškom okviru postavki."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API je vratio pogrešku</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API nije vratio nikakav upotrebljiv odgovor</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Analiza konteksta knjige za Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Postavite pitanje o ovoj knjizi:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Nije moguće pristupiti zadanoj mapi za zapise: %1</b>\n"
+"Koristi se izvorna lokacija."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detalj:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Preuzimanje ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Grana/oznaka: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Pogreška:</b> Nijedna kartica nije primljena"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Pogreška:</b> Nije primljen odgovor"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Dohvaćanje modela...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Instaliranje %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Odgovor modela:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Još nije postavljen nijedan pružatelj.</b>\n"
+"Dodajte pružatelja u Postavkama ili configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametri</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Zaključivanje (bez konačnog odgovora)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Rezoniranje:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Zahtjev</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Odgovor</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Testiranje veze...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Nepoznata vrsta značajke:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Dostupna je nova verzija dodatka %1 (%2). Molimo ažurirajte!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Vrlo kratak sažetak knjige bez spojlera do trenutnog napretka čitanja."
+
+msgid "AI Assistant"
+msgstr "AI asistent"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI asistent: Neuspješna provjera ažuriranja: %1"
+
+msgid "AI Dictionary"
+msgstr "AI rječnik"
+
+msgid "AI Language: "
+msgstr "Jezik AI-ja: "
+
+msgid "AI Note Name"
+msgstr "Naziv AI bilješke"
+
+msgid "AI Notes"
+msgstr "AI bilješke"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI bilješke (dnevnik AI razgovora)"
+
+msgid "AI Notes Folder"
+msgstr "Mapa AI bilješki"
+
+msgid "AI Notes Folder: %1"
+msgstr "Mapa AI bilješki: %1"
+
+msgid "AI Notes Settings"
+msgstr "Postavke AI bilješki"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Putanja mape AI bilješki:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI bilješke su vaš dnevnik razgovora: odgovori AI-ja i brze bilješke dodaju se u njih. Možete stvoriti više AI bilješki kako biste organizirali svoje zapise."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Putanja AI bilješki nije direktorij: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Spremanje AI bilješki nije uspjelo. Nastavljam..."
+
+msgid "AI Notes: %1"
+msgstr "AI bilješke: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI sažetak bit će omogućen sljedeći put kada se otvori dugo nečitana knjiga."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI sažeci"
+
+msgid "AI Response Language"
+msgstr "Jezik AI odgovora"
+
+msgid "AI Response Language Setting"
+msgstr "Postavka jezika AI odgovora"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI X-Ray pojma"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedija"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI odgovara"
+
+msgid "AI note name cannot be empty."
+msgstr "Naziv AI bilješke ne može biti prazan."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Naziv AI bilješke ne može sadržavati '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Naziv AI bilješke ne može sadržavati razdjelnike putanje."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Naziv AI bilješke ne može završavati razmakom ili točkom."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Naziv AI bilješke sadrži znakove koje datotečni sustav ne podržava."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Naziv AI bilješke rezerviran je u datotečnom sustavu."
+
+msgid "AI note name must be text."
+msgstr "Naziv AI bilješke mora biti tekst."
+
+msgid "AI note path is not a file: %1"
+msgstr "Putanja AI bilješke nije datoteka: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Putanja AI bilješke nije dostupna."
+
+msgid "API Key"
+msgstr "API ključ"
+
+msgid "API error: %1"
+msgstr "Pogreška API-ja: %1"
+
+msgid "API key is required for %1."
+msgstr "API ključ je potreban za %1."
+
+msgid "API key is required."
+msgstr "API ključ je obvezan."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API ključ ne smije sadržavati razmake ni prijelome retka za %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API ključ ne smije sadržavati razmake ni prijelome retka."
+
+msgid "About the Author"
+msgstr "O autoru"
+
+msgid "Actionable Takeaways"
+msgstr "Primjenjivi zaključci"
+
+msgid "Active: %1"
+msgstr "Aktivna: %1"
+
+msgid "Add"
+msgstr "Dodaj"
+
+msgid "Add %1"
+msgstr "Dodaj %1"
+
+msgid "Add %1 Provider"
+msgstr "Dodaj %1 pružatelja usluga"
+
+msgid "Add Book Metadata as Context"
+msgstr "Dodaj metapodatke knjige kao kontekst"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Dodaj tekst obližnjih stranica kao kontekst"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Dodajte pružatelje usluga iz glavnog izbornika:\n"
+"%1 -> AI Assistant -> Postavke -> Provider API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Dodano <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Dodano u sastavljač vokabulara"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Dodaje svaku riječ koju potražite u rječniku u Sastavljač vokabulara čim se rezultat pojavi."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Analiza vaših istaknutih dijelova, bilješki i sadržaja AI bilješki iz knjige."
+
+msgid "Annotate"
+msgstr "Anotiraj"
+
+msgid "Annotation added successfully"
+msgstr "Anotacija je uspješno dodana"
+
+msgid "Answer"
+msgstr "Odgovor"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Jeste li sigurni da želite očistiti postavke dodatka pomoćnika?\n"
+"Time se dodatak pomoćnika vraća u stanje od prve instalacije.\n"
+"\n"
+"configuration.lua je siguran, brišu se samo postavke."
+
+msgid "Ask"
+msgstr "Pitaj"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Postavi novo pitanje"
+
+msgid "Ask a Question"
+msgstr "Postavi pitanje"
+
+msgid "Ask a general question"
+msgstr "Postavi općenito pitanje"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Postavi pitanje o označenom tekstu"
+
+msgid "Ask anything about this book..."
+msgstr "Pitajte bilo što o ovoj knjizi..."
+
+msgid "Ask anything..."
+msgstr "Pitajte bilo što..."
+
+msgid "Ask the AI a question"
+msgstr "Postavite pitanje AI-ju"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Zamoli AI da prepozna naslov i autora otvorene knjige iz njezina uvodnog teksta."
+
+msgid "Assistant settings are not available."
+msgstr "Postavke asistenta nisu dostupne."
+
+msgid "Attach Prior Text"
+msgstr "Priloži prethodni tekst"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Prilaže odgovor kao bilješku knjige trenutačnom označavanju, a zatim zatvara ovaj prozor"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Auto"
+msgstr "Auto"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Automatski dodaj riječ u Sastavljač vokabulara"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Automatski sažetak pri otvaranju dugo nečitanih knjiga"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Automatsko spremanje razgovora u AI bilješke"
+
+msgid "Base URL"
+msgstr "Osnovni URL"
+
+msgid "Base URL is required for %1."
+msgstr "Osnovni URL je potreban za %1."
+
+msgid "Base URL is required."
+msgstr "Osnovni URL je obvezan."
+
+msgid "Base URL must not contain spaces."
+msgstr "Osnovni URL ne smije sadržavati razmake."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Osnovni URL mora počinjati s http:// ili https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Osnovni URL, npr. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Analiza knjige"
+
+msgid "Book Info (AI)"
+msgstr "Informacije o knjizi (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Informacije o knjizi"
+
+msgid "Book Insights"
+msgstr "Uvidi o knjizi"
+
+msgid "Book Summary & Recs"
+msgstr "Sažetak knjige i preporuke"
+
+msgid "Book metadata updated."
+msgstr "Metapodaci knjige ažurirani."
+
+msgid "Both Question and Answer are required."
+msgstr "Potrebni su i pitanje i odgovor."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Grana/Oznaka \"%1\" nije pronađena."
+
+msgid "Browse Models"
+msgstr "Pregledaj modele"
+
+msgid "Browse available models from the current provider"
+msgstr "Pregledaj dostupne modele trenutnog pružatelja usluga"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Ugrađena pretraga koristi nativni alat za pretragu pružatelja usluga:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Odustani"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kartica %1\n"
+"Pitanje: %2\n"
+"Odgovor: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Likovi"
+
+msgid "Checking for updates..."
+msgstr "Provjera ažuriranja..."
+
+msgid "Choose Definition Sections"
+msgstr "Odaberite odjeljke definicije"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Odaberite u koju AI bilješku se spremaju vaše bilješke."
+
+msgid "Clear"
+msgstr "Očisti"
+
+msgid "Close"
+msgstr "Zatvori"
+
+msgid "Composing answer ..."
+msgstr "Sastavljam odgovor ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Sažeto – odgovaraj u kratkim rečenicama"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfiguracija nije pronađena. Najprije postavite configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Konfigurirajte jezik odgovora AI LLM-a. Zadano je jezik sučelja KOReadera."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Konfigurirana mapa AI bilješki nije dostupna: %1"
+
+msgid "Connection test successful."
+msgstr "Test veze uspješan."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Ograničenja konteksta"
+
+msgid "Context Settings"
+msgstr "Postavke konteksta"
+
+msgid "Contextual Connections"
+msgstr "Kontekstualne poveznice"
+
+msgid "Contextual Notes"
+msgstr "Kontekstualne bilješke"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Kontekstualne bilješke / promišljanja"
+
+msgid "Continue"
+msgstr "Nastavi"
+
+msgid "Contradictions / Open Questions"
+msgstr "Proturječja / otvorena pitanja"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Razgovor je spremljen u AI bilješke"
+
+msgid "Copied to clipboard."
+msgstr "Kopirano u međuspremnik."
+
+msgid "Copy"
+msgstr "Kopiraj"
+
+msgid "Copy to Clipboard"
+msgstr "Kopiraj u međuspremnik"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Ključni argumenti"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Ključna ideja"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Nije bilo moguće odabrati jedinstveno ime datoteke za izvoz kartica."
+
+msgid "Could not close AI note file."
+msgstr "Nije bilo moguće zatvoriti datoteku AI bilješke."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Nije bilo moguće stvoriti mapu AI bilješki: %1"
+
+msgid "Could not create AI note."
+msgstr "Nije bilo moguće stvoriti AI bilješku."
+
+msgid "Could not create AI note: %1"
+msgstr "Nije bilo moguće stvoriti AI bilješku: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Nije bilo moguće stvoriti TSV datoteku: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Nije bilo moguće izvući tekst iz ove knjige."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Nije bilo moguće dovršiti pisanje TSV datoteke: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Nije bilo moguće izlistati mapu AI bilješki: %1"
+
+msgid "Could not open AI note file."
+msgstr "Nije bilo moguće otvoriti datoteku AI bilješke."
+
+msgid "Could not parse the identification result."
+msgstr "Nije bilo moguće obraditi rezultat prepoznavanja."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Nije bilo moguće spremiti u odabranu AI bilješku.\n"
+"Spremljeno u: %1"
+
+msgid "Could not select AI note."
+msgstr "Nije bilo moguće odabrati AI bilješku."
+
+msgid "Could not write AI note file."
+msgstr "Nije bilo moguće zapisati datoteku AI bilješke."
+
+msgid "Create"
+msgstr "Stvori"
+
+msgid "Create an AI note."
+msgstr "Stvori AI bilješku."
+
+msgid "Cultural Significance"
+msgstr "Kulturni značaj"
+
+msgid "Current Chapter Only"
+msgstr "Samo trenutno poglavlje"
+
+msgid "Current version:"
+msgstr "Trenutačna verzija:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Prilagođeno"
+
+msgid "Custom Prompt"
+msgstr "Prilagođeni upit"
+
+msgid "Custom Prompts"
+msgstr "Prilagođeni upiti"
+
+msgid "Default"
+msgstr "Zadano"
+
+msgid "Delete"
+msgstr "Obriši"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Obrisati datoteku?\n"
+"%1\n"
+"Ova se radnja ne može poništiti."
+
+msgid "Delete provider %1?"
+msgstr "Obrisati pružatelja usluga %1?"
+
+msgid "Description: %1"
+msgstr "Opis: %1"
+
+msgid "Development branch:"
+msgstr "Razvojna grana:"
+
+msgid "Device"
+msgstr "Uređaj"
+
+msgid "Dictionary"
+msgstr "Rječnik"
+
+msgid "Dictionary Language"
+msgstr "Jezik rječnika"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Gumbi skočnog prozora rječnika"
+
+msgid "Dictionary Settings"
+msgstr "Postavke rječnika"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Rječnik ili prijevod?\n"
+"\n"
+"Ovaj odabir izgleda kao riječ ili kratka fraza.\n"
+"\n"
+"To možete kasnije promijeniti u Postavke > Ostale postavke > Pametno pretraživanje rječnika za 'Prevedi'."
+
+msgid "Display name"
+msgstr "Naziv za prikaz"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Želite li AI sažetak?\n"
+"Za %1 autora %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Edit %1"
+msgstr "Uredi %1"
+
+msgid "Edit Card %1"
+msgstr "Uredi karticu %1"
+
+msgid "Empty Error"
+msgstr "Prazna greška"
+
+msgid "Enable Stream Response"
+msgstr "Omogući streaming odgovora"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Poboljšajte svoje KOReader iskustvo uz AI"
+
+msgid "Enter Model ID"
+msgstr "Unesi ID modela"
+
+msgid "Enter a question before proceeding."
+msgstr "Unesite pitanje prije nastavka."
+
+msgid "Enter a question to ask the AI."
+msgstr "Unesite pitanje za AI."
+
+msgid "Enter a word to look up..."
+msgstr "Unesite riječ za pretragu..."
+
+msgid "Enter text to search for"
+msgstr "Unesite tekst za pretraživanje"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Razdoblje i pozadina"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Ispravak pogrešaka (ako je primjenjivo)"
+
+msgid "Error Message"
+msgstr "Poruka o pogrešci"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Bitne činjenice i zaključci"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Evolucija i povezanosti"
+
+msgid "Example"
+msgstr "Primjer"
+
+msgid "Explain"
+msgstr "Objasni"
+
+msgid "Export to AnkiDroid"
+msgstr "Izvezi u AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Dohvaćanje modela nije uspjelo."
+
+msgid "Failed to save provider."
+msgstr "Spremanje pružatelja nije uspjelo."
+
+msgid "Failed to save search tool."
+msgstr "Spremanje alata za pretraživanje nije uspjelo."
+
+msgid "Failed to start subprocess for request"
+msgstr "Pokretanje podprocesa za zahtjev nije uspjelo."
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Datoteka ne postoji.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filter: \"%1\""
+
+msgid "Find"
+msgstr "Nađi"
+
+msgid "Find first"
+msgstr "Nađi prvo"
+
+msgid "Find next"
+msgstr "Nađi sljedeće"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Kartici %1 nedostaje pitanje ili odgovor."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Kartica %1 nije valjana kartica s pitanjem i odgovorom."
+
+msgid "Flashcards"
+msgstr "Kartice"
+
+msgid "Flashcards exported to %1"
+msgstr "Kartice izvezene u %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Za detalje posjetite wiki stranicu 'Configuration' na GitHubu."
+
+msgid "Full - full definitions"
+msgstr "Potpuno – potpune definicije"
+
+msgid "Fun Analogy"
+msgstr "Zabavna analogija"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Opći razgovor"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Općenito <b>NE</b> odaberite više od jednog - odaberite parametar koji odgovara vašem modelu i platformi. Pogrešan parametar može uzrokovati API pogreške. \n"
+"\n"
+"Odabrana vrijednost nadjačava additional_parameters konfiguracije. Ako odabrane opcije dijele isti ključ, koristi se samo posljednja u popisu."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Generiraj sažete kartice s pitanjima i odgovorima iz dostavljenog teksta."
+
+msgid "Genre"
+msgstr "Žanr"
+
+msgid "Grammar"
+msgstr "Gramatika"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Handler %1 nije dostupan za pružatelja: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Handler nije pronađen za: %1. Provjerite svoju configuration.lua datoteku."
+
+msgid "Highlight & Note Analysis"
+msgstr "Analiza oznaka i bilješki"
+
+msgid "Highlight functionality not available"
+msgstr "Funkcija isticanja nije dostupna"
+
+msgid "Highlighted text:"
+msgstr "Označeni tekst:"
+
+msgid "Historical Context"
+msgstr "Povijesni kontekst"
+
+msgid "Historical and Cultural Context"
+msgstr "Povijesni i kulturni kontekst"
+
+msgid "Identify (AI)"
+msgstr "Prepoznaj (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Prepoznaj ovu knjigu"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Poboljšava točnost odgovora rezultatima s weba u stvarnom vremenu. \n"
+"Napomena: Primjenjuju se veća potrošnja tokena i dodatni troškovi API-ja."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Zaključi naslov i autora otvorene knjige iz njezina uvodnog teksta i spremi ih kao prilagođene metapodatke."
+
+msgid "Integrated Summary"
+msgstr "Integrirani sažetak"
+
+msgid "Invalid AI note entry."
+msgstr "Nevažeći unos AI bilješke."
+
+msgid "Invalid AI note filename."
+msgstr "Neispravan naziv datoteke AI bilješke."
+
+msgid "Justify"
+msgstr "Obostrano"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Neka odgovori rječnika budu kratki: najviše jedna ili dvije rečenice po odjeljku."
+
+msgid "Key Points"
+msgstr "Ključne točke"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Ključni zaključci"
+
+msgid "Large Streaming Window"
+msgstr "Veliki prozor za streaming"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Pročitano prije %1 sat."
+msgstr[1] "Pročitano prije %1 sata."
+msgstr[2] "Pročitano prije %1 sati."
+
+msgid "Latest version:"
+msgstr "Najnovija verzija:"
+
+msgid "Leave blank to use: %1"
+msgstr "Ostavite prazno za korištenje: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Ostavite ova polja praznima za korištenje jezika sučelja: %1"
+
+msgid "Left to Right"
+msgstr "Slijeva nadesno"
+
+msgid "Locations"
+msgstr "Lokacije"
+
+msgid "Look Up"
+msgstr "Potraži"
+
+msgid "Main Themes"
+msgstr "Glavne teme"
+
+msgid "Markdown Engine"
+msgstr "Markdown pogon"
+
+msgid "Meaning & Usage"
+msgstr "Značenje i upotreba"
+
+msgid "Metadata could not be saved."
+msgstr "Metapodatke nije bilo moguće spremiti."
+
+msgid "Minimalist Mode"
+msgstr "Minimalistički način"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Model Built-In"
+msgstr "Ugrađeno u model"
+
+msgid "Model reset: %1"
+msgstr "Model resetiran: %1"
+
+msgid "Model: %1"
+msgstr "Model: %1"
+
+msgid "Models"
+msgstr "Modeli"
+
+msgid "Models: %1"
+msgstr "Modeli: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modeli: %1 (poklopljeno)"
+
+msgid "Multiple AI Notes"
+msgstr "Više AI bilješki"
+
+msgid "Narrative element in focus:"
+msgstr "Narativni element u fokusu:"
+
+msgid "New AI Note"
+msgstr "Nova AI bilješka"
+
+msgid "New AI Note..."
+msgstr "Nova AI bilješka..."
+
+msgid "No"
+msgstr "Ne"
+
+msgid "No AI Notes folder is set."
+msgstr "Nije postavljena mapa za AI bilješke."
+
+msgid "No AI notes yet"
+msgstr "Još nema AI bilješki"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Nema konfiguriranog aktivnog pružatelja usluge. Dodajte ga u Postavkama."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Nije dostupna osnovna mapa za AI bilješke."
+
+msgid "No book is open."
+msgstr "Nijedna knjiga nije otvorena."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Nijedna knjiga nije otvorena. Pritisnite i držite knjigu u upravitelju datoteka i odaberite Informacije o knjizi (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Nema više kartica. Zatvorite ovaj pregled."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Nisu dostupni zajednički parametri za rukovatelja %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Nije dostupna nijedna mapa za izvoz kartica."
+
+msgid "No highlight to annotate"
+msgstr "Nema označenog teksta za bilježenje"
+
+msgid "No models available."
+msgstr "Nema dostupnih modela."
+
+msgid "No models matching \"%1\"."
+msgstr "Nema modela koji odgovaraju \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Nije dostupna putanja za zadanu AI bilješku."
+
+msgid "No response received."
+msgstr "Nije primljen odgovor."
+
+msgid "No text left to annotate"
+msgstr "Nema više teksta za anotiranje"
+
+msgid "No text selected"
+msgstr "Nije odabran nikakav tekst"
+
+msgid "No text to annotate"
+msgstr "Nema teksta za anotiranje"
+
+msgid "No valid custom prompt found"
+msgstr "Nije pronađen važeći prilagođeni upit"
+
+msgid "No word to add"
+msgstr "Nema riječi za dodavanje"
+
+msgid "None"
+msgstr "Ništa"
+
+msgid "Not found."
+msgstr "Nije pronađeno."
+
+msgid "OK"
+msgstr "U redu"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA ažuriranje uspješno.\n"
+" Potrebno je ponovno pokretanje."
+
+msgid "OTA Update"
+msgstr "OTA ažuriranje"
+
+msgid "OTA update canceled."
+msgstr "OTA ažuriranje otkazano."
+
+msgid "OTA update failed: %1"
+msgstr "OTA ažuriranje nije uspjelo: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA ažuriranje nije uspjelo: neispravan unos %1. Upotrijebite granu, oznaku, korisnik/repo ili korisnik/repo@grana."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Samo ugrađena radnja 'Prevedi' (ona koju zamjenjuje \"Koristi AI asistenta za 'Prevedi'\") slijedi ovaj prekidač: njezin se rezultat sprema kao bilješka novog označavanja za odabir i prikazuje u malom plutajućem sloju iznad njega, umjesto u prozoru s rezultatom. Vlastiti gumbi za prevođenje u Asistentu uvijek otvaraju prozor s rezultatom. Ako spremanje ne uspije, prozor s rezultatom otvara se kao inače."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Koriste ga samo promptovi koji imaju uključen kontekst knjige (prema zadanim postavkama: Objasni, Povijesni kontekst, Sažmi, Ključne točke i ELI5). Kada je omogućeno, tekst označene stranice i susjednih stranica šalje se AI-u kao pozadinska referenca. Zahtijeva odabir teksta i povećava potrošnju tokena."
+
+msgid "Open"
+msgstr "Otvori"
+
+msgid "Open conflict or mystery:"
+msgstr "Otvoreni sukob ili misterij:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-kompatibilni Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Ostale postavke"
+
+msgid "Outstanding questions:"
+msgstr "Otvorena pitanja:"
+
+msgid "Page"
+msgstr "Stranica"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Vrste riječi i glagolska vremena"
+
+msgid "Pick one via Browse Models"
+msgstr "Odaberite jedan putem Pregleda modela"
+
+msgid "Platform"
+msgstr "Platforma"
+
+msgid "Please enter a note before saving."
+msgstr "Unesite bilješku prije spremanja."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Otvorite ovu knjigu i počnite čitati prije nego što zatražite rekapitulaciju."
+
+msgid "Plot Summary"
+msgstr "Sažetak radnje"
+
+msgid "Plugin is not configured."
+msgstr "Dodatak nije konfiguriran."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Dodaje metapodatke knjige (naslov, autora i trenutačni položaj čitanja, uključujući poglavlje) na početak promptova koji imaju uključen kontekst knjige. Ponašanje za pojedini prompt može se nadjačati pomoću use_book_context u konfiguracijskoj datoteci."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Unaprijed postavljen popis odjeljaka AI rječnika."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Prevladavajuće emocionalno stanje/ton:"
+
+msgid "Pronunciation"
+msgstr "Izgovor"
+
+msgid "Protagonist's current objective:"
+msgstr "Trenutačni cilj protagonista:"
+
+msgid "Protocol: %1"
+msgstr "Protokol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Pružatelj %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Pružatelj %1 NIJE KONFIGURIRAN"
+
+msgid "Provider API"
+msgstr "API pružatelja"
+
+msgid "Provider Name"
+msgstr "Naziv pružatelja usluge"
+
+msgid "Provider data not initialized."
+msgstr "Podaci pružatelja nisu inicijalizirani."
+
+msgid "Provider name is required."
+msgstr "Naziv pružatelja je obvezan."
+
+msgid "Provider not found."
+msgstr "Pružatelj nije pronađen."
+
+msgid "Provider record must be a table."
+msgstr "Zapis pružatelja mora biti tablica."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Postavke pružatelja nisu pronađene za: %1. Provjerite svoju configuration.lua datoteku."
+
+msgid "Providers and Models"
+msgstr "Pružatelji usluga i modeli"
+
+msgid "Publication Date"
+msgstr "Datum objave"
+
+msgid "Publisher"
+msgstr "Izdavač"
+
+msgid "Purge"
+msgstr "Očisti"
+
+msgid "Purge Settings"
+msgstr "Očisti postavke"
+
+msgid "Question"
+msgstr "Pitanje"
+
+msgid "Quick Note"
+msgstr "Brza bilješka"
+
+msgid "Quick note saved successfully"
+msgstr "Brza bilješka uspješno spremljena."
+
+msgid "Re-immersion"
+msgstr "Ponovno uranjanje"
+
+msgid "Reader settings are not available."
+msgstr "Postavke čitača nisu dostupne."
+
+msgid "Reading progress"
+msgstr "Napredak čitanja"
+
+msgid "Reasoning Option"
+msgstr "Opcija zaključivanja"
+
+msgid "Reasoning Options - %1"
+msgstr "Opcije zaključivanja - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Sažetak"
+
+msgid "Recap (AI)"
+msgstr "Rekapitulacija (AI)"
+
+msgid "Remove"
+msgstr "Ukloni"
+
+msgid "Remove Card %1?"
+msgstr "Ukloniti karticu %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Ukloniti [%s] iz izbornika oznaka?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Uklonjeno <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Zahtjev je otkazao korisnik."
+
+msgid "Request cancelled by user."
+msgstr "Zahtjev je otkazao korisnik."
+
+msgid "Request failed: %1"
+msgstr "Zahtjev nije uspio: %1"
+
+msgid "Reset"
+msgstr "Resetiraj"
+
+msgid "Reset Assistant Settings"
+msgstr "Resetiraj postavke asistenta"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Resetirati sve postavke assistant.koplugin?\n"
+"\n"
+"Ovo vraća dodatak na tvorničke postavke. Pružatelji, API ključevi i\n"
+"vjerodajnice alata za pretragu dodane putem sučelja postavki bit će uklonjene.\n"
+"Datoteka configuration.lua bit će sačuvana."
+
+msgid "Response Font: %1"
+msgstr "Font odgovora: %1"
+
+msgid "Response Settings"
+msgstr "Postavke odgovora"
+
+msgid "Response Text Font Size"
+msgstr "Veličina fonta teksta odgovora"
+
+msgid "Right to Left"
+msgstr "Zdesna nalijevo"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Uloga i funkcija"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Kratke odabire usmjerava u AI rječnik umjesto u prevoditelj.\n"
+"\n"
+"- Kratkim se smatra: do 5 riječi; za CJK tekst, koji nema\n"
+"  razdjelnike riječi, do 8 znakova.\n"
+"- Kratki odabiri otvaraju AI rječnik; duži se odabiri\n"
+"  prevode kao i obično."
+
+msgid "Runtime"
+msgstr "Runtime"
+
+msgid "Save"
+msgstr "Spremi"
+
+msgid "Save conversation to"
+msgstr "Spremi razgovor u"
+
+msgid "Saved as Annotation"
+msgstr "Spremljeno kao bilješka"
+
+msgid "Saved to: %1"
+msgstr "Spremljeno u: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Sprema razgovor u AI bilješke"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Sprema riječ u sastavljač vokabulara"
+
+msgid "Scroll"
+msgstr "Pomicanje"
+
+msgid "Search"
+msgstr "Pretraži"
+
+msgid "Search Models"
+msgstr "Pretraži modele"
+
+msgid "Search keywords are empty."
+msgstr "Ključne riječi za pretraživanje su prazne."
+
+msgid "Search tool data not initialized."
+msgstr "Podaci alata za pretraživanje nisu inicijalizirani."
+
+msgid "Search tool not found."
+msgstr "Alat za pretraživanje nije pronađen."
+
+msgid "Search tool record must be a table."
+msgstr "Zapis alata za pretraživanje mora biti tablica."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Pretraživanje s %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Odaberi AI bilješku"
+
+msgid "Select a model:"
+msgstr "Odaberi model:"
+
+msgid "Set"
+msgstr "Postavi"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Postaviti metapodatke knjige?\n"
+"Naslov: %1\n"
+"Autor: %2"
+
+msgid "Settings"
+msgstr "Postavke"
+
+msgid "Show Follow-up Questions"
+msgstr "Prikaži dodatna pitanja"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Prikaži istaknuti tekst na vrhu"
+
+msgid "Show Reasoning"
+msgstr "Prikaži rezoniranje"
+
+msgid "Show Reasoning Text"
+msgstr "Prikaži tekst razmišljanja"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Prikaži duboki proces razmišljanja (rezoniranje) iz AI odgovora ako postoji."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Prikaži dodatna pitanja povezana sa sadržajem odgovora."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Prikazuje samo odgovor: bez naslova Korisnik/Asistent, bez prvog reda gumba, bez zaključivanja i bez dodatnih pitanja. Zadržava samo radnje na samom odgovoru (Bilježi, Graditelj rječnika) uz Zatvori. Dok je aktivan, isključuje Tekst zaključivanja i Dodatna pitanja."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Prikazuje tekst na koji se upit odnosio kao zaseban blok na vrhu izmjene, iznad pitanja, kako bi se izvornik mogao usporediti s odgovorom. Mjehurić s pitanjem tada ga prestaje ponavljati."
+
+msgid "Similar Books Recommendations"
+msgstr "Preporuke sličnih knjiga"
+
+msgid "Simplify"
+msgstr "Pojednostavi"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Pametno pretraživanje rječnika za 'Prevedi'"
+
+msgid "Standard - standard definitions"
+msgstr "Standardno – standardne definicije"
+
+msgid "Stop"
+msgstr "Zaustavi"
+
+msgid "Stopped Reason: "
+msgstr "Razlog zaustavljanja: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Automatsko pomicanje streaming teksta"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Stream je završio bez sadržaja i bez poziva alata."
+
+msgid "Stream failed with no error message."
+msgstr "Stream nije uspio bez poruke o pogrešci."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struktura i rečenice"
+
+msgid "Summarize"
+msgstr "Sažmi"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Sažetak na temelju oznaka i bilješki"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Sažetak knjige pomoću vaših istaknutih dijelova i bilješki."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Sažetak knjige, biografija autora, povijesni kontekst i popis preporuka sličnih knjiga s opisima."
+
+msgid "Switch"
+msgstr "Promijeni"
+
+msgid "Synonyms"
+msgstr "Sinonimi"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Ukratko"
+
+msgid "Take Quick Notes"
+msgstr "Zapiši brze bilješke"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Zabilježite brze bilješke koje će se spremiti u vaše AI bilješke."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Dodirnite karticu da biste je uredili ili uklonili."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "X-Ray pojma"
+
+msgid "Terms & Concepts"
+msgstr "Pojmovi i koncepti"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Text Appearance"
+msgstr "Izgled teksta"
+
+msgid "Text Direction: %1"
+msgstr "Smjer teksta: %1"
+
+msgid "Text Size: %1"
+msgstr "Veličina teksta: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Tekst kopiran u međuspremnik"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI odgovor sadržavao je neispravan JSON za kartice za učenje."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI odgovor sadržavao je previše kartica za učenje."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI odgovor nije sadržavao nijednu karticu za učenje."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI odgovor nije sadržavao ispravne podatke o karticama za učenje."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Ugrađena radnja 'Prevedi' spremit će svoj rezultat kao bilješku i prikazati ga u malom sloju."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Handler za %1 nije pronađen. Provjerite da handler postoji u api_handlers direktoriju."
+
+msgid "The model could not identify this book."
+msgstr "Model nije mogao prepoznati ovu knjigu."
+
+msgid "Thinking ..."
+msgstr "Razmišljam ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Tekst ove knjige nije moguće čitati iz upravitelja datotekama. Otvorite knjigu i upotrijebite Identificiraj ovu knjigu."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Ovaj gumb stvara brzu bilješku s označenim tekstom."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Ova datoteka je %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Jeste li sigurni da je želite otvoriti?\n"
+"\n"
+"Otvaranje velikih datoteka može potrajati."
+
+msgid "This is a custom prompt"
+msgstr "Ovo je prilagođeni upit."
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Ovaj prompt služi kao rječnik koji poznaje knjigu za označeni tekst, sve do pojedinačne riječi ili fraze."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Ovaj upit analizira gramatiku označenog teksta, pružajući detaljno objašnjenje njegove strukture i svih gramatičkih pogrešaka."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Ovaj upit analizira vokabular označenog teksta, prepoznaje složene riječi te pruža definicije, sinonime i primjere upotrebe."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Ovaj upit stvara strukturirani sustav za generiranje kontekstualnih definicija riječi ili fraza iz književnosti, analizirajući označeni pojam unutar okolnog teksta kako bi pružio nijansirana objašnjenja koja obuhvaćaju i doslovno značenje i kontekstualnu važnost."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Ovaj upit objašnjava označeni tekst kao da ga objašnjava petogodišnjaku, pojednostavljujući složene koncepte u lako razumljive pojmove."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Ovaj upit detaljno objašnjava označeni tekst, osiguravajući jasnoću i razumijevanje."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Ovaj upit izdvaja i navodi ključne točke iz označenog teksta, osiguravajući jasnoću i organiziranost."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Ovaj upit generira opsežan članak u stilu Wikipedije na temelju označenog teksta, osiguravajući činjeničnu točnost i neutralnost."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Ovaj upit pruža detaljan povijesni kontekst za označeni tekst, objašnjavajući njegov značaj i pozadinu."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Ovaj upit pojednostavljuje označeni tekst kako bi ga bilo lakše razumjeti."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Ovaj upit sažima označeni tekst, obuhvaćajući njegove glavne točke i bitne detalje."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Ovaj upit prevodi označeni tekst na drugi jezik."
+
+msgid "Timeline"
+msgstr "Vremenska crta"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Savjet: unesite korisnik/repo za fork (glavna grana) ili korisnik/repo@grana za određenu granu ili oznaku."
+
+msgid "Title"
+msgstr "Naslov"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Metapodaci o naslovu ili autoru nedostaju ili su nepotpuni pa rezultat AI-ja može biti nepouzdan. Najprije upotrijebite Prepoznaj (AI) da ih postavite."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Za uvoz u AnkiDroid odaberite TSV datoteku na:\n"
+"%1\n"
+"\n"
+"Postavite razdjelnik na Tab, odaberite vrstu bilješke Basic, mapirajte polje 1 na Front i polje 2 na Back, zatim odaberite špil i uvezite. Datoteka nema redak zaglavlja; svaki redak je jedna kartica."
+
+msgid "To-Do / Action Items"
+msgstr "Zadaci / akcijske stavke"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Previše krugova poziva alata; prekidam."
+
+msgid "Tool call did not include id."
+msgstr "Poziv alata nije sadržavao id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Poziv alata nije sadržavao ključne riječi za pretraživanje."
+
+msgid "Translate"
+msgstr "Prevedi"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Prevedi (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Prevodi opis knjige pomoću AI-ja."
+
+msgid "Translation"
+msgstr "Prijevod"
+
+msgid "Type your question here"
+msgstr "Upišite svoje pitanje ovdje"
+
+msgid "Type your question here..."
+msgstr "Upišite svoje pitanje ovdje..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Nepoznat autor"
+
+msgid "Unknown Title"
+msgstr "Nepoznat naslov"
+
+msgid "Unknown error"
+msgstr "Nepoznata pogreška"
+
+msgid "Unknown search tool: %1"
+msgstr "Nepoznat alat za pretraživanje: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Nepodržani API protokol."
+
+msgid "Update"
+msgstr "Ažuriraj"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Upute za upotrebu\n"
+"\n"
+"Odabir:\n"
+"Označite tekst (ili riječ) u knjizi, zatim pritisnite [AI asistent] u skočnom izborniku.\n"
+"\n"
+"Dugi pritisak:\n"
+"- Na gumbu upita: Dodajte u izbornik za označavanje.\n"
+"- Na gumbu izbornika za označavanje za uklanjanje.\n"
+"- Na gumbu Zatvori da se vratite u knjigu u 1 koraku.\n"
+"\n"
+"Vrlo dugi pritisak (preko 3 sekunde):\n"
+"Na jednoj riječi u knjizi za prikaz izbornika za označavanje (umjesto rječnika).\n"
+"\n"
+"Višestruki potez (npr. %1, %2, %3):\n"
+"Na dijaloškom okviru rezultata za zatvaranje (jer je gumb Zatvori predaleko).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Koristi AI asistenta za 'Prijevod'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Koristi tekst knjige za X-Ray i sažetak"
+
+msgid "Use web search"
+msgstr "Koristi web pretragu"
+
+msgid "User:"
+msgstr "Korisnik:"
+
+msgid "Version Info"
+msgstr "Informacije o verziji"
+
+msgid "View"
+msgstr "Prikaži"
+
+msgid "Vocabulary"
+msgstr "Vokabular"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Graditelj rječnika"
+
+msgid "Waiting for the model ..."
+msgstr "Čekam model ..."
+
+msgid "Web Search"
+msgstr "Web pretraga"
+
+msgid "Web Search %1 %2"
+msgstr "Web pretraga %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Što je to"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Kada je omogućeno, značajke Sažetak i X-Ray automatski uključuju tekst knjige do vaše trenutne pozicije čitanja kao kontekst. To utječe samo na značajke na razini knjige, a ne na upite iz izbornika za isticanje, i znatno povećava potrošnju tokena."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Gdje je radnja stala:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Oblik riječi i lema"
+
+msgid "Word Origin"
+msgstr "Podrijetlo riječi"
+
+msgid "Write a question"
+msgstr "Napišite pitanje"
+
+msgid "Write an answer"
+msgstr "Napišite odgovor"
+
+msgid "Write quick notes here"
+msgstr "Ovdje napišite brze bilješke"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Da"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Upravo ste počeli čitati ovu knjigu (manje od 3 % pročitano). Možda je bolje prvo početi čitati. Želite li ipak AI sažetak?"
+
+msgid "Your API key"
+msgstr "Vaš API ključ"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Vaši vlastiti upiti definirani u konfiguracijskoj datoteci"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arhiva nije valjan paket assistant.koplugin"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "grana, oznaka, korisnik/repo ili korisnik/repo@grana"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: pružatelji modela su nevažeći."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "npr. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: nije uspjelo parsiranje vraćenih podataka"
+
+msgid "invalid repository or branch/tag"
+msgstr "neispravan repozitorij ili grana/oznaka"

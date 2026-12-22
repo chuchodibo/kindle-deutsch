@@ -1,0 +1,1750 @@
+# Swedish translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - s. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\"-sammanfattning för en bok, strukturerad i specifika avsnitt som karaktärer, platser, teman, termer och begrepp, tidslinje och återinlevelse."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Du kanske finner dessa ämnen intressanta:"
+
+msgid "%1 - choose an action"
+msgstr "%1 – välj en åtgärd"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1-hanteraren stödjer inte anslutningstestning"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Översätt' som anteckning"
+
+msgid "(No response)"
+msgstr "(Inget svar)"
+
+msgid "(empty response body)"
+msgstr "(tom svarskropp)"
+
+msgid "(none)"
+msgstr "(ingen)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Lägg till den här knappen i markeringsmenyn?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI-anteckningsfil:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API:et är upptaget</b>\n"
+"Försök %1/%2 ... Försöker igen om (%d sek)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API-fel</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Modell:</b> %3\n"
+"\n"
+"Prova en annan provider i inställningsdialogen."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API:et returnerade ett fel</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API:et returnerade inget användbart svar</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Analyserar bokkontext för Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Ställ en fråga om den här boken:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Kan inte komma åt standardmappen för loggar: %1</b>\n"
+"Använder ursprunglig plats."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detalj:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Laddar ner ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Gren/tagg: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Fel:</b> Inga flashcards mottogs"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Fel:</b> Inget svar mottogs"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Hämtar modeller...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Installerar %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Modellens svar:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Ingen leverantör är ännu konfigurerad.</b>\n"
+"Lägg till en leverantör i Inställningar eller configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametrar</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Resonemang (inget slutligt svar)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Resonemang:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Begäran</b> – POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Svar</b> – HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Testar anslutning...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Okänd funktionstyp:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "En ny version av plugin-programmet %1 (%2) finns tillgänglig. Uppdatera!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "En mycket kort, spoilerfri sammanfattning av boken fram till nuvarande läsframsteg."
+
+msgid "AI Assistant"
+msgstr "AI-assistent"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI-assistent: Kunde inte kontrollera uppdateringar: %1"
+
+msgid "AI Dictionary"
+msgstr "AI-ordbok"
+
+msgid "AI Language: "
+msgstr "AI-språk: "
+
+msgid "AI Note Name"
+msgstr "Namn på AI-anteckning"
+
+msgid "AI Notes"
+msgstr "AI-anteckningar"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI-anteckningar (AI-konversationslogg)"
+
+msgid "AI Notes Folder"
+msgstr "Mapp för AI-anteckningar"
+
+msgid "AI Notes Folder: %1"
+msgstr "Mapp för AI-anteckningar: %1"
+
+msgid "AI Notes Settings"
+msgstr "Inställningar för AI-anteckningar"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Sökväg till mappen för AI-anteckningar:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI-anteckningar är din konversationslogg: AI-svar och snabba anteckningar läggs till i den. Du kan skapa flera AI-anteckningar för att organisera dina loggar."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Sökvägen för AI-anteckningar är inte en mapp: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Det gick inte att spara AI-anteckningar. Fortsätter..."
+
+msgid "AI Notes: %1"
+msgstr "AI-anteckningar: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI-återblick aktiveras nästa gång en bok som inte lästs på länge öppnas."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI-återblickar"
+
+msgid "AI Response Language"
+msgstr "AI-svarspråk"
+
+msgid "AI Response Language Setting"
+msgstr "Inställning för AI-svarspråk"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Term X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI svarar"
+
+msgid "AI note name cannot be empty."
+msgstr "Namnet på AI-anteckningen får inte vara tomt."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Namnet på AI-anteckningen får inte innehålla '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Namnet på AI-anteckningen får inte innehålla sökvägsavgränsare."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Namnet på AI-anteckningen får inte sluta med ett mellanslag eller en punkt."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Namnet på AI-anteckningen innehåller tecken som inte stöds av filsystemet."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI-anteckningens namn är reserverat av filsystemet."
+
+msgid "AI note name must be text."
+msgstr "AI-anteckningens namn måste vara text."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI-anteckningens sökväg är inte en fil: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI-anteckningens sökväg är inte tillgänglig."
+
+msgid "API Key"
+msgstr "API-nyckel"
+
+msgid "API error: %1"
+msgstr "API-fel: %1"
+
+msgid "API key is required for %1."
+msgstr "API-nyckel krävs för %1."
+
+msgid "API key is required."
+msgstr "API-nyckel krävs."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API-nyckeln får inte innehålla blanksteg eller radbrytningar för %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API-nyckeln får inte innehålla blanksteg eller radbrytningar."
+
+msgid "About the Author"
+msgstr "Om författaren"
+
+msgid "Actionable Takeaways"
+msgstr "Konkreta slutsatser"
+
+msgid "Active: %1"
+msgstr "Aktiv: %1"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "Add %1"
+msgstr "Lägg till %1"
+
+msgid "Add %1 Provider"
+msgstr "Lägg till %1-leverantör"
+
+msgid "Add Book Metadata as Context"
+msgstr "Lägg till bokmetadata som kontext"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Lägg till text från närliggande sidor som kontext"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Lägg till leverantörer från huvudmenyn:\n"
+"%1 -> AI-assistent -> Inställningar -> Leverantörs-API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Tillagd <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Tillagd i ordförrådsbyggaren"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Lägger till varje ord du slår upp i ordboken i ordförrådsbyggaren så snart resultatet visas."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Analys av dina markeringar, anteckningar och innehållet i AI-anteckningar från boken."
+
+msgid "Annotate"
+msgstr "Anteckna"
+
+msgid "Annotation added successfully"
+msgstr "Anteckningen har lagts till"
+
+msgid "Answer"
+msgstr "Svar"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Är du säker på att du vill rensa inställningarna för assistent-tillägget?\n"
+"Detta återställer assistent-tillägget till samma skick som när du först installerade det.\n"
+"\n"
+"configuration.lua är säkert, endast inställningarna rensas."
+
+msgid "Ask"
+msgstr "Fråga"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Ställ en annan fråga"
+
+msgid "Ask a Question"
+msgstr "Ställ en fråga"
+
+msgid "Ask a general question"
+msgstr "Ställ en allmän fråga"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Ställ en fråga om den markerade texten"
+
+msgid "Ask anything about this book..."
+msgstr "Fråga vad som helst om den här boken..."
+
+msgid "Ask anything..."
+msgstr "Fråga vad som helst..."
+
+msgid "Ask the AI a question"
+msgstr "Ställ en fråga till AI:n"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Be AI:n identifiera den öppna bokens titel och författare utifrån dess inledande text."
+
+msgid "Assistant settings are not available."
+msgstr "Assistentinställningar är inte tillgängliga."
+
+msgid "Attach Prior Text"
+msgstr "Bifoga föregående text"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Bifogar svaret som bokanteckning till den aktuella markeringen och stänger sedan det här fönstret"
+
+msgid "Author"
+msgstr "Författare"
+
+msgid "Auto"
+msgstr "Auto"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Lägg automatiskt till ord i ordförrådsbyggaren"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Automatisk återblick när länge olästa böcker öppnas"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Spara konversationer automatiskt till AI-anteckningar"
+
+msgid "Base URL"
+msgstr "Bas-URL"
+
+msgid "Base URL is required for %1."
+msgstr "Bas-URL krävs för %1."
+
+msgid "Base URL is required."
+msgstr "Bas-URL krävs."
+
+msgid "Base URL must not contain spaces."
+msgstr "Bas-URL får inte innehålla blanksteg."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Bas-URL måste börja med http:// eller https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Bas-URL, t.ex. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Bokanalys"
+
+msgid "Book Info (AI)"
+msgstr "Bokinfo (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Bokinformation"
+
+msgid "Book Insights"
+msgstr "Bokinsikter"
+
+msgid "Book Summary & Recs"
+msgstr "Boksammanfattning och rekommendationer"
+
+msgid "Book metadata updated."
+msgstr "Bokmetadata uppdaterad."
+
+msgid "Both Question and Answer are required."
+msgstr "Både fråga och svar krävs."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Branch/Tag \"%1\" hittades inte."
+
+msgid "Browse Models"
+msgstr "Bläddra bland modeller"
+
+msgid "Browse available models from the current provider"
+msgstr "Bläddra bland tillgängliga modeller från den aktuella leverantören"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Den inbyggda sökningen använder leverantörens inbyggda sökverktyg:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kort %1\n"
+"Fråga: %2\n"
+"Svar: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Karaktärer"
+
+msgid "Checking for updates..."
+msgstr "Söker efter uppdateringar..."
+
+msgid "Choose Definition Sections"
+msgstr "Välj definitionsavsnitt"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Välj vilken AI-anteckning dina anteckningar sparas till."
+
+msgid "Clear"
+msgstr "Rensa"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Composing answer ..."
+msgstr "Sammanställer svar ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Koncis – svara med korta meningar"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfigurationen hittades inte. Vänligen konfigurera configuration.lua först."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Konfigurera svarspråket för AI-LLM:en. Standard är KOReader-gränssnittets språk."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Den konfigurerade mappen för AI-anteckningar är inte tillgänglig: %1"
+
+msgid "Connection test successful."
+msgstr "Anslutningstestet lyckades."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Kontextbegränsningar"
+
+msgid "Context Settings"
+msgstr "Kontextinställningar"
+
+msgid "Contextual Connections"
+msgstr "Kontextuella kopplingar"
+
+msgid "Contextual Notes"
+msgstr "Kontextuella anteckningar"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Kontextuella anteckningar / reflektioner"
+
+msgid "Continue"
+msgstr "Fortsätt"
+
+msgid "Contradictions / Open Questions"
+msgstr "Motsägelser / öppna frågor"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Konversationen har sparats till AI-anteckningar"
+
+msgid "Copied to clipboard."
+msgstr "Kopierat till urklipp."
+
+msgid "Copy"
+msgstr "Kopiera"
+
+msgid "Copy to Clipboard"
+msgstr "Kopiera till urklipp"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Kärnargument"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Kärnidé"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Kunde inte välja ett unikt filnamn för flashcard-exporten."
+
+msgid "Could not close AI note file."
+msgstr "Kunde inte stänga AI-anteckningens fil."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Kunde inte skapa mappen för AI-anteckningar: %1"
+
+msgid "Could not create AI note."
+msgstr "Kunde inte skapa AI-anteckning."
+
+msgid "Could not create AI note: %1"
+msgstr "Kunde inte skapa AI-anteckning: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Kunde inte skapa TSV-filen: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Kunde inte extrahera text från den här boken."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Kunde inte slutföra skrivningen av TSV-filen: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Kunde inte visa innehållet i mappen för AI-anteckningar: %1"
+
+msgid "Could not open AI note file."
+msgstr "Kunde inte öppna AI-anteckningens fil."
+
+msgid "Could not parse the identification result."
+msgstr "Kunde inte tolka identifieringsresultatet."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Kunde inte spara till den valda AI-anteckningen.\n"
+"Sparades i: %1"
+
+msgid "Could not select AI note."
+msgstr "Kunde inte välja AI-anteckning."
+
+msgid "Could not write AI note file."
+msgstr "Kunde inte skriva till AI-anteckningens fil."
+
+msgid "Create"
+msgstr "Skapa"
+
+msgid "Create an AI note."
+msgstr "Skapa en AI-anteckning."
+
+msgid "Cultural Significance"
+msgstr "Kulturell betydelse"
+
+msgid "Current Chapter Only"
+msgstr "Endast aktuellt kapitel"
+
+msgid "Current version:"
+msgstr "Aktuell version:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Anpassad"
+
+msgid "Custom Prompt"
+msgstr "Anpassad prompt"
+
+msgid "Custom Prompts"
+msgstr "Anpassade prompts"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Delete"
+msgstr "Ta bort"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Ta bort fil?\n"
+"%1\n"
+"Den här åtgärden kan inte ångras."
+
+msgid "Delete provider %1?"
+msgstr "Ta bort leverantör %1?"
+
+msgid "Description: %1"
+msgstr "Beskrivning: %1"
+
+msgid "Development branch:"
+msgstr "Utvecklingsgren:"
+
+msgid "Device"
+msgstr "Enhet"
+
+msgid "Dictionary"
+msgstr "Ordbok"
+
+msgid "Dictionary Language"
+msgstr "Ordboksspråk"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Knappar i ordbokspopup"
+
+msgid "Dictionary Settings"
+msgstr "Ordboksinställningar"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Ordbok eller översättning?\n"
+"\n"
+"Det här urvalet ser ut som ett ord eller en kort fras.\n"
+"\n"
+"Du kan ändra detta senare i Inställningar > Andra inställningar > Smart ordboksuppslag för 'Översätt'."
+
+msgid "Display name"
+msgstr "Visningsnamn"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Vill du ha en AI-återblick?\n"
+"För %1 av %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Edit %1"
+msgstr "Redigera %1"
+
+msgid "Edit Card %1"
+msgstr "Redigera kort %1"
+
+msgid "Empty Error"
+msgstr "Tomt fel"
+
+msgid "Enable Stream Response"
+msgstr "Aktivera strömmande svar"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Förbättra din KOReader-upplevelse med AI"
+
+msgid "Enter Model ID"
+msgstr "Ange modell-ID"
+
+msgid "Enter a question before proceeding."
+msgstr "Ange en fråga innan du fortsätter."
+
+msgid "Enter a question to ask the AI."
+msgstr "Ange en fråga att ställa till AI:n."
+
+msgid "Enter a word to look up..."
+msgstr "Ange ett ord att slå upp..."
+
+msgid "Enter text to search for"
+msgstr "Ange text att söka efter"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Epok och bakgrund"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Felkorrigering (om tillämpligt)"
+
+msgid "Error Message"
+msgstr "Felmeddelande"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Väsentliga fakta och slutsatser"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Utveckling och kopplingar"
+
+msgid "Example"
+msgstr "Exempel"
+
+msgid "Explain"
+msgstr "Förklara"
+
+msgid "Export to AnkiDroid"
+msgstr "Exportera till AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Det gick inte att hämta modeller"
+
+msgid "Failed to save provider."
+msgstr "Det gick inte att spara leverantören."
+
+msgid "Failed to save search tool."
+msgstr "Det gick inte att spara sökverktyget."
+
+msgid "Failed to start subprocess for request"
+msgstr "Det gick inte att starta underprocessen för begäran"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Filen finns inte.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filter: \"%1\""
+
+msgid "Find"
+msgstr "Sök"
+
+msgid "Find first"
+msgstr "Sök första"
+
+msgid "Find next"
+msgstr "Sök nästa"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Flashcard %1 saknar en fråga eller ett svar."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Flashcard %1 är inte ett giltigt fråge- och svarskort."
+
+msgid "Flashcards"
+msgstr "Flashcards"
+
+msgid "Flashcards exported to %1"
+msgstr "Flashcards exporterade till %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "För detaljer, besök wikisidan 'Configuration' på GitHub."
+
+msgid "Full - full definitions"
+msgstr "Fullständig – fullständiga definitioner"
+
+msgid "Fun Analogy"
+msgstr "Rolig analogi"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Allmän konversation"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Välj i allmänhet <b>INTE</b> mer än en - välj en parameter som matchar din modell och plattform. En felaktig parameter kan orsaka API-fel. \n"
+"\n"
+"Valt värde åsidosätter additional_parameters i konfigurationen. Om valda alternativ delar samma nyckel används endast det sista i listan."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Generera koncisa fråge- och svarsflashcards från den angivna texten."
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Grammar"
+msgstr "Grammatik"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Hanterare %1 är inte tillgänglig för provider: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Hanterare hittades inte för: %1. Kontrollera din configuration.lua-fil."
+
+msgid "Highlight & Note Analysis"
+msgstr "Analys av markeringar och anteckningar"
+
+msgid "Highlight functionality not available"
+msgstr "Markeringsfunktionen är inte tillgänglig"
+
+msgid "Highlighted text:"
+msgstr "Markerad text:"
+
+msgid "Historical Context"
+msgstr "Historisk kontext"
+
+msgid "Historical and Cultural Context"
+msgstr "Historisk och kulturell kontext"
+
+msgid "Identify (AI)"
+msgstr "Identifiera (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identifiera den här boken"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Förbättrar svarsnoggrannheten med realtidsresultat från webben. \n"
+"Obs: Högre tokenanvändning och extra API-avgifter tillkommer."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Härled den öppna bokens titel och författare från dess inledande text och spara dem som anpassad metadata."
+
+msgid "Integrated Summary"
+msgstr "Integrerad sammanfattning"
+
+msgid "Invalid AI note entry."
+msgstr "Ogiltig AI-anteckningspost."
+
+msgid "Invalid AI note filename."
+msgstr "Ogiltigt filnamn för AI-anteckning."
+
+msgid "Justify"
+msgstr "Marginaljustera"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Håll ordbokens svar korta: högst en eller två meningar per avsnitt."
+
+msgid "Key Points"
+msgstr "Nyckelpunkter"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Viktiga slutsatser"
+
+msgid "Large Streaming Window"
+msgstr "Stort strömmande fönster"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Senast läst för en timme sedan."
+msgstr[1] "Senast läst för %1 timmar sedan."
+
+msgid "Latest version:"
+msgstr "Senaste version:"
+
+msgid "Leave blank to use: %1"
+msgstr "Lämna tomt för att använda: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Lämna dessa fält tomma för att använda gränssnittsspråket: %1"
+
+msgid "Left to Right"
+msgstr "Vänster till höger"
+
+msgid "Locations"
+msgstr "Platser"
+
+msgid "Look Up"
+msgstr "Slå upp"
+
+msgid "Main Themes"
+msgstr "Huvudteman"
+
+msgid "Markdown Engine"
+msgstr "Markdown-motor"
+
+msgid "Meaning & Usage"
+msgstr "Betydelse och användning"
+
+msgid "Metadata could not be saved."
+msgstr "Metadata kunde inte sparas."
+
+msgid "Minimalist Mode"
+msgstr "Minimalistiskt läge"
+
+msgid "Model"
+msgstr "Modell"
+
+msgid "Model Built-In"
+msgstr "Inbyggd modell"
+
+msgid "Model reset: %1"
+msgstr "Modell återställd: %1"
+
+msgid "Model: %1"
+msgstr "Modell: %1"
+
+msgid "Models"
+msgstr "Modeller"
+
+msgid "Models: %1"
+msgstr "Modeller: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modeller: %1 (matchade)"
+
+msgid "Multiple AI Notes"
+msgstr "Flera AI-anteckningar"
+
+msgid "Narrative element in focus:"
+msgstr "Berättarelement i fokus:"
+
+msgid "New AI Note"
+msgstr "Ny AI-anteckning"
+
+msgid "New AI Note..."
+msgstr "Ny AI-anteckning..."
+
+msgid "No"
+msgstr "Nej"
+
+msgid "No AI Notes folder is set."
+msgstr "Ingen mapp för AI-anteckningar har angetts."
+
+msgid "No AI notes yet"
+msgstr "Inga AI-anteckningar ännu"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Ingen aktiv leverantör har konfigurerats. Lägg till en i Inställningar."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Ingen basmapp är tillgänglig för AI-anteckningar."
+
+msgid "No book is open."
+msgstr "Ingen bok är öppen."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Ingen bok är öppen. Håll in en bok i filhanteraren och välj Bokinfo (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Inga kort återstår. Stäng förhandsgranskningen."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Inga gemensamma parametrar är tillgängliga för hanteraren %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Ingen mapp är tillgänglig för flashcard-exporten."
+
+msgid "No highlight to annotate"
+msgstr "Ingen markering att anteckna"
+
+msgid "No models available."
+msgstr "Inga modeller tillgängliga."
+
+msgid "No models matching \"%1\"."
+msgstr "Inga modeller matchar \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Det finns ingen sökväg tillgänglig för standard-AI-anteckningen."
+
+msgid "No response received."
+msgstr "Inget svar mottogs."
+
+msgid "No text left to annotate"
+msgstr "Ingen text kvar att anteckna"
+
+msgid "No text selected"
+msgstr "Ingen text markerad"
+
+msgid "No text to annotate"
+msgstr "Ingen text att anteckna"
+
+msgid "No valid custom prompt found"
+msgstr "Ingen giltig anpassad prompt hittades"
+
+msgid "No word to add"
+msgstr "Inget ord att lägga till"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Not found."
+msgstr "Hittades inte."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA-UPPDATERING OK.\n"
+" Omstart krävs."
+
+msgid "OTA Update"
+msgstr "OTA-uppdatering"
+
+msgid "OTA update canceled."
+msgstr "OTA-uppdateringen avbröts."
+
+msgid "OTA update failed: %1"
+msgstr "OTA-uppdateringen misslyckades: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA-uppdateringen misslyckades: ogiltig indata %1. Använd en gren, tagg, användare/repo eller användare/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Endast den inbyggda åtgärden 'Översätt' (den som ersätts av \"Använd AI-assistenten för 'Översätt'\") följer den här inställningen: resultatet sparas som anteckning till en ny markering för urvalet och visas i ett litet flytande överlägg ovanför den, i stället för i resultatfönstret. Assistentens egna Översätt-knappar öppnar alltid resultatfönstret. När sparandet misslyckas öppnas resultatfönstret som vanligt."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Används endast av prompter som har valt att använda bokkontext (som standard: Förklara, Historisk kontext, Sammanfatta, Nyckelpunkter och ELI5). När detta är aktiverat skickas texten på den markerade sidan och intilliggande sidor till AI:n som bakgrundsreferens. Kräver en textmarkering och ökar tokenanvändningen."
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Open conflict or mystery:"
+msgstr "Öppen konflikt eller gåta:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-kompatibelt Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Andra inställningar"
+
+msgid "Outstanding questions:"
+msgstr "Utestående frågor:"
+
+msgid "Page"
+msgstr "Sida"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Ordklasser och tempus"
+
+msgid "Pick one via Browse Models"
+msgstr "Välj en via Bläddra bland modeller"
+
+msgid "Platform"
+msgstr "Plattform"
+
+msgid "Please enter a note before saving."
+msgstr "Ange en anteckning innan du sparar."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Öppna den här boken och börja läsa innan du begär en återblick."
+
+msgid "Plot Summary"
+msgstr "Handlingssammanfattning"
+
+msgid "Plugin is not configured."
+msgstr "Plugin är inte konfigurerat."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Lägger till bokens metadata (titel, författare och aktuell läsplats inkl. kapitel) före prompter som har valt att använda bokkontext (som standard: Förklara, Historisk kontext, Sammanfatta, Nyckelpunkter och ELI5). Beteendet för enskilda prompter kan åsidosättas med use_book_context i konfigurationsfilen."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Förvald lista över AI-ordbokens avsnitt."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Rådande känsloläge/ton:"
+
+msgid "Pronunciation"
+msgstr "Uttal"
+
+msgid "Protagonist's current objective:"
+msgstr "Huvudpersonens aktuella mål:"
+
+msgid "Protocol: %1"
+msgstr "Protokoll: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Leverantör %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Leverantör %1 INTE KONFIGURERAD"
+
+msgid "Provider API"
+msgstr "Provider-API"
+
+msgid "Provider Name"
+msgstr "Leverantörsnamn"
+
+msgid "Provider data not initialized."
+msgstr "Providerdata har inte initierats."
+
+msgid "Provider name is required."
+msgstr "Providernamn krävs."
+
+msgid "Provider not found."
+msgstr "Providern hittades inte."
+
+msgid "Provider record must be a table."
+msgstr "Providerposten måste vara en tabell."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Providerinställningar hittades inte för: %1. Kontrollera din configuration.lua-fil."
+
+msgid "Providers and Models"
+msgstr "Leverantörer och modeller"
+
+msgid "Publication Date"
+msgstr "Utgivningsdatum"
+
+msgid "Publisher"
+msgstr "Förlag"
+
+msgid "Purge"
+msgstr "Rensa"
+
+msgid "Purge Settings"
+msgstr "Rensa inställningar"
+
+msgid "Question"
+msgstr "Fråga"
+
+msgid "Quick Note"
+msgstr "Snabbanteckning"
+
+msgid "Quick note saved successfully"
+msgstr "Snabbanteckningen sparades."
+
+msgid "Re-immersion"
+msgstr "Återinlevelse"
+
+msgid "Reader settings are not available."
+msgstr "Läsarinställningarna är inte tillgängliga."
+
+msgid "Reading progress"
+msgstr "Läsprogress"
+
+msgid "Reasoning Option"
+msgstr "Resoneringsalternativ"
+
+msgid "Reasoning Options - %1"
+msgstr "Resoneringsalternativ – %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Återblick"
+
+msgid "Recap (AI)"
+msgstr "Återblick (AI)"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Remove Card %1?"
+msgstr "Ta bort kort %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Ta bort [%s] från markeringsmenyn?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Borttagen <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Begäran avbröts av användaren."
+
+msgid "Request cancelled by user."
+msgstr "Begäran avbröts av användaren."
+
+msgid "Request failed: %1"
+msgstr "Begäran misslyckades: %1"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Reset Assistant Settings"
+msgstr "Återställ assistentinställningar"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Återställ alla inställningar för assistant.koplugin?\n"
+"\n"
+"Detta återställer plugin-programmet till fabriksinställningarna. Leverantörer, API-nycklar och\n"
+"inloggningsuppgifter för sökverktyg som lagts till via inställningsgränssnittet tas bort.\n"
+"Filen configuration.lua behålls."
+
+msgid "Response Font: %1"
+msgstr "Teckensnitt för svar: %1"
+
+msgid "Response Settings"
+msgstr "Svarsinställningar"
+
+msgid "Response Text Font Size"
+msgstr "Svarstextens textstorlek"
+
+msgid "Right to Left"
+msgstr "Höger till vänster"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Roll och funktion"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Skicka korta urval till AI-ordboken i stället för översättaren.\n"
+"\n"
+"- Räknas som kort: upp till 5 ord; för CJK-text, som inte har några\n"
+"  ordavgränsare, upp till 8 tecken.\n"
+"- Korta urval öppnar AI-ordboken; längre urval översätts\n"
+"  som vanligt."
+
+msgid "Runtime"
+msgstr "Körtid"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Save conversation to"
+msgstr "Spara konversation till"
+
+msgid "Saved as Annotation"
+msgstr "Sparad som anteckning"
+
+msgid "Saved to: %1"
+msgstr "Sparat till: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Sparar konversationen i AI-anteckningar"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Sparar ordet i ordförrådsbyggaren"
+
+msgid "Scroll"
+msgstr "Rulla"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Search Models"
+msgstr "Sök modeller"
+
+msgid "Search keywords are empty."
+msgstr "Söknyckelorden är tomma."
+
+msgid "Search tool data not initialized."
+msgstr "Sökverktygsdata är inte initierad."
+
+msgid "Search tool not found."
+msgstr "Sökverktyget hittades inte."
+
+msgid "Search tool record must be a table."
+msgstr "Sökverktygsposten måste vara en tabell."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Söker med %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Välj AI-anteckning"
+
+msgid "Select a model:"
+msgstr "Välj en modell:"
+
+msgid "Set"
+msgstr "Ange"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Ange bokmetadata?\n"
+"Titel: %1\n"
+"Författare: %2"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Show Follow-up Questions"
+msgstr "Visa följdfrågor"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Visa markerad text högst upp"
+
+msgid "Show Reasoning"
+msgstr "Visa resonemang"
+
+msgid "Show Reasoning Text"
+msgstr "Visa resonemangstext"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Visa den djupa tankeprocessen (resonemanget) från AI-svaret om det finns."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Visa följdfrågor relaterade till svarets innehåll."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Visar bara svaret: inga rubriker för Användare/Assistent, ingen första knapprad, inget resonemang och inga uppföljningsfrågor. Behåller endast åtgärderna på själva svaret (Anteckna, Ordförråd) intill Stäng. Stänger av Resonemangstext och Uppföljningsfrågor medan läget är aktivt."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Visar texten som en prompt riktades mot som ett eget block högst upp i turen, ovanför frågan, så att originalet kan jämföras med svaret. Frågebubblan slutar då att upprepa den."
+
+msgid "Similar Books Recommendations"
+msgstr "Rekommendationer av liknande böcker"
+
+msgid "Simplify"
+msgstr "Förenkla"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Smart ordboksuppslag för 'Översätt'"
+
+msgid "Standard - standard definitions"
+msgstr "Standard – standarddefinitioner"
+
+msgid "Stop"
+msgstr "Stoppa"
+
+msgid "Stopped Reason: "
+msgstr "Stopporsak: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Automatisk rullning av strömmande text"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Strömningen avslutades utan innehåll och utan verktygsanrop."
+
+msgid "Stream failed with no error message."
+msgstr "Strömningen misslyckades utan felmeddelande."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struktur och satser"
+
+msgid "Summarize"
+msgstr "Sammanfatta"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Sammanfattning med hjälp av markeringar och anteckningar"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Sammanfattning av boken med hjälp av dina markeringar och anteckningar."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Sammanfattning av boken, författarbiografi, historisk kontext och en lista med rekommendationer på liknande böcker med beskrivningar."
+
+msgid "Switch"
+msgstr "Byt"
+
+msgid "Synonyms"
+msgstr "Synonymer"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Ta snabba anteckningar"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Ta snabba anteckningar som sparas i dina AI-anteckningar."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Tryck på ett kort för att redigera eller ta bort det."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Term X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Termer och begrepp"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Text Appearance"
+msgstr "Textutseende"
+
+msgid "Text Direction: %1"
+msgstr "Textriktning: %1"
+
+msgid "Text Size: %1"
+msgstr "Textstorlek: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Texten har kopierats till urklipp"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI-svaret innehöll ogiltig JSON för flashkort."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI-svaret innehöll för många flashkort."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI-svaret innehöll inga flashkort."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI-svaret innehöll inte några giltiga flashkortsdata."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Den inbyggda åtgärden 'Översätt' sparar sitt resultat som en anteckning och visar det i ett litet överlägg."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Hanteraren för %1 hittades inte. Se till att hanteraren finns i api_handlers-katalogen."
+
+msgid "The model could not identify this book."
+msgstr "Modellen kunde inte identifiera den här boken."
+
+msgid "Thinking ..."
+msgstr "Tänker ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Den här bokens text kan inte läsas från filhanteraren. Öppna boken och använd Identifiera den här boken."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Den här knappen skapar en snabbanteckning med markerad text."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Den här filen är %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Är du säker på att du vill öppna den?\n"
+"\n"
+"Att öppna stora filer kan ta en stund."
+
+msgid "This is a custom prompt"
+msgstr "Det här är en anpassad prompt"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Denna prompt fungerar som en bokmedveten ordbok för den markerade texten, ända ned till ett ord eller en fras."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Den här prompten analyserar grammatiken i den markerade texten och ger en detaljerad förklaring av dess struktur och eventuella grammatiska fel."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Den här prompten analyserar ordförrådet i den markerade texten, identifierar svåra ord och ger definitioner, synonymer och användningsexempel."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Den här prompten skapar ett strukturerat system för att generera kontextmedvetna definitioner av ord eller fraser från litteratur genom att analysera det markerade ordet i dess omgivande text för att ge nyanserade förklaringar som fångar både bokstavlig betydelse och kontextuell betydelse."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Den här prompten förklarar den markerade texten som för en femåring och förenklar komplexa begrepp till lättförståeliga termer."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Den här prompten förklarar den markerade texten i detalj och säkerställer tydlighet och förståelse."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Den här prompten extraherar och listar nyckelpunkterna från den markerade texten, vilket säkerställer tydlighet och struktur."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Den här prompten genererar en omfattande Wikipedia-liknande artikel baserad på den markerade texten, vilket säkerställer faktamässig noggrannhet och neutralitet."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Den här prompten ger en detaljerad historisk kontext för den markerade texten och förklarar dess betydelse och bakgrund."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Den här prompten förenklar den markerade texten för att göra den lättare att förstå."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Den här prompten sammanfattar den markerade texten och fångar dess huvudpunkter och väsentliga detaljer."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Den här prompten översätter den markerade texten till ett annat språk."
+
+msgid "Timeline"
+msgstr "Tidslinje"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Tips: ange användare/repo för en fork (huvudgrenen) eller användare/repo@branch för en specifik gren eller tagg."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Metadata för titel eller författare saknas eller är ofullständig, så AI-resultatet kan vara opålitligt. Använd Identifiera (AI) för att ange den först."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"För att importera i AnkiDroid, välj TSV-filen på:\n"
+"%1\n"
+"\n"
+"Ställ in avgränsaren på Tab, välj nottypen Basic, mappa fält 1 till Front och fält 2 till Back och välj sedan en kortlek och importera. Filen har ingen rubrikrad; varje rad är ett kort."
+
+msgid "To-Do / Action Items"
+msgstr "Att göra / åtgärdspunkter"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "För många omgångar av verktygsanrop; avbryter."
+
+msgid "Tool call did not include id."
+msgstr "Verktygsanropet innehöll inget id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Verktygsanropet innehöll inga söknyckelord."
+
+msgid "Translate"
+msgstr "Översätt"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Översätt (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Översätter bokens beskrivning med AI."
+
+msgid "Translation"
+msgstr "Översättning"
+
+msgid "Type your question here"
+msgstr "Skriv din fråga här"
+
+msgid "Type your question here..."
+msgstr "Skriv din fråga här..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Okänd författare"
+
+msgid "Unknown Title"
+msgstr "Okänd titel"
+
+msgid "Unknown error"
+msgstr "Okänt fel"
+
+msgid "Unknown search tool: %1"
+msgstr "Okänt sökverktyg: %1"
+
+msgid "Unsupported API protocol."
+msgstr "API-protokollet stöds inte."
+
+msgid "Update"
+msgstr "Uppdatera"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Användningstips\n"
+"\n"
+"Markera:\n"
+"Markera text (eller ett ord) i boken och tryck sedan på [AI-assistent] i den meny som dyker upp.\n"
+"\n"
+"Lång tryckning:\n"
+"- På en promptknapp: Lägg till i markeringsmenyn.\n"
+"- På en knapp i markeringsmenyn för att ta bort den.\n"
+"- På Stäng-knappen för att gå tillbaka till boken i ett steg.\n"
+"\n"
+"Mycket lång tryckning (över 3 sekunder):\n"
+"På ett enskilt ord i boken för att visa markeringsmenyn (istället för ordboken).\n"
+"\n"
+"Multi-svep (t.ex. %1, %2, %3):\n"
+"På resultatdialogen för att stänga (eftersom Stäng-knappen är svår att nå).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Använd AI-assistenten för 'Översätt'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Använd boktext för X-Ray och återblick"
+
+msgid "Use web search"
+msgstr "Använd webbsökning"
+
+msgid "User:"
+msgstr "Användare:"
+
+msgid "Version Info"
+msgstr "Versionsinfo"
+
+msgid "View"
+msgstr "Visa"
+
+msgid "Vocabulary"
+msgstr "Ordförråd"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Ordförråd"
+
+msgid "Waiting for the model ..."
+msgstr "Väntar på modellen ..."
+
+msgid "Web Search"
+msgstr "Webbsökning"
+
+msgid "Web Search %1 %2"
+msgstr "Webbsökning %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Vad det är"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "När detta är aktiverat inkluderar funktionerna Återblick och X-Ray automatiskt boktexten fram till din nuvarande läsplats som kontext. Detta påverkar endast funktioner på boknivå, inte prompterna i markeringsmenyn, och ökar tokenanvändningen avsevärt."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Var handlingen stannade:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Ordform & lemma"
+
+msgid "Word Origin"
+msgstr "Ordets ursprung"
+
+msgid "Write a question"
+msgstr "Skriv en fråga"
+
+msgid "Write an answer"
+msgstr "Skriv ett svar"
+
+msgid "Write quick notes here"
+msgstr "Skriv snabba anteckningar här"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Du har precis börjat med den här boken (mindre än 3 % läst). Det är kanske bättre att börja läsa först. Vill du fortfarande ha en AI-recap?"
+
+msgid "Your API key"
+msgstr "Din API-nyckel"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Dina egna prompts definierade i konfigurationsfilen"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arkivet är inte ett giltigt assistant.koplugin-paket"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "gren, tagg, användare/repo eller användare/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: modellleverantörer är ogiltiga."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "t.ex. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: det gick inte att tolka returnerad data"
+
+msgid "invalid repository or branch/tag"
+msgstr "ogiltigt förråd eller gren/tagg"

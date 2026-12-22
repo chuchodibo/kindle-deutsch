@@ -1,0 +1,1750 @@
+# Hungarian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - o. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" összefoglaló egy könyvhöz, meghatározott szakaszokra bontva, mint például Szereplők, Helyszínek, Témák, Kifejezések és fogalmak, Idővonal és Visszamerülés."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Érdekesnek találhatja ezeket a témákat:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - válasszon műveletet"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 kezelő nem támogatja a kapcsolat tesztelését"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Fordítás' jegyzetként"
+
+msgid "(No response)"
+msgstr "(Nincs válasz)"
+
+msgid "(empty response body)"
+msgstr "(üres választörzs)"
+
+msgid "(none)"
+msgstr "(nincs)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Hozzáadjuk ezt a gombot a Kiemelés menühöz?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI-jegyzetek fájlja:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>Az API foglalt</b>\n"
+"Kísérletek: %1/%2 ... Újrapróbálkozás (%d másodperc múlva)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API-hiba</b>\n"
+"%1\n"
+"\n"
+"<b>Szolgáltató:</b> %2\n"
+"<b>Modell:</b> %3\n"
+"\n"
+"Próbáljon másik szolgáltatót a beállítások párbeszédablakában."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>Az API hibát adott vissza</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>Az API nem adott használható választ</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>A könyv kontextusának elemzése a Term X-Ray funkcióhoz...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Kérdezz erről a könyvről:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>A naplók alapértelmezett mappája nem érhető el: %1</b>\n"
+"Az eredeti hely használata."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Részletek:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Letöltés ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Ág/Tag: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Hiba:</b> Nem érkezett tanulókártya"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Hiba:</b> Nem érkezett válasz"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Modellek lekérése...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Telepítés: %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>A modell válasza:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Még nincs szolgáltató beállítva.</b>\n"
+"Adjon hozzá egy szolgáltatót a Beállításokban vagy a configuration.lua fájlban."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Paraméterek</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Gondolkodás (nincs végső válasz)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Érvelés:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Kérés</b> – POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Válasz</b> – HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Kapcsolat tesztelése...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Ismeretlen funkciótípus:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "A %1 plugin új verziója (%2) érhető el. Kérjük, frissítsen!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Egy nagyon rövid, spoilermentes összefoglaló a könyvről az aktuális olvasási állapotig."
+
+msgid "AI Assistant"
+msgstr "AI asszisztens"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI asszisztens: A frissítések ellenőrzése sikertelen: %1"
+
+msgid "AI Dictionary"
+msgstr "AI szótár"
+
+msgid "AI Language: "
+msgstr "AI nyelve: "
+
+msgid "AI Note Name"
+msgstr "AI-jegyzet neve"
+
+msgid "AI Notes"
+msgstr "AI-jegyzetek"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI-jegyzetek (AI-beszélgetésnapló)"
+
+msgid "AI Notes Folder"
+msgstr "AI-jegyzetek mappa"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI-jegyzetek mappa: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI-jegyzetek beállításai"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Az AI-jegyzetek mappa elérési útja:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Az AI-jegyzetek a beszélgetésnaplód: az AI válaszai és a gyorsjegyzetek hozzáfűződnek. Több AI-jegyzetet is létrehozhatsz a naplóid rendszerezéséhez."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Az AI-jegyzetek elérési útja nem mappa: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Az AI-jegyzetek mentése sikertelen. Folytatás..."
+
+msgid "AI Notes: %1"
+msgstr "AI-jegyzetek: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Az AI-összefoglaló a következő alkalommal lesz engedélyezve, amikor egy régóta nem olvasott könyvet megnyit."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI-összefoglalók"
+
+msgid "AI Response Language"
+msgstr "AI válasznyelve"
+
+msgid "AI Response Language Setting"
+msgstr "AI válasznyelv beállítása"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Term X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipédia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "Az AI válaszol"
+
+msgid "AI note name cannot be empty."
+msgstr "Az AI-jegyzet neve nem lehet üres."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Az AI-jegyzet neve nem tartalmazhat '..'-ot."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Az AI-jegyzet neve nem tartalmazhat elérésiút-elválasztókat."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Az AI-jegyzet neve nem végződhet szóközzel vagy ponttal."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Az AI-jegyzet neve olyan karaktereket tartalmaz, amelyeket a fájlrendszer nem támogat."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Az AI-jegyzet nevét a fájlrendszer lefoglalta."
+
+msgid "AI note name must be text."
+msgstr "Az AI-jegyzet nevének szövegnek kell lennie."
+
+msgid "AI note path is not a file: %1"
+msgstr "Az AI-jegyzet útvonala nem fájl: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Az AI-jegyzet útvonala nem érhető el."
+
+msgid "API Key"
+msgstr "API-kulcs"
+
+msgid "API error: %1"
+msgstr "API-hiba: %1"
+
+msgid "API key is required for %1."
+msgstr "API-kulcs szükséges a(z) %1 számára."
+
+msgid "API key is required."
+msgstr "API-kulcs megadása kötelező."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "A(z) %1 API-kulcsa nem tartalmazhat szóközt vagy sortörést."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Az API-kulcs nem tartalmazhat szóközt vagy sortörést."
+
+msgid "About the Author"
+msgstr "A szerzőről"
+
+msgid "Actionable Takeaways"
+msgstr "Gyakorlati tanulságok"
+
+msgid "Active: %1"
+msgstr "Aktív: %1"
+
+msgid "Add"
+msgstr "Hozzáadás"
+
+msgid "Add %1"
+msgstr "%1 hozzáadása"
+
+msgid "Add %1 Provider"
+msgstr "%1 szolgáltató hozzáadása"
+
+msgid "Add Book Metadata as Context"
+msgstr "Könyv metaadatainak hozzáadása kontextusként"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Szomszédos oldal szövegének hozzáadása kontextusként"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Adjon hozzá szolgáltatókat a főmenüből:\n"
+"%1 -> AI asszisztens -> Beállítások -> Szolgáltató API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Hozzáadva: <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Hozzáadva a szókincsbővítőhöz"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Minden szót, amit a szótárban megkeresel, azonnal hozzáad a Szókincsépítőhöz, amint megjelenik az eredmény."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "A könyvben található kiemelések, jegyzetek és AI-jegyzetek tartalmának elemzése."
+
+msgid "Annotate"
+msgstr "Jegyzetelés"
+
+msgid "Annotation added successfully"
+msgstr "A jegyzet sikeresen hozzáadva"
+
+msgid "Answer"
+msgstr "Válasz"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Biztosan törli az asszisztens bővítmény beállításait?\n"
+"Ezzel az asszisztens bővítmény visszaáll a legelső telepítéskori állapotára.\n"
+"\n"
+"A configuration.lua érintetlen marad, csak a beállítások törlődnek."
+
+msgid "Ask"
+msgstr "Kérdezés"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Új kérdés feltevése"
+
+msgid "Ask a Question"
+msgstr "Kérdés feltevése"
+
+msgid "Ask a general question"
+msgstr "Tegyél fel általános kérdést"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Kérdezz a kiemelt szövegről"
+
+msgid "Ask anything about this book..."
+msgstr "Kérdezz bármit erről a könyvről..."
+
+msgid "Ask anything..."
+msgstr "Kérdezz bármit..."
+
+msgid "Ask the AI a question"
+msgstr "Tegyen fel egy kérdést az AI-nak"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Kérd meg az AI-t, hogy a megnyitott könyv nyitószövege alapján azonosítsa a könyv címét és szerzőjét."
+
+msgid "Assistant settings are not available."
+msgstr "Az asszisztens beállításai nem érhetők el."
+
+msgid "Attach Prior Text"
+msgstr "Előző szöveg csatolása"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "A választ könyvjegyzetként hozzáfűzi az aktuális kiemeléshez, majd bezárja ezt az ablakot"
+
+msgid "Author"
+msgstr "Szerző"
+
+msgid "Auto"
+msgstr "Automatikus"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Szó automatikus hozzáadása a Szókincsépítőhöz"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Automatikus összefoglaló régóta nem olvasott könyvek megnyitásakor"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "A beszélgetések automatikus mentése AI-jegyzetekbe"
+
+msgid "Base URL"
+msgstr "Alap URL"
+
+msgid "Base URL is required for %1."
+msgstr "Alap URL szükséges a(z) %1 számára."
+
+msgid "Base URL is required."
+msgstr "Az alap URL megadása kötelező."
+
+msgid "Base URL must not contain spaces."
+msgstr "Az alap URL nem tartalmazhat szóközt."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Az alap URL-nek http:// vagy https:// előtaggal kell kezdődnie."
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Alap URL, pl. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Könyv elemzése"
+
+msgid "Book Info (AI)"
+msgstr "Könyvinformációk (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Könyv adatai"
+
+msgid "Book Insights"
+msgstr "Könyv betekintések"
+
+msgid "Book Summary & Recs"
+msgstr "Könyv összefoglaló és ajánlások"
+
+msgid "Book metadata updated."
+msgstr "A könyv metaadatai frissítve."
+
+msgid "Both Question and Answer are required."
+msgstr "A kérdés és a válasz is kötelező."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "A \"%1\" ág/címke nem található."
+
+msgid "Browse Models"
+msgstr "Modellek böngészése"
+
+msgid "Browse available models from the current provider"
+msgstr "Az aktuális szolgáltató elérhető modelljeinek böngészése"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"A beépített keresés a szolgáltató natív keresőeszközét használja:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kártya %1\n"
+"Kérdés: %2\n"
+"Válasz: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Szereplők"
+
+msgid "Checking for updates..."
+msgstr "Frissítések keresése..."
+
+msgid "Choose Definition Sections"
+msgstr "Definíciós szakaszok kiválasztása"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Válassza ki, melyik AI-jegyzetbe mentse a jegyzeteit."
+
+msgid "Clear"
+msgstr "Ürítés"
+
+msgid "Close"
+msgstr "Bezárás"
+
+msgid "Composing answer ..."
+msgstr "Válasz összeállítása ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Tömör - rövid mondatokban válaszol"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "A konfiguráció nem található. Kérlek, először állítsd be a configuration.lua fájlt."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Az AI LLM válasznyelvének beállítása. Alapértelmezés szerint a KOReader felületi nyelve."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "A beállított AI-jegyzetek mappa nem érhető el: %1"
+
+msgid "Connection test successful."
+msgstr "A kapcsolati teszt sikeres."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Kontextus korlátai"
+
+msgid "Context Settings"
+msgstr "Kontextus beállításai"
+
+msgid "Contextual Connections"
+msgstr "Kontextuális kapcsolatok"
+
+msgid "Contextual Notes"
+msgstr "Kontextuális jegyzetek"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Kontextuális jegyzetek / Reflexiók"
+
+msgid "Continue"
+msgstr "Folytatás"
+
+msgid "Contradictions / Open Questions"
+msgstr "Ellentmondások / Nyitott kérdések"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "A beszélgetés mentve az AI-jegyzetekbe"
+
+msgid "Copied to clipboard."
+msgstr "Vágólapra másolva."
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Copy to Clipboard"
+msgstr "Másolás a vágólapra"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Alapvető érvek"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Alapötlet"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Nem sikerült egyedi fájlnevet választani a tanulókártyák exportálásához."
+
+msgid "Could not close AI note file."
+msgstr "Nem sikerült bezárni az AI-jegyzet fájlt."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Nem sikerült létrehozni az AI-jegyzetek mappát: %1"
+
+msgid "Could not create AI note."
+msgstr "Nem sikerült létrehozni az AI-jegyzetet."
+
+msgid "Could not create AI note: %1"
+msgstr "Nem sikerült létrehozni az AI-jegyzetet: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Nem sikerült létrehozni a TSV fájlt: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Nem sikerült szöveget kinyerni ebből a könyvből."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Nem sikerült befejezni a TSV fájl írását: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Nem sikerült listázni az AI-jegyzetek mappát: %1"
+
+msgid "Could not open AI note file."
+msgstr "Nem sikerült megnyitni az AI-jegyzet fájlt."
+
+msgid "Could not parse the identification result."
+msgstr "Nem sikerült feldolgozni az azonosítás eredményét."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Nem sikerült a kiválasztott AI-jegyzetbe menteni.\n"
+"Mentve ide: %1"
+
+msgid "Could not select AI note."
+msgstr "Nem sikerült kiválasztani az AI-jegyzetet."
+
+msgid "Could not write AI note file."
+msgstr "Nem sikerült írni az AI-jegyzet fájlt."
+
+msgid "Create"
+msgstr "Létrehozás"
+
+msgid "Create an AI note."
+msgstr "AI-jegyzet létrehozása."
+
+msgid "Cultural Significance"
+msgstr "Kulturális jelentőség"
+
+msgid "Current Chapter Only"
+msgstr "Csak az aktuális fejezet"
+
+msgid "Current version:"
+msgstr "Jelenlegi verzió:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Egyéni"
+
+msgid "Custom Prompt"
+msgstr "Egyéni prompt"
+
+msgid "Custom Prompts"
+msgstr "Egyéni promptok"
+
+msgid "Default"
+msgstr "Alapértelmezett"
+
+msgid "Delete"
+msgstr "Törlés"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Törli a fájlt?\n"
+"%1\n"
+"Ez a művelet nem visszavonható."
+
+msgid "Delete provider %1?"
+msgstr "Törlöd a(z) %1 szolgáltatót?"
+
+msgid "Description: %1"
+msgstr "Leírás: %1"
+
+msgid "Development branch:"
+msgstr "Fejlesztői ág:"
+
+msgid "Device"
+msgstr "Eszköz"
+
+msgid "Dictionary"
+msgstr "Szótár"
+
+msgid "Dictionary Language"
+msgstr "Szótár nyelve"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Szótár felugró ablak gombjai"
+
+msgid "Dictionary Settings"
+msgstr "Szótár beállításai"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Szótár vagy fordítás?\n"
+"\n"
+"Ez a kijelölés egy szónak vagy rövid kifejezésnek tűnik.\n"
+"\n"
+"Ezt később módosíthatja a Beállítások > Egyéb beállítások > Intelligens szótárkeresés a „Fordítás” funkcióhoz menüpontban."
+
+msgid "Display name"
+msgstr "Megjelenített név"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Szeretnél AI-összefoglalót?\n"
+"%1, %2 tollából.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Edit %1"
+msgstr "%1 szerkesztése"
+
+msgid "Edit Card %1"
+msgstr "Kártya szerkesztése: %1"
+
+msgid "Empty Error"
+msgstr "Üres hiba"
+
+msgid "Enable Stream Response"
+msgstr "Streamelt válasz engedélyezése"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Fokozza KOReader-élményét az AI segítségével."
+
+msgid "Enter Model ID"
+msgstr "Adja meg a modell azonosítóját"
+
+msgid "Enter a question before proceeding."
+msgstr "A folytatáshoz írj be egy kérdést."
+
+msgid "Enter a question to ask the AI."
+msgstr "Írjon be egy kérdést az AI-nak."
+
+msgid "Enter a word to look up..."
+msgstr "Írj be egy szót a kereséshez..."
+
+msgid "Enter text to search for"
+msgstr "Adja meg a keresendő szöveget"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Korszak és háttér"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Hibajavítás (ha van)"
+
+msgid "Error Message"
+msgstr "Hibaüzenet"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Lényeges tények és következtetések"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Fejlődés és kapcsolatok"
+
+msgid "Example"
+msgstr "Példa"
+
+msgid "Explain"
+msgstr "Magyarázat"
+
+msgid "Export to AnkiDroid"
+msgstr "Exportálás AnkiDroidba"
+
+msgid "Failed to fetch models"
+msgstr "Nem sikerült lekérni a modelleket"
+
+msgid "Failed to save provider."
+msgstr "Nem sikerült menteni a szolgáltatót."
+
+msgid "Failed to save search tool."
+msgstr "Nem sikerült elmenteni a keresőeszközt."
+
+msgid "Failed to start subprocess for request"
+msgstr "Nem sikerült elindítani a részfolyamatot a kéréshez"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"A fájl nem létezik.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Szűrő: \"%1\""
+
+msgid "Find"
+msgstr "Keresés"
+
+msgid "Find first"
+msgstr "Első keresése"
+
+msgid "Find next"
+msgstr "Következő keresése"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "A %1. tanulókártyáról hiányzik a kérdés vagy a válasz."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "A %1. tanulókártya nem érvényes kérdés-válasz kártya."
+
+msgid "Flashcards"
+msgstr "Tanulókártyák"
+
+msgid "Flashcards exported to %1"
+msgstr "Tanulókártyák exportálva: %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "A részletekért látogassa meg a „Configuration” wiki oldalt a GitHubon."
+
+msgid "Full - full definitions"
+msgstr "Teljes - teljes definíciók"
+
+msgid "Fun Analogy"
+msgstr "Szórakoztató hasonlat"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Általános beszélgetés"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Általában <b>NE</b> válassz egynél többet – olyan paramétert válassz, amely illik a modelledhez és a platformodhoz. A hibás paraméter API-hibákat okozhat. \n"
+"\n"
+"A kiválasztott érték felülírja a konfiguráció additional_parameters beállítását. Ha a kiválasztott opciók ugyanazzal a kulccsal rendelkeznek, csak a listában utolsóként szereplő lesz használva."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Tömör kérdés-válasz tanulókártyák létrehozása a megadott szövegből."
+
+msgid "Genre"
+msgstr "Műfaj"
+
+msgid "Grammar"
+msgstr "Nyelvtan"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "A(z) %1 kezelő nem érhető el a(z) %2 szolgáltatóhoz."
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "A(z) %1 kezelő nem található. Ellenőrizze a configuration.lua fájlt."
+
+msgid "Highlight & Note Analysis"
+msgstr "Kiemelések és jegyzetek elemzése"
+
+msgid "Highlight functionality not available"
+msgstr "A kiemelés funkció nem érhető el."
+
+msgid "Highlighted text:"
+msgstr "Kiemelt szöveg:"
+
+msgid "Historical Context"
+msgstr "Történelmi kontextus"
+
+msgid "Historical and Cultural Context"
+msgstr "Történelmi és kulturális kontextus"
+
+msgid "Identify (AI)"
+msgstr "Azonosítás (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Könyv azonosítása"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Javítja a válaszok pontosságát valós idejű webes eredményekkel. \n"
+"Megjegyzés: Magasabb tokenfelhasználás és további API-költségek érvényesek."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "A megnyitott könyv nyitószövege alapján következtesd ki a könyv címét és szerzőjét, majd mentse el azokat egyéni metaadatként."
+
+msgid "Integrated Summary"
+msgstr "Integrált összefoglaló"
+
+msgid "Invalid AI note entry."
+msgstr "Érvénytelen AI-jegyzet bejegyzés."
+
+msgid "Invalid AI note filename."
+msgstr "Érvénytelen AI-jegyzet fájlnév."
+
+msgid "Justify"
+msgstr "Sorkizárt"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "A szótárválaszok legyenek rövidek: szakaszonként legfeljebb egy vagy két mondat."
+
+msgid "Key Points"
+msgstr "Fő pontok"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Főbb tanulságok"
+
+msgid "Large Streaming Window"
+msgstr "Nagy streamelési ablak"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Utoljára egy órája olvastad."
+msgstr[1] "Utoljára %1 órája olvastad."
+
+msgid "Latest version:"
+msgstr "Legújabb verzió:"
+
+msgid "Leave blank to use: %1"
+msgstr "Hagyd üresen a(z) %1 használatához"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Hagyd üresen ezeket a mezőket a felület nyelvének használatához: %1"
+
+msgid "Left to Right"
+msgstr "Balról jobbra"
+
+msgid "Locations"
+msgstr "Helyszínek"
+
+msgid "Look Up"
+msgstr "Keresés"
+
+msgid "Main Themes"
+msgstr "Fő témák"
+
+msgid "Markdown Engine"
+msgstr "Markdown motor"
+
+msgid "Meaning & Usage"
+msgstr "Jelentés és használat"
+
+msgid "Metadata could not be saved."
+msgstr "A metaadatok mentése nem sikerült."
+
+msgid "Minimalist Mode"
+msgstr "Minimalista mód"
+
+msgid "Model"
+msgstr "Modell"
+
+msgid "Model Built-In"
+msgstr "Beépített modell"
+
+msgid "Model reset: %1"
+msgstr "Modell visszaállítva: %1"
+
+msgid "Model: %1"
+msgstr "Modell: %1"
+
+msgid "Models"
+msgstr "Modellek"
+
+msgid "Models: %1"
+msgstr "Modellek: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modellek: %1 (egyeztetett)"
+
+msgid "Multiple AI Notes"
+msgstr "Több AI-jegyzet"
+
+msgid "Narrative element in focus:"
+msgstr "Fókuszban lévő narratív elem:"
+
+msgid "New AI Note"
+msgstr "Új AI-jegyzet"
+
+msgid "New AI Note..."
+msgstr "Új AI-jegyzet..."
+
+msgid "No"
+msgstr "Nem"
+
+msgid "No AI Notes folder is set."
+msgstr "Nincs beállítva AI-jegyzetek mappa."
+
+msgid "No AI notes yet"
+msgstr "Még nincsenek AI-jegyzetek"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Nincs aktív szolgáltató beállítva. Kérjük, adjon hozzá egyet a Beállításokban."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Nincs elérhető alapmappa az AI-jegyzetekhez."
+
+msgid "No book is open."
+msgstr "Nincs megnyitott könyv."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Nincs megnyitott könyv. Nyomja meg hosszan a fájlkezelőben a kívánt könyvet, és válassza a Könyvinformációk (AI) lehetőséget."
+
+msgid "No cards remain. Close this preview."
+msgstr "Nem maradt kártya. Zárd be ezt az előnézetet."
+
+msgid "No common parameters are available for handler %1."
+msgstr "A(z) %1 kezelőhöz nem állnak rendelkezésre közös paraméterek."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Nem érhető el mappa a tanulókártyák exportálásához."
+
+msgid "No highlight to annotate"
+msgstr "Nincs kijelölés a megjegyzéshez"
+
+msgid "No models available."
+msgstr "Nincs elérhető modell."
+
+msgid "No models matching \"%1\"."
+msgstr "Nincs a(z) \"%1\" kifejezésnek megfelelő modell."
+
+msgid "No path is available for the default AI note."
+msgstr "Nincs elérhető útvonal az alapértelmezett AI-jegyzethez."
+
+msgid "No response received."
+msgstr "Nem érkezett válasz."
+
+msgid "No text left to annotate"
+msgstr "Nincs több jegyzetelhető szöveg"
+
+msgid "No text selected"
+msgstr "Nincs kijelölt szöveg"
+
+msgid "No text to annotate"
+msgstr "Nincs jegyzetelhető szöveg"
+
+msgid "No valid custom prompt found"
+msgstr "Nem található érvényes egyéni prompt."
+
+msgid "No word to add"
+msgstr "Nincs hozzáadható szó"
+
+msgid "None"
+msgstr "Nincs"
+
+msgid "Not found."
+msgstr "Nem található."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA FRISSÍTÉS OK.\n"
+" Újraindítás szükséges."
+
+msgid "OTA Update"
+msgstr "OTA frissítés"
+
+msgid "OTA update canceled."
+msgstr "OTA frissítés megszakítva."
+
+msgid "OTA update failed: %1"
+msgstr "OTA frissítés sikertelen: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Az OTA-frissítés sikertelen: érvénytelen bemenet: %1. Használjon ágat, taget, felhasználó/tároló vagy felhasználó/tároló@ág formátumot."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Csak a beépített 'Fordítás' művelet (amelyet az \"AI Asszisztens használata a 'Fordítás'-hoz\" helyettesít) követi ezt a kapcsolót: az eredménye a kijelöléshez tartozó új kiemelés jegyzeteként mentődik, és az eredményablak helyett egy felette megjelenő kis lebegő fedvényben látható. Az Asszisztens saját Fordítás gombjai mindig az eredményablakot nyitják meg. Ha a mentés sikertelen, az eredményablak a szokásos módon nyílik meg."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Csak azok a promptok használják, amelyek igénylik a könyvkontextust (alapértelmezés szerint: Magyarázat, Történelmi háttér, Összefoglalás, Kulcspontok és ELI5). Ha engedélyezve van, a kijelölt oldal és a szomszédos oldalak szövege háttérreferenciaként kerül elküldésre az AI-nak. Szövegkijelölést igényel, és növeli a tokenhasználatot."
+
+msgid "Open"
+msgstr "Megnyitás"
+
+msgid "Open conflict or mystery:"
+msgstr "Nyitott konfliktus vagy rejtély:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-kompatibilis Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Egyéb beállítások"
+
+msgid "Outstanding questions:"
+msgstr "Nyitott kérdések:"
+
+msgid "Page"
+msgstr "Oldal"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Szófajok és igeidők"
+
+msgid "Pick one via Browse Models"
+msgstr "Válasszon egyet a Modellek tallózásával"
+
+msgid "Platform"
+msgstr "Platform"
+
+msgid "Please enter a note before saving."
+msgstr "Mentés előtt adj meg egy jegyzetet."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Kérjük, nyissa meg ezt a könyvet, és kezdje el olvasni, mielőtt összefoglalót kér."
+
+msgid "Plot Summary"
+msgstr "Cselekmény összefoglalása"
+
+msgid "Plugin is not configured."
+msgstr "A bővítmény nincs konfigurálva."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "A könyv metaadatait (cím, szerző és aktuális olvasási pozíció, beleértve a fejezetet) fűzi azon promptok elé, amelyek igénylik a könyvkontextust (alapértelmezés szerint: Magyarázat, Történelmi háttér, Összefoglalás, Kulcspontok és ELI5). A promptonkénti viselkedés felülbírálható a use_book_context beállítással a konfigurációs fájlban."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Az AI-szótár szakaszainak előre beállított listája."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Uralkodó érzelmi állapot/hangulat:"
+
+msgid "Pronunciation"
+msgstr "Kiejtés"
+
+msgid "Protagonist's current objective:"
+msgstr "A főszereplő jelenlegi célja:"
+
+msgid "Protocol: %1"
+msgstr "Protokoll: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Szolgáltató %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Szolgáltató %1 NINCS KONFIGURÁLVA"
+
+msgid "Provider API"
+msgstr "Szolgáltató API"
+
+msgid "Provider Name"
+msgstr "Szolgáltató neve"
+
+msgid "Provider data not initialized."
+msgstr "A szolgáltató adatai nincsenek inicializálva."
+
+msgid "Provider name is required."
+msgstr "A szolgáltató neve kötelező."
+
+msgid "Provider not found."
+msgstr "A szolgáltató nem található."
+
+msgid "Provider record must be a table."
+msgstr "A szolgáltatói rekordnak táblának kell lennie."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "A(z) %1 szolgáltató beállításai nem találhatók. Ellenőrizze a configuration.lua fájlt."
+
+msgid "Providers and Models"
+msgstr "Szolgáltatók és modellek"
+
+msgid "Publication Date"
+msgstr "Megjelenés dátuma"
+
+msgid "Publisher"
+msgstr "Kiadó"
+
+msgid "Purge"
+msgstr "Törlés"
+
+msgid "Purge Settings"
+msgstr "Beállítások törlése"
+
+msgid "Question"
+msgstr "Kérdés"
+
+msgid "Quick Note"
+msgstr "Gyors jegyzet"
+
+msgid "Quick note saved successfully"
+msgstr "A gyorsjegyzet sikeresen elmentve"
+
+msgid "Re-immersion"
+msgstr "Visszamerülés"
+
+msgid "Reader settings are not available."
+msgstr "Az olvasó beállításai nem érhetők el."
+
+msgid "Reading progress"
+msgstr "Olvasási előrehaladás"
+
+msgid "Reasoning Option"
+msgstr "Gondolkodási opció"
+
+msgid "Reasoning Options - %1"
+msgstr "Gondolkodási opciók – %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Összefoglaló"
+
+msgid "Recap (AI)"
+msgstr "Összefoglaló (AI)"
+
+msgid "Remove"
+msgstr "Eltávolítás"
+
+msgid "Remove Card %1?"
+msgstr "Eltávolítja a(z) %1 kártyát?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Eltávolítod a(z) [%s] elemet a kiemelés menüből?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Eltávolítva: <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "A kérést a felhasználó megszakította."
+
+msgid "Request cancelled by user."
+msgstr "A kérést a felhasználó megszakította."
+
+msgid "Request failed: %1"
+msgstr "A kérés sikertelen: %1"
+
+msgid "Reset"
+msgstr "Visszaállítás"
+
+msgid "Reset Assistant Settings"
+msgstr "Asszisztens beállítások visszaállítása"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Visszaállítja az összes assistant.koplugin beállítást?\n"
+"\n"
+"Ez a bővítményt gyári alapértékekre állítja vissza. A Beállítások felületen\n"
+"hozzáadott szolgáltatók, API-kulcsok és keresőeszköz hitelesítő adatok\n"
+"törlésre kerülnek. A configuration.lua fájl megmarad."
+
+msgid "Response Font: %1"
+msgstr "Válasz betűtípusa: %1"
+
+msgid "Response Settings"
+msgstr "Válaszbeállítások"
+
+msgid "Response Text Font Size"
+msgstr "Válasz szövegének betűmérete"
+
+msgid "Right to Left"
+msgstr "Jobbról balra"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Szerep és funkció"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"A rövid kijelöléseket a fordító helyett az AI-szótárhoz irányítja.\n"
+"\n"
+"- Rövidnek számít: legfeljebb 5 szó; a szóhatároló nélküli CJK\n"
+"  szöveg esetében legfeljebb 8 karakter.\n"
+"- A rövid kijelölések megnyitják az AI-szótárt; a hosszabbakat a\n"
+"  szokásos módon fordítja le."
+
+msgid "Runtime"
+msgstr "Futásidejű környezet"
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Save conversation to"
+msgstr "Beszélgetés mentése ide:"
+
+msgid "Saved as Annotation"
+msgstr "Jegyzetként mentve"
+
+msgid "Saved to: %1"
+msgstr "Mentve ide: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Elmenti a beszélgetést az AI-jegyzetekbe"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Elmenti a szót a szókincsbővítőbe"
+
+msgid "Scroll"
+msgstr "Görgetés"
+
+msgid "Search"
+msgstr "Keresés"
+
+msgid "Search Models"
+msgstr "Modellek keresése"
+
+msgid "Search keywords are empty."
+msgstr "A keresési kulcsszavak üresek."
+
+msgid "Search tool data not initialized."
+msgstr "A keresőeszköz adatai nincsenek inicializálva."
+
+msgid "Search tool not found."
+msgstr "A keresőeszköz nem található."
+
+msgid "Search tool record must be a table."
+msgstr "A keresőeszköz rekordjának táblának kell lennie."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Keresés ezzel: %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "AI-jegyzet kiválasztása"
+
+msgid "Select a model:"
+msgstr "Válasszon modellt:"
+
+msgid "Set"
+msgstr "Beállítás"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Beállítja a könyv metaadatait?\n"
+"Cím: %1\n"
+"Szerző: %2"
+
+msgid "Settings"
+msgstr "Beállítások"
+
+msgid "Show Follow-up Questions"
+msgstr "További kérdések megjelenítése"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Kiemelt szöveg megjelenítése felül"
+
+msgid "Show Reasoning"
+msgstr "Gondolatmenet megjelenítése"
+
+msgid "Show Reasoning Text"
+msgstr "Gondolkodási szöveg megjelenítése"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Az AI válasz mély gondolkodási folyamatának (reasoning) megjelenítése, ha létezik."
+
+msgid "Show follow up questions related to the response content."
+msgstr "A válasz tartalmához kapcsolódó további kérdések megjelenítése."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Csak a választ jeleníti meg: nincsenek Felhasználó/Asszisztens címek, nincs első gombsor, nincs érvelés és nincsenek utókérdések. A Bezárás mellett csak a válaszon lévő műveleteket (Megjegyzés, Szókincsépítő) tartja meg. Aktív állapotban kikapcsolja az Érvelési szöveget és az Utókérdéseket."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "A prompt által megcélzott szöveget külön blokként jeleníti meg a forduló tetején, a kérdés fölött, így az eredeti összehasonlítható a válasszal. A kérdésbuborék ezután már nem ismétli meg."
+
+msgid "Similar Books Recommendations"
+msgstr "Hasonló könyvek ajánlása"
+
+msgid "Simplify"
+msgstr "Egyszerűsítés"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Intelligens szótárkeresés a „Fordítás” funkcióhoz"
+
+msgid "Standard - standard definitions"
+msgstr "Normál - szabványos definíciók"
+
+msgid "Stop"
+msgstr "Leállítás"
+
+msgid "Stopped Reason: "
+msgstr "Leállítás oka: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Streamelt szöveg automatikus görgetése"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "A stream tartalom és eszközhívások nélkül ért véget."
+
+msgid "Stream failed with no error message."
+msgstr "A stream hibaüzenet nélkül meghiúsult."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Szerkezet és tagmondatok"
+
+msgid "Summarize"
+msgstr "Összefoglalás"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Összefoglaló a kiemelések és jegyzetek alapján"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "A könyv összefoglalója a kiemelései és megjegyzései alapján."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "A könyv összefoglalója, a szerző életrajza, történelmi kontextus, valamint hasonló könyvajánlások listája leírásokkal."
+
+msgid "Switch"
+msgstr "Váltás"
+
+msgid "Synonyms"
+msgstr "Szinonimák"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Gyors jegyzetek készítése"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Készíts gyorsjegyzeteket, amelyek az AI-jegyzeteidbe mentődnek."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Koppintson egy kártyára a szerkesztéséhez vagy eltávolításához."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Term X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Kifejezések és fogalmak"
+
+msgid "Test"
+msgstr "Teszt"
+
+msgid "Text Appearance"
+msgstr "Szöveg megjelenése"
+
+msgid "Text Direction: %1"
+msgstr "Szövegirány: %1"
+
+msgid "Text Size: %1"
+msgstr "Betűméret: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "A szöveg a vágólapra másolva."
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Az AI válasza érvénytelen tanulókártya-JSON-t tartalmazott."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Az AI válasza túl sok tanulókártyát tartalmazott."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Az AI válasza nem tartalmazott tanulókártyát."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Az AI válasza nem tartalmazott érvényes tanulókártya-adatokat."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "A beépített 'Fordítás' az eredményét jegyzetként menti, és egy kis fedvényben jeleníti meg."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "A(z) %1 kezelő nem található. Győződjön meg róla, hogy a kezelő létezik az api_handlers könyvtárban."
+
+msgid "The model could not identify this book."
+msgstr "A modell nem tudta azonosítani ezt a könyvet."
+
+msgid "Thinking ..."
+msgstr "Gondolkodás ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "A könyv szövege nem olvasható be a fájlkezelőből. Nyissa meg a könyvet, és használja a „Könyv azonosítása” funkciót."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Ez a gomb gyors jegyzetet hoz létre a kiemelt szöveggel."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Ez a fájl %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Biztosan meg akarja nyitni?\n"
+"\n"
+"A nagy fájlok megnyitása eltarthat egy ideig."
+
+msgid "This is a custom prompt"
+msgstr "Ez egy egyéni prompt."
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Ez a prompt a kijelölt szöveghez könyvkontextust figyelembe vevő szótárként működik, egyetlen szótól egy kifejezésig."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Ez a prompt elemzi a kiemelt szöveg nyelvtanát, részletes magyarázatot adva annak szerkezetéről és minden nyelvtani hibáról."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Ez a prompt elemzi a kiemelt szöveg szókincsét, azonosítja a bonyolult szavakat, és meghatározásokat, szinonimákat és használati példákat ad."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Ez a prompt strukturált rendszert hoz létre irodalmi szavak vagy kifejezések kontextusfüggő meghatározásához, amely a kiemelt kifejezést a környező szövegben elemzi, hogy árnyalt magyarázatokat adjon, megragadva mind a szó szerinti jelentést, mind a kontextuális jelentőséget."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Ez a prompt úgy magyarázza el a kiemelt szöveget, mintha egy ötévesnek szólna, leegyszerűsítve az összetett fogalmakat könnyen érthető kifejezésekké."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Ez a prompt részletesen elmagyarázza a kiemelt szöveget, biztosítva az érthetőséget és a megértést."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Ez a prompt kinyeri és felsorolja a kiemelt szöveg fő pontjait, biztosítva az áttekinthetőséget és a rendezettséget."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Ez a prompt egy átfogó, Wikipédia-stílusú cikket generál a kiemelt szöveg alapján, biztosítva a ténybeli pontosságot és a semlegességet."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Ez a prompt részletes történelmi kontextust ad a kiemelt szöveghez, elmagyarázva annak jelentőségét és hátterét."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Ez a prompt leegyszerűsíti a kiemelt szöveget, hogy könnyebben érthető legyen."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Ez a prompt összefoglalja a kiemelt szöveget, kiemelve annak fő pontjait és lényeges részleteit."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Ez a prompt lefordítja a kiemelt szöveget egy másik nyelvre."
+
+msgid "Timeline"
+msgstr "Idővonal"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Tipp: elágazás (fork) esetén adja meg a felhasználó/tároló formátumot (fő ág), adott ág vagy tag esetén pedig a felhasználó/tároló@ág formátumot."
+
+msgid "Title"
+msgstr "Cím"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "A cím vagy a szerző metaadatai hiányoznak vagy hiányosak, ezért az AI eredménye megbízhatatlan lehet. Először használd az Azonosítás (AI) funkciót a beállításukhoz."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Az AnkiDroidban való importáláshoz válassza ki a TSV-fájlt itt:\n"
+"%1\n"
+"\n"
+"Az elválasztót állítsa Tabra, válassza az Alap (Basic) jegyzettípust, rendelje az 1. mezőt az Előlaphoz, a 2. mezőt a Hátlaphoz, majd válasszon paklit és importáljon. A fájlnak nincs fejlécsora; minden sor egy kártya."
+
+msgid "To-Do / Action Items"
+msgstr "Teendők / Feladatok"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Túl sok eszközhívási kör; megszakítás."
+
+msgid "Tool call did not include id."
+msgstr "Az eszközhívás nem tartalmazott id-t."
+
+msgid "Tool call did not include search keywords."
+msgstr "Az eszközhívás nem tartalmazott keresési kulcsszavakat."
+
+msgid "Translate"
+msgstr "Fordítás"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Fordítás (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "AI segítségével lefordítja a könyv leírását."
+
+msgid "Translation"
+msgstr "Fordítás"
+
+msgid "Type your question here"
+msgstr "Írja be a kérdését ide"
+
+msgid "Type your question here..."
+msgstr "Írd ide a kérdésedet..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Ismeretlen szerző"
+
+msgid "Unknown Title"
+msgstr "Ismeretlen cím"
+
+msgid "Unknown error"
+msgstr "Ismeretlen hiba"
+
+msgid "Unknown search tool: %1"
+msgstr "Ismeretlen keresőeszköz: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Nem támogatott API-protokoll."
+
+msgid "Update"
+msgstr "Frissítés"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Használati tippek\n"
+"\n"
+"Kijelölés:\n"
+"Emeljen ki szöveget (vagy egy szót) a könyvben, majd nyomja meg az [AI asszisztens] gombot a felugró menüben.\n"
+"\n"
+"Hosszú nyomás:\n"
+"- Prompt gombon: Hozzáadás a kiemelés menühöz.\n"
+"- Kiemelés menü gombján: eltávolítás.\n"
+"- A Bezárás gombon: visszatérés a könyvhöz egy lépésben.\n"
+"\n"
+"Nagyon hosszú nyomás (3 másodpercnél hosszabb):\n"
+"Egyetlen szón a könyvben, hogy megjelenjen a kiemelés menü (a szótár helyett).\n"
+"\n"
+"Többszörös húzás (pl. %1, %2, %3):\n"
+"Az eredmény párbeszédablakon a bezáráshoz (mivel a Bezárás gomb messze van).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "AI asszisztens használata a 'Fordítás' funkcióhoz"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Könyv szövegének használata az X-Rayhez és az összefoglalóhoz"
+
+msgid "Use web search"
+msgstr "Webes keresés használata"
+
+msgid "User:"
+msgstr "Felhasználó:"
+
+msgid "Version Info"
+msgstr "Verzióinformáció"
+
+msgid "View"
+msgstr "Megtekintés"
+
+msgid "Vocabulary"
+msgstr "Szókincs"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Szókincsépítő"
+
+msgid "Waiting for the model ..."
+msgstr "Várakozás a modellre ..."
+
+msgid "Web Search"
+msgstr "Webes keresés"
+
+msgid "Web Search %1 %2"
+msgstr "Webes keresés %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Mi ez"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Ha engedélyezve van, az összefoglaló és az X-Ray funkciók automatikusan kontextusként használják a könyv szövegét az aktuális olvasási pozícióig. Ez csak a könyvszintű funkciókra van hatással, a kijelölés menüjében megjelenő promptokra nem, és jelentősen megnöveli a tokenhasználatot."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Hol állt meg a cselekmény:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Szóalak és lemma"
+
+msgid "Word Origin"
+msgstr "Szóeredet"
+
+msgid "Write a question"
+msgstr "Írjon be egy kérdést"
+
+msgid "Write an answer"
+msgstr "Írjon be egy választ"
+
+msgid "Write quick notes here"
+msgstr "Írj ide gyors jegyzeteket"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Igen"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Most kezdte el ezt a könyvet (kevesebb mint 3% kész). Talán jobb lenne előbb elkezdeni olvasni. Mégis szeretne egy AI Recap-et?"
+
+msgid "Your API key"
+msgstr "Az Ön API-kulcsa"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "A konfigurációs fájlban definiált saját promptok"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "az archívum nem érvényes assistant.koplugin csomag"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "ág, tag, felhasználó/tároló vagy felhasználó/tároló@ág"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: a modellszolgáltatók érvénytelenek."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "pl. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: nem sikerült elemezni a visszakapott adatokat"
+
+msgid "invalid repository or branch/tag"
+msgstr "érvénytelen tároló vagy ág/tag"

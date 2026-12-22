@@ -1,0 +1,1748 @@
+# Vietnamese translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " - p. %1/%2"
+msgstr " - tr. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Bản tóm tắt \"X-Ray\" cho một cuốn sách, được cấu trúc thành các phần cụ thể như Nhân vật, Địa điểm, Chủ đề, Thuật ngữ & Khái niệm, Dòng thời gian và Tái hòa nhập."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Bạn có thể thấy các chủ đề này thú vị:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - chọn hành động"
+
+msgid "%1 handler does not support connection testing"
+msgstr "Trình xử lý %1 không hỗ trợ kiểm tra kết nối"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Translate' dưới dạng chú thích"
+
+msgid "(No response)"
+msgstr "(Không có phản hồi)"
+
+msgid "(empty response body)"
+msgstr "(nội dung phản hồi trống)"
+
+msgid "(none)"
+msgstr "(không có)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Thêm nút này vào Menu Đánh dấu?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Tệp Ghi chú AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API đang bận</b>\n"
+"Đã thử %1/%2 ... Thử lại sau (%d giây)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Lỗi API</b>\n"
+"%1\n"
+"\n"
+"<b>Nhà cung cấp:</b> %2\n"
+"<b>Mô hình:</b> %3\n"
+"\n"
+"Hãy thử nhà cung cấp khác trong hộp thoại cài đặt."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API trả về lỗi</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API không trả về câu trả lời khả dụng</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Đang phân tích ngữ cảnh sách cho Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Đặt câu hỏi về cuốn sách này:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Không thể truy cập thư mục mặc định cho nhật ký: %1</b>\n"
+"Đang sử dụng vị trí ban đầu."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Chi tiết:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Đang tải xuống ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Nhánh/Tag: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Lỗi:</b> Không nhận được thẻ ghi nhớ nào"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Lỗi:</b> Không nhận được phản hồi"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Đang tải danh sách mô hình...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Đang cài đặt %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Phản hồi của mô hình:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Chưa có nhà cung cấp nào được thiết lập.</b>\n"
+"Vui lòng thêm nhà cung cấp trong Cài đặt hoặc configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Tham số</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Suy luận (không có câu trả lời cuối cùng)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Suy luận:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Yêu cầu</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Phản hồi</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Đang kiểm tra kết nối...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Loại tính năng không xác định:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Có phiên bản mới của plugin %1 (%2). Vui lòng cập nhật!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Một bản tóm tắt rất ngắn gọn, không tiết lộ nội dung của cuốn sách tính đến tiến độ đọc hiện tại."
+
+msgid "AI Assistant"
+msgstr "Trợ lý AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Trợ lý AI: Không thể kiểm tra bản cập nhật: %1"
+
+msgid "AI Dictionary"
+msgstr "Từ điển AI"
+
+msgid "AI Language: "
+msgstr "Ngôn ngữ AI: "
+
+msgid "AI Note Name"
+msgstr "Tên ghi chú AI"
+
+msgid "AI Notes"
+msgstr "Ghi chú AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Ghi chú AI (Nhật ký hội thoại AI)"
+
+msgid "AI Notes Folder"
+msgstr "Thư mục Ghi chú AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Thư mục Ghi chú AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Cài đặt Ghi chú AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Đường dẫn thư mục Ghi chú AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Ghi chú AI là nhật ký hội thoại của bạn: các câu trả lời của AI và ghi chú nhanh được thêm vào đó. Bạn có thể tạo nhiều ghi chú AI để sắp xếp nhật ký của mình."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Đường dẫn Ghi chú AI không phải là thư mục: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Lưu Ghi chú AI thất bại. Đang tiếp tục..."
+
+msgid "AI Notes: %1"
+msgstr "Ghi chú AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Tóm tắt AI sẽ được bật vào lần tới khi mở một cuốn sách lâu ngày chưa đọc."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Tóm tắt AI"
+
+msgid "AI Response Language"
+msgstr "Ngôn ngữ phản hồi AI"
+
+msgid "AI Response Language Setting"
+msgstr "Cài đặt ngôn ngữ phản hồi AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "Thuật ngữ X-Ray AI"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia AI"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI đang phản hồi"
+
+msgid "AI note name cannot be empty."
+msgstr "Tên ghi chú AI không được để trống."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Tên ghi chú AI không được chứa '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Tên ghi chú AI không được chứa dấu phân cách đường dẫn."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Tên ghi chú AI không được kết thúc bằng dấu cách hoặc dấu chấm."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Tên ghi chú AI chứa các ký tự không được hệ thống tệp hỗ trợ."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Tên ghi chú AI bị hệ thống tệp dành riêng."
+
+msgid "AI note name must be text."
+msgstr "Tên ghi chú AI phải là văn bản."
+
+msgid "AI note path is not a file: %1"
+msgstr "Đường dẫn ghi chú AI không phải là tệp: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Đường dẫn ghi chú AI không khả dụng."
+
+msgid "API Key"
+msgstr "Khóa API"
+
+msgid "API error: %1"
+msgstr "Lỗi API: %1"
+
+msgid "API key is required for %1."
+msgstr "Cần có khóa API cho %1."
+
+msgid "API key is required."
+msgstr "Khóa API là bắt buộc."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Khóa API không được chứa dấu cách hoặc ngắt dòng đối với %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Khóa API không được chứa dấu cách hoặc ngắt dòng."
+
+msgid "About the Author"
+msgstr "Về tác giả"
+
+msgid "Actionable Takeaways"
+msgstr "Bài học có thể áp dụng"
+
+msgid "Active: %1"
+msgstr "Đang hoạt động: %1"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Add %1"
+msgstr "Thêm %1"
+
+msgid "Add %1 Provider"
+msgstr "Thêm nhà cung cấp %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Thêm siêu dữ liệu sách làm ngữ cảnh"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Thêm văn bản trang lân cận làm ngữ cảnh"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Thêm nhà cung cấp từ menu chính:\n"
+"%1 -> Trợ lý AI -> Cài đặt -> API Nhà cung cấp"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Đã thêm <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Đã thêm vào trình tạo từ vựng"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Tự động thêm mọi từ bạn tra trong từ điển vào Sổ từ vựng ngay khi kết quả xuất hiện."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Phân tích các đoạn tô sáng, ghi chú và nội dung Ghi chú AI của bạn từ cuốn sách."
+
+msgid "Annotate"
+msgstr "Chú thích"
+
+msgid "Annotation added successfully"
+msgstr "Đã thêm chú thích thành công"
+
+msgid "Answer"
+msgstr "Câu trả lời"
+
+msgid "Anthropic Messages API"
+msgstr "API Tin nhắn Anthropic"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Bạn có chắc muốn xóa toàn bộ cài đặt của plugin trợ lý không?\n"
+"Thao tác này sẽ đặt lại plugin trợ lý về trạng thái như lần đầu bạn cài đặt nó.\n"
+"\n"
+"configuration.lua vẫn an toàn, chỉ có phần cài đặt bị xóa."
+
+msgid "Ask"
+msgstr "Hỏi"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Hỏi câu hỏi khác"
+
+msgid "Ask a Question"
+msgstr "Đặt câu hỏi"
+
+msgid "Ask a general question"
+msgstr "Đặt câu hỏi chung"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Đặt câu hỏi về văn bản đã đánh dấu"
+
+msgid "Ask anything about this book..."
+msgstr "Hỏi bất cứ điều gì về cuốn sách này..."
+
+msgid "Ask anything..."
+msgstr "Hỏi bất cứ điều gì..."
+
+msgid "Ask the AI a question"
+msgstr "Đặt câu hỏi cho AI"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Yêu cầu AI xác định tiêu đề và tác giả của sách đang mở dựa trên phần văn bản mở đầu."
+
+msgid "Assistant settings are not available."
+msgstr "Không có sẵn cài đặt trợ lý."
+
+msgid "Attach Prior Text"
+msgstr "Đính kèm văn bản trước đó"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Gắn câu trả lời dưới dạng ghi chú sách vào đoạn tô sáng hiện tại, sau đó đóng cửa sổ này"
+
+msgid "Author"
+msgstr "Tác giả"
+
+msgid "Auto"
+msgstr "Tự động"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Tự động thêm từ vào Sổ từ vựng"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Tự động tóm tắt khi mở sách lâu ngày chưa đọc"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Tự động lưu hội thoại vào Ghi chú AI"
+
+msgid "Base URL"
+msgstr "URL gốc"
+
+msgid "Base URL is required for %1."
+msgstr "Cần có URL gốc cho %1."
+
+msgid "Base URL is required."
+msgstr "URL gốc là bắt buộc."
+
+msgid "Base URL must not contain spaces."
+msgstr "URL cơ sở không được chứa dấu cách."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "URL gốc phải bắt đầu bằng http:// hoặc https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Kiểm tra kết nối"
+
+msgid "Book Analysis"
+msgstr "Phân tích sách"
+
+msgid "Book Info (AI)"
+msgstr "Thông tin sách (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Thông tin sách"
+
+msgid "Book Insights"
+msgstr "Thông tin sách"
+
+msgid "Book Summary & Recs"
+msgstr "Tóm tắt sách & Gợi ý"
+
+msgid "Book metadata updated."
+msgstr "Đã cập nhật siêu dữ liệu sách."
+
+msgid "Both Question and Answer are required."
+msgstr "Cần có cả Câu hỏi và Câu trả lời."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Không tìm thấy nhánh/thẻ \"%1\"."
+
+msgid "Browse Models"
+msgstr "Duyệt mô hình"
+
+msgid "Browse available models from the current provider"
+msgstr "Duyệt các mô hình khả dụng từ nhà cung cấp hiện tại"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Tìm kiếm tích hợp sử dụng công cụ tìm kiếm gốc của nhà cung cấp:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Thẻ %1\n"
+"Câu hỏi: %2\n"
+"Câu trả lời: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Nhân vật"
+
+msgid "Checking for updates..."
+msgstr "Đang kiểm tra cập nhật..."
+
+msgid "Choose Definition Sections"
+msgstr "Chọn mục định nghĩa"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Chọn ghi chú AI mà ghi chú của bạn sẽ được lưu vào."
+
+msgid "Clear"
+msgstr "Xóa"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Composing answer ..."
+msgstr "Đang soạn câu trả lời ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Ngắn gọn - trả lời bằng câu ngắn"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Không tìm thấy cấu hình. Vui lòng thiết lập configuration.lua trước."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Định cấu hình ngôn ngữ phản hồi của AI LLM. Mặc định là ngôn ngữ giao diện KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Thư mục Ghi chú AI đã cấu hình không thể truy cập: %1"
+
+msgid "Connection test successful."
+msgstr "Kiểm tra kết nối thành công."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Giới hạn ngữ cảnh"
+
+msgid "Context Settings"
+msgstr "Cài đặt ngữ cảnh"
+
+msgid "Contextual Connections"
+msgstr "Các mối liên hệ ngữ cảnh"
+
+msgid "Contextual Notes"
+msgstr "Ghi chú ngữ cảnh"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Ghi chú ngữ cảnh / Suy ngẫm"
+
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgid "Contradictions / Open Questions"
+msgstr "Mâu thuẫn / Câu hỏi bỏ ngỏ"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Hội thoại đã được lưu vào Ghi chú AI"
+
+msgid "Copied to clipboard."
+msgstr "Đã sao chép vào bộ nhớ tạm."
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copy to Clipboard"
+msgstr "Sao chép vào khay nhớ tạm"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Luận điểm cốt lõi"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Ý tưởng cốt lõi"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Không thể chọn tên tệp duy nhất cho việc xuất thẻ ghi nhớ."
+
+msgid "Could not close AI note file."
+msgstr "Không thể đóng tệp ghi chú AI."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Không thể tạo thư mục Ghi chú AI: %1"
+
+msgid "Could not create AI note."
+msgstr "Không thể tạo ghi chú AI."
+
+msgid "Could not create AI note: %1"
+msgstr "Không thể tạo ghi chú AI: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Không thể tạo tệp TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Không thể trích xuất văn bản từ cuốn sách này."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Không thể hoàn tất việc ghi tệp TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Không thể liệt kê thư mục Ghi chú AI: %1"
+
+msgid "Could not open AI note file."
+msgstr "Không thể mở tệp ghi chú AI."
+
+msgid "Could not parse the identification result."
+msgstr "Không thể phân tích kết quả nhận dạng."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Không thể lưu vào ghi chú AI đã chọn.\n"
+"Đã lưu vào: %1"
+
+msgid "Could not select AI note."
+msgstr "Không thể chọn ghi chú AI."
+
+msgid "Could not write AI note file."
+msgstr "Không thể ghi tệp ghi chú AI."
+
+msgid "Create"
+msgstr "Tạo"
+
+msgid "Create an AI note."
+msgstr "Tạo ghi chú AI."
+
+msgid "Cultural Significance"
+msgstr "Ý nghĩa văn hóa"
+
+msgid "Current Chapter Only"
+msgstr "Chỉ chương hiện tại"
+
+msgid "Current version:"
+msgstr "Phiên bản hiện tại:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Custom Prompt"
+msgstr "Lời nhắc tùy chỉnh"
+
+msgid "Custom Prompts"
+msgstr "Prompt tùy chỉnh"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Xóa tệp?\n"
+"%1\n"
+"Thao tác này không thể hoàn tác."
+
+msgid "Delete provider %1?"
+msgstr "Xóa nhà cung cấp %1?"
+
+msgid "Description: %1"
+msgstr "Mô tả: %1"
+
+msgid "Development branch:"
+msgstr "Nhánh phát triển:"
+
+msgid "Device"
+msgstr "Thiết bị"
+
+msgid "Dictionary"
+msgstr "Từ điển"
+
+msgid "Dictionary Language"
+msgstr "Ngôn ngữ từ điển"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Các nút popup từ điển"
+
+msgid "Dictionary Settings"
+msgstr "Cài đặt từ điển"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Từ điển hay Dịch?\n"
+"\n"
+"Đoạn bạn chọn có vẻ là một từ hoặc cụm từ ngắn.\n"
+"\n"
+"Bạn có thể thay đổi sau trong Cài đặt > Cài đặt khác > Tra từ điển thông minh cho 'Dịch'."
+
+msgid "Display name"
+msgstr "Tên hiển thị"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Bạn có muốn tóm tắt bằng AI không?\n"
+"Cho %1 của %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "Edit %1"
+msgstr "Chỉnh sửa %1"
+
+msgid "Edit Card %1"
+msgstr "Chỉnh sửa Thẻ %1"
+
+msgid "Empty Error"
+msgstr "Lỗi trống"
+
+msgid "Enable Stream Response"
+msgstr "Bật phản hồi dạng stream"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Nâng cao trải nghiệm KOReader của bạn với AI"
+
+msgid "Enter Model ID"
+msgstr "Nhập ID mô hình"
+
+msgid "Enter a question before proceeding."
+msgstr "Vui lòng nhập câu hỏi trước khi tiếp tục."
+
+msgid "Enter a question to ask the AI."
+msgstr "Nhập câu hỏi để hỏi AI."
+
+msgid "Enter a word to look up..."
+msgstr "Nhập từ cần tra cứu..."
+
+msgid "Enter text to search for"
+msgstr "Nhập văn bản cần tìm"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Thời đại & Bối cảnh"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Sửa lỗi (nếu có)"
+
+msgid "Error Message"
+msgstr "Thông báo lỗi"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Dữ kiện thiết yếu & Kết luận"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Phát triển & Liên kết"
+
+msgid "Example"
+msgstr "Ví dụ"
+
+msgid "Explain"
+msgstr "Giải thích"
+
+msgid "Export to AnkiDroid"
+msgstr "Xuất sang AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Không thể tải danh sách mô hình"
+
+msgid "Failed to save provider."
+msgstr "Không lưu được nhà cung cấp."
+
+msgid "Failed to save search tool."
+msgstr "Không thể lưu công cụ tìm kiếm."
+
+msgid "Failed to start subprocess for request"
+msgstr "Không thể khởi động tiến trình con cho yêu cầu"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Tệp không tồn tại.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Bộ lọc: \"%1\""
+
+msgid "Find"
+msgstr "Tìm"
+
+msgid "Find first"
+msgstr "Tìm đầu tiên"
+
+msgid "Find next"
+msgstr "Tìm tiếp theo"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Thẻ ghi nhớ %1 thiếu câu hỏi hoặc câu trả lời."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Thẻ ghi nhớ %1 không phải là thẻ hỏi-đáp hợp lệ."
+
+msgid "Flashcards"
+msgstr "Thẻ ghi nhớ"
+
+msgid "Flashcards exported to %1"
+msgstr "Đã xuất thẻ ghi nhớ sang %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Để biết chi tiết, hãy truy cập trang wiki 'Configuration' trên github."
+
+msgid "Full - full definitions"
+msgstr "Đầy đủ - định nghĩa đầy đủ"
+
+msgid "Fun Analogy"
+msgstr "Phép so sánh thú vị"
+
+msgid "Gemini API"
+msgstr "API Gemini"
+
+msgid "General Conversation"
+msgstr "Trò chuyện chung"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Nói chung <b>KHÔNG</b> nên chọn nhiều hơn một - hãy chọn tham số phù hợp với model và nền tảng của bạn. Tham số sai có thể gây lỗi API. \n"
+"\n"
+"Giá trị đã chọn sẽ ghi đè additional_parameters của cấu hình. Nếu các tùy chọn đã chọn dùng chung một khóa, chỉ tùy chọn cuối cùng trong danh sách được dùng."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Tạo các thẻ ghi nhớ hỏi-đáp ngắn gọn từ văn bản được cung cấp."
+
+msgid "Genre"
+msgstr "Thể loại"
+
+msgid "Grammar"
+msgstr "Ngữ pháp"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Trình xử lý %1 không khả dụng cho nhà cung cấp: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Không tìm thấy trình xử lý cho: %1. Vui lòng kiểm tra tệp configuration.lua của bạn."
+
+msgid "Highlight & Note Analysis"
+msgstr "Phân tích Đánh dấu & Ghi chú"
+
+msgid "Highlight functionality not available"
+msgstr "Chức năng tô sáng không khả dụng"
+
+msgid "Highlighted text:"
+msgstr "Văn bản đã đánh dấu:"
+
+msgid "Historical Context"
+msgstr "Bối cảnh lịch sử"
+
+msgid "Historical and Cultural Context"
+msgstr "Bối cảnh lịch sử và văn hóa"
+
+msgid "Identify (AI)"
+msgstr "Nhận dạng (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Nhận dạng sách này"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Cải thiện độ chính xác của phản hồi với kết quả web theo thời gian thực. \n"
+"Lưu ý: Sử dụng nhiều token hơn và phát sinh thêm chi phí API."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Suy ra tiêu đề và tác giả của sách đang mở từ phần văn bản mở đầu và lưu chúng dưới dạng siêu dữ liệu tùy chỉnh."
+
+msgid "Integrated Summary"
+msgstr "Tóm tắt tổng hợp"
+
+msgid "Invalid AI note entry."
+msgstr "Mục ghi chú AI không hợp lệ."
+
+msgid "Invalid AI note filename."
+msgstr "Tên tệp ghi chú AI không hợp lệ."
+
+msgid "Justify"
+msgstr "Căn đều"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Giữ câu trả lời từ điển ngắn gọn: tối đa một hoặc hai câu cho mỗi mục."
+
+msgid "Key Points"
+msgstr "Các điểm chính"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Bài học chính"
+
+msgid "Large Streaming Window"
+msgstr "Cửa sổ stream lớn"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Đã đọc lần cuối %1 giờ trước."
+
+msgid "Latest version:"
+msgstr "Phiên bản mới nhất:"
+
+msgid "Leave blank to use: %1"
+msgstr "Để trống để sử dụng: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Để trống các trường này để sử dụng ngôn ngữ giao diện: %1"
+
+msgid "Left to Right"
+msgstr "Trái sang phải"
+
+msgid "Locations"
+msgstr "Địa điểm"
+
+msgid "Look Up"
+msgstr "Tra cứu"
+
+msgid "Main Themes"
+msgstr "Chủ đề chính"
+
+msgid "Markdown Engine"
+msgstr "Công cụ Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Ý nghĩa & Cách dùng"
+
+msgid "Metadata could not be saved."
+msgstr "Không thể lưu siêu dữ liệu."
+
+msgid "Minimalist Mode"
+msgstr "Chế độ tối giản"
+
+msgid "Model"
+msgstr "Mô hình"
+
+msgid "Model Built-In"
+msgstr "Mô hình tích hợp sẵn"
+
+msgid "Model reset: %1"
+msgstr "Đã đặt lại mô hình: %1"
+
+msgid "Model: %1"
+msgstr "Mô hình: %1"
+
+msgid "Models"
+msgstr "Mô hình"
+
+msgid "Models: %1"
+msgstr "Mô hình: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Mô hình: %1 (đã khớp)"
+
+msgid "Multiple AI Notes"
+msgstr "Nhiều ghi chú AI"
+
+msgid "Narrative element in focus:"
+msgstr "Yếu tố tường thuật đang là trọng tâm:"
+
+msgid "New AI Note"
+msgstr "Ghi chú AI mới"
+
+msgid "New AI Note..."
+msgstr "Ghi chú AI mới..."
+
+msgid "No"
+msgstr "Không"
+
+msgid "No AI Notes folder is set."
+msgstr "Chưa đặt thư mục Ghi chú AI."
+
+msgid "No AI notes yet"
+msgstr "Chưa có ghi chú AI nào"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Chưa cấu hình nhà cung cấp nào đang hoạt động. Vui lòng thêm trong Cài đặt."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Không có thư mục gốc nào khả dụng cho Ghi chú AI."
+
+msgid "No book is open."
+msgstr "Không có sách nào đang mở."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Không có sách nào đang mở. Nhấn giữ một cuốn sách trong trình quản lý tệp và chọn Thông tin sách (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Không còn thẻ nào. Hãy đóng bản xem trước này."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Không có tham số chung nào khả dụng cho trình xử lý %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Không có thư mục nào khả dụng cho việc xuất thẻ ghi nhớ."
+
+msgid "No highlight to annotate"
+msgstr "Không có đoạn đánh dấu để chú thích"
+
+msgid "No models available."
+msgstr "Không có mô hình nào khả dụng."
+
+msgid "No models matching \"%1\"."
+msgstr "Không có mô hình nào khớp với \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Không có đường dẫn nào khả dụng cho ghi chú AI mặc định."
+
+msgid "No response received."
+msgstr "Không nhận được phản hồi."
+
+msgid "No text left to annotate"
+msgstr "Không còn văn bản để chú thích"
+
+msgid "No text selected"
+msgstr "Chưa chọn văn bản nào"
+
+msgid "No text to annotate"
+msgstr "Không có văn bản để chú thích"
+
+msgid "No valid custom prompt found"
+msgstr "Không tìm thấy prompt tùy chỉnh hợp lệ"
+
+msgid "No word to add"
+msgstr "Không có từ để thêm"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "Not found."
+msgstr "Không tìm thấy."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"CẬP NHẬT OTA THÀNH CÔNG.\n"
+" Cần khởi động lại."
+
+msgid "OTA Update"
+msgstr "Cập nhật OTA"
+
+msgid "OTA update canceled."
+msgstr "Đã hủy cập nhật OTA."
+
+msgid "OTA update failed: %1"
+msgstr "Cập nhật OTA thất bại: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Cập nhật OTA thất bại: đầu vào không hợp lệ %1. Hãy dùng một nhánh, tag, user/repo hoặc user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Chỉ hành động 'Translate' tích hợp sẵn (hành động được thay thế bởi \"Sử dụng Trợ lý AI cho 'Translate'\") tuân theo công tắc này: kết quả của nó được lưu làm ghi chú của đoạn tô sáng mới cho vùng chọn và hiển thị trong lớp phủ nổi nhỏ phía trên, thay vì cửa sổ kết quả. Các nút Dịch riêng của Trợ lý luôn mở cửa sổ kết quả. Khi lưu thất bại, cửa sổ kết quả sẽ mở như bình thường."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Chỉ được dùng bởi các prompt có bật ngữ cảnh sách (mặc định: Giải thích, Bối cảnh lịch sử, Tóm tắt, Điểm chính và ELI5). Khi bật, văn bản của trang được tô sáng và các trang liền kề sẽ được gửi tới AI làm tham chiếu nền. Yêu cầu phải chọn văn bản và làm tăng lượng token sử dụng."
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Open conflict or mystery:"
+msgstr "Xung đột hoặc bí ẩn còn bỏ ngỏ:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "API Chat Completions tương thích với OpenAI"
+
+msgid "Other Settings"
+msgstr "Cài đặt khác"
+
+msgid "Outstanding questions:"
+msgstr "Những câu hỏi còn bỏ ngỏ:"
+
+msgid "Page"
+msgstr "Trang"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Từ loại & Thì"
+
+msgid "Pick one via Browse Models"
+msgstr "Chọn một qua Duyệt Mô hình"
+
+msgid "Platform"
+msgstr "Nền tảng"
+
+msgid "Please enter a note before saving."
+msgstr "Vui lòng nhập ghi chú trước khi lưu."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Vui lòng mở sách này và bắt đầu đọc trước khi yêu cầu tóm tắt."
+
+msgid "Plot Summary"
+msgstr "Tóm tắt cốt truyện"
+
+msgid "Plugin is not configured."
+msgstr "Plugin chưa được cấu hình."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Thêm siêu dữ liệu sách (tiêu đề, tác giả và vị trí đọc hiện tại, bao gồm cả chương) vào đầu các prompt có bật ngữ cảnh sách (mặc định: Giải thích, Bối cảnh lịch sử, Tóm tắt, Điểm chính và ELI5). Có thể ghi đè hành vi của từng prompt bằng use_book_context trong tệp cấu hình."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Danh sách mục từ điển AI có sẵn."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Trạng thái cảm xúc/giọng điệu bao trùm:"
+
+msgid "Pronunciation"
+msgstr "Phát âm"
+
+msgid "Protagonist's current objective:"
+msgstr "Mục tiêu hiện tại của nhân vật chính:"
+
+msgid "Protocol: %1"
+msgstr "Giao thức: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Nhà cung cấp %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Nhà cung cấp %1 CHƯA ĐƯỢC CẤU HÌNH"
+
+msgid "Provider API"
+msgstr "API nhà cung cấp"
+
+msgid "Provider Name"
+msgstr "Tên nhà cung cấp"
+
+msgid "Provider data not initialized."
+msgstr "Dữ liệu nhà cung cấp chưa được khởi tạo."
+
+msgid "Provider name is required."
+msgstr "Tên nhà cung cấp là bắt buộc."
+
+msgid "Provider not found."
+msgstr "Không tìm thấy nhà cung cấp."
+
+msgid "Provider record must be a table."
+msgstr "Bản ghi nhà cung cấp phải là một bảng."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Không tìm thấy cài đặt nhà cung cấp cho: %1. Vui lòng kiểm tra tệp configuration.lua của bạn."
+
+msgid "Providers and Models"
+msgstr "Nhà cung cấp và Mô hình"
+
+msgid "Publication Date"
+msgstr "Ngày xuất bản"
+
+msgid "Publisher"
+msgstr "Nhà xuất bản"
+
+msgid "Purge"
+msgstr "Xóa sạch"
+
+msgid "Purge Settings"
+msgstr "Xóa cài đặt"
+
+msgid "Question"
+msgstr "Câu hỏi"
+
+msgid "Quick Note"
+msgstr "Ghi chú nhanh"
+
+msgid "Quick note saved successfully"
+msgstr "Đã lưu ghi chú nhanh thành công"
+
+msgid "Re-immersion"
+msgstr "Tái hòa nhập"
+
+msgid "Reader settings are not available."
+msgstr "Cài đặt trình đọc không khả dụng."
+
+msgid "Reading progress"
+msgstr "Tiến độ đọc"
+
+msgid "Reasoning Option"
+msgstr "Tùy chọn Lập luận"
+
+msgid "Reasoning Options - %1"
+msgstr "Tùy chọn Lập luận - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Tóm tắt"
+
+msgid "Recap (AI)"
+msgstr "Tóm tắt (AI)"
+
+msgid "Remove"
+msgstr "Xóa"
+
+msgid "Remove Card %1?"
+msgstr "Xóa thẻ %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Xóa [%s] khỏi menu tô sáng?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Đã xóa <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Yêu cầu đã bị người dùng hủy."
+
+msgid "Request cancelled by user."
+msgstr "Yêu cầu đã bị người dùng hủy."
+
+msgid "Request failed: %1"
+msgstr "Yêu cầu thất bại: %1"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Reset Assistant Settings"
+msgstr "Đặt lại Cài đặt Trợ lý"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Đặt lại tất cả cài đặt của assistant.koplugin?\n"
+"\n"
+"Thao tác này sẽ khôi phục plugin về cài đặt gốc. Các nhà cung cấp, khóa API và thông tin xác thực công cụ tìm kiếm được thêm qua giao diện Cài đặt sẽ bị xóa.\n"
+"Tệp configuration.lua sẽ được giữ nguyên."
+
+msgid "Response Font: %1"
+msgstr "Phông chữ phản hồi: %1"
+
+msgid "Response Settings"
+msgstr "Cài đặt phản hồi"
+
+msgid "Response Text Font Size"
+msgstr "Cỡ chữ văn bản phản hồi"
+
+msgid "Right to Left"
+msgstr "Phải sang trái"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Vai trò & Chức năng"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Chuyển các đoạn chọn ngắn đến Từ điển AI thay vì Trình dịch.\n"
+"\n"
+"- Được tính là ngắn: tối đa 5 từ; với văn bản CJK không có dấu\n"
+"  phân cách từ, tối đa 8 ký tự.\n"
+"- Đoạn chọn ngắn sẽ mở Từ điển AI; đoạn chọn dài hơn sẽ\n"
+"  được dịch như bình thường."
+
+msgid "Runtime"
+msgstr "Thời gian chạy"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Save conversation to"
+msgstr "Lưu hội thoại vào"
+
+msgid "Saved as Annotation"
+msgstr "Đã lưu thành chú thích"
+
+msgid "Saved to: %1"
+msgstr "Đã lưu vào: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Lưu cuộc trò chuyện vào Ghi chú AI"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Lưu từ vào trình tạo từ vựng"
+
+msgid "Scroll"
+msgstr "Cuộn"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Search Models"
+msgstr "Tìm kiếm mô hình"
+
+msgid "Search keywords are empty."
+msgstr "Từ khóa tìm kiếm trống."
+
+msgid "Search tool data not initialized."
+msgstr "Dữ liệu công cụ tìm kiếm chưa được khởi tạo."
+
+msgid "Search tool not found."
+msgstr "Không tìm thấy công cụ tìm kiếm."
+
+msgid "Search tool record must be a table."
+msgstr "Bản ghi công cụ tìm kiếm phải là một bảng."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Đang tìm kiếm với %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Chọn ghi chú AI"
+
+msgid "Select a model:"
+msgstr "Chọn mô hình:"
+
+msgid "Set"
+msgstr "Đặt"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Đặt siêu dữ liệu sách?\n"
+"Tiêu đề: %1\n"
+"Tác giả: %2"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Show Follow-up Questions"
+msgstr "Hiển thị các câu hỏi tiếp theo"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Hiển thị văn bản được tô sáng ở trên cùng"
+
+msgid "Show Reasoning"
+msgstr "Hiển thị suy luận"
+
+msgid "Show Reasoning Text"
+msgstr "Hiển thị văn bản suy luận"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Hiển thị quá trình suy nghĩ sâu (suy luận) từ phản hồi của AI nếu có."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Hiển thị các câu hỏi tiếp theo liên quan đến nội dung phản hồi."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Chỉ hiển thị riêng câu trả lời: không có tiêu đề Người dùng/Trợ lý, không có hàng nút đầu tiên, không có phần suy luận và không có câu hỏi tiếp theo. Chỉ giữ lại các hành động trên chính câu trả lời (Chú thích, Xây dựng từ vựng) bên cạnh nút Đóng. Tắt Văn bản suy luận và Câu hỏi tiếp theo khi chế độ này đang bật."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Hiển thị văn bản mà prompt đã trỏ tới thành một khối riêng ở đầu lượt, phía trên câu hỏi, để có thể so sánh bản gốc với câu trả lời. Bong bóng câu hỏi sau đó sẽ không lặp lại văn bản đó nữa."
+
+msgid "Similar Books Recommendations"
+msgstr "Gợi ý sách tương tự"
+
+msgid "Simplify"
+msgstr "Đơn giản hóa"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Tra từ điển thông minh cho 'Dịch'"
+
+msgid "Standard - standard definitions"
+msgstr "Tiêu chuẩn - định nghĩa tiêu chuẩn"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Stopped Reason: "
+msgstr "Lý do dừng: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Tự động cuộn văn bản stream"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Luồng dữ liệu kết thúc mà không có nội dung và không có lời gọi công cụ."
+
+msgid "Stream failed with no error message."
+msgstr "Luồng dữ liệu thất bại mà không có thông báo lỗi."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Cấu trúc & Mệnh đề"
+
+msgid "Summarize"
+msgstr "Tóm tắt"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Tóm tắt bằng Đánh dấu & Ghi chú"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Tóm tắt cuốn sách sử dụng các đoạn đánh dấu và ghi chú của bạn."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Tóm tắt sách, tiểu sử tác giả, bối cảnh lịch sử và danh sách các sách tương tự được đề xuất kèm mô tả."
+
+msgid "Switch"
+msgstr "Chuyển"
+
+msgid "Synonyms"
+msgstr "Từ đồng nghĩa"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Tóm tắt nhanh"
+
+msgid "Take Quick Notes"
+msgstr "Ghi chú nhanh"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Ghi chú nhanh sẽ được lưu vào Ghi chú AI của bạn."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Chạm vào một thẻ để sửa hoặc xóa thẻ đó."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Thuật ngữ X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Thuật ngữ & Khái niệm"
+
+msgid "Test"
+msgstr "Kiểm tra"
+
+msgid "Text Appearance"
+msgstr "Diện mạo văn bản"
+
+msgid "Text Direction: %1"
+msgstr "Hướng văn bản: %1"
+
+msgid "Text Size: %1"
+msgstr "Cỡ chữ: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Văn bản đã được sao chép vào bộ nhớ tạm"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Phản hồi của AI chứa JSON thẻ ghi nhớ không hợp lệ."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Phản hồi của AI chứa quá nhiều thẻ ghi nhớ."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Phản hồi của AI không chứa thẻ ghi nhớ nào."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Phản hồi của AI không chứa dữ liệu thẻ ghi nhớ hợp lệ."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "'Translate' tích hợp sẵn sẽ lưu kết quả thành chú thích và hiển thị trong lớp phủ nhỏ."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Không tìm thấy trình xử lý cho %1. Vui lòng đảm bảo trình xử lý tồn tại trong thư mục api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Mô hình không thể nhận dạng cuốn sách này."
+
+msgid "Thinking ..."
+msgstr "Đang suy luận ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Không thể đọc nội dung của cuốn sách này từ trình quản lý tệp. Hãy mở sách và dùng Nhận diện sách này."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Nút này tạo một ghi chú nhanh với văn bản được tô sáng."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Tệp này là %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Bạn có chắc muốn mở tệp này không?\n"
+"\n"
+"Mở tệp lớn có thể mất một chút thời gian."
+
+msgid "This is a custom prompt"
+msgstr "Đây là một lời nhắc tùy chỉnh"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Lời nhắc này hoạt động như một từ điển nhận biết nội dung sách cho đoạn văn bản được tô sáng, cho đến một từ hoặc cụm từ."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Lời nhắc này phân tích ngữ pháp của văn bản được tô sáng, đưa ra giải thích chi tiết về cấu trúc và các lỗi ngữ pháp nếu có."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Lời nhắc này phân tích từ vựng của văn bản được tô sáng, xác định các từ phức tạp và cung cấp định nghĩa, từ đồng nghĩa cũng như ví dụ sử dụng."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Lời nhắc này tạo ra một hệ thống có cấu trúc để tạo định nghĩa theo ngữ cảnh cho các từ hoặc cụm từ trong văn học bằng cách phân tích thuật ngữ được tô sáng trong văn bản xung quanh nó, nhằm cung cấp các giải thích sắc thái bao gồm cả nghĩa đen lẫn ý nghĩa ngữ cảnh."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Lời nhắc này giải thích văn bản được tô sáng như thể đang nói với một đứa trẻ năm tuổi, đơn giản hóa các khái niệm phức tạp thành những thuật ngữ dễ hiểu."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Lời nhắc này giải thích chi tiết văn bản được tô sáng, đảm bảo sự rõ ràng và dễ hiểu."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Lời nhắc này trích xuất và liệt kê các điểm chính từ văn bản được tô sáng, đảm bảo sự rõ ràng và có tổ chức."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Lời nhắc này tạo ra một bài viết toàn diện theo phong cách Wikipedia dựa trên văn bản được tô sáng, đảm bảo tính chính xác về mặt sự kiện và tính trung lập."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Lời nhắc này cung cấp bối cảnh lịch sử chi tiết cho văn bản được tô sáng, giải thích ý nghĩa và bối cảnh của nó."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Lời nhắc này đơn giản hóa văn bản được tô sáng để dễ hiểu hơn."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Lời nhắc này tóm tắt văn bản được tô sáng, nắm bắt các ý chính và chi tiết thiết yếu."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Lời nhắc này dịch văn bản được tô sáng sang ngôn ngữ khác."
+
+msgid "Timeline"
+msgstr "Dòng thời gian"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Mẹo: nhập user/repo cho một bản fork (nhánh main) hoặc user/repo@branch cho một nhánh hoặc tag cụ thể."
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Siêu dữ liệu tiêu đề hoặc tác giả bị thiếu hoặc chưa đầy đủ, nên kết quả của AI có thể không đáng tin cậy. Hãy dùng Nhận dạng (AI) để đặt trước."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Để nhập vào AnkiDroid, hãy chọn tệp TSV tại:\n"
+"%1\n"
+"\n"
+"Đặt dấu phân cách là Tab, chọn kiểu ghi chú Basic, gán trường 1 vào Front và trường 2 vào Back, sau đó chọn một bộ thẻ và nhập. Tệp không có dòng tiêu đề; mỗi dòng là một thẻ."
+
+msgid "To-Do / Action Items"
+msgstr "Việc cần làm / Mục hành động"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Quá nhiều vòng gọi công cụ; đang hủy bỏ."
+
+msgid "Tool call did not include id."
+msgstr "Lệnh gọi công cụ không bao gồm id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Lệnh gọi công cụ không bao gồm từ khóa tìm kiếm."
+
+msgid "Translate"
+msgstr "Dịch"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Dịch (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Dịch mô tả sách bằng AI."
+
+msgid "Translation"
+msgstr "Bản dịch"
+
+msgid "Type your question here"
+msgstr "Nhập câu hỏi của bạn tại đây"
+
+msgid "Type your question here..."
+msgstr "Nhập câu hỏi của bạn tại đây..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Tác giả không rõ"
+
+msgid "Unknown Title"
+msgstr "Tiêu đề không rõ"
+
+msgid "Unknown error"
+msgstr "Lỗi không xác định"
+
+msgid "Unknown search tool: %1"
+msgstr "Công cụ tìm kiếm không xác định: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Giao thức API không được hỗ trợ."
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Mẹo sử dụng\n"
+"\n"
+"Chọn:\n"
+"Bôi đen văn bản (hoặc một từ) trong sách, sau đó nhấn [Trợ lý AI] trong menu hiện ra.\n"
+"\n"
+"Nhấn giữ:\n"
+"- Trên nút Prompt: Thêm vào menu bôi đen.\n"
+"- Trên nút menu bôi đen để xóa nó.\n"
+"- Trên nút Đóng để quay lại sách trong 1 bước.\n"
+"\n"
+"Nhấn giữ rất lâu (trên 3 giây):\n"
+"Trên một từ đơn trong sách để hiển thị menu bôi đen (thay vì từ điển).\n"
+"\n"
+"Vuốt nhiều lần (ví dụ: %1, %2, %3):\n"
+"Trên hộp thoại kết quả để đóng (vì nút Đóng ở xa khó với tới).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Sử dụng Trợ lý AI cho 'Dịch'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Dùng nội dung sách cho X-Ray và Tóm tắt"
+
+msgid "Use web search"
+msgstr "Sử dụng tìm kiếm web"
+
+msgid "User:"
+msgstr "Người dùng:"
+
+msgid "Version Info"
+msgstr "Thông tin phiên bản"
+
+msgid "View"
+msgstr "Xem"
+
+msgid "Vocabulary"
+msgstr "Từ vựng"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Xây dựng từ vựng"
+
+msgid "Waiting for the model ..."
+msgstr "Đang chờ mô hình ..."
+
+msgid "Web Search"
+msgstr "Tìm kiếm web"
+
+msgid "Web Search %1 %2"
+msgstr "Tìm kiếm web %1 %2"
+
+msgid "WebSearch API"
+msgstr "API Tìm kiếm web"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Nó là gì"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Khi được bật, tính năng Tóm tắt và X-Ray sẽ tự động đưa nội dung sách tính đến vị trí đọc hiện tại của bạn vào làm ngữ cảnh. Điều này chỉ ảnh hưởng đến các tính năng ở cấp sách, không ảnh hưởng đến các lệnh trong menu đánh dấu, và làm tăng đáng kể lượng token sử dụng."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Nơi câu chuyện dừng lại:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Dạng từ & Từ gốc"
+
+msgid "Word Origin"
+msgstr "Nguồn gốc từ"
+
+msgid "Write a question"
+msgstr "Viết câu hỏi"
+
+msgid "Write an answer"
+msgstr "Viết câu trả lời"
+
+msgid "Write quick notes here"
+msgstr "Viết ghi chú nhanh tại đây"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Bạn vừa mới bắt đầu đọc cuốn sách này (đã đọc chưa đến 3%). Có lẽ nên bắt đầu đọc trước thì hơn. Bạn vẫn muốn AI tóm tắt lại chứ?"
+
+msgid "Your API key"
+msgstr "Khóa API của bạn"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Các prompt của riêng bạn được định nghĩa trong tệp cấu hình"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "archive không phải là gói assistant.koplugin hợp lệ"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "nhánh, tag, user/repo hoặc user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: các nhà cung cấp mô hình không hợp lệ."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "ví dụ: google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: không thể phân tích dữ liệu trả về"
+
+msgid "invalid repository or branch/tag"
+msgstr "kho lưu trữ hoặc nhánh/tag không hợp lệ"

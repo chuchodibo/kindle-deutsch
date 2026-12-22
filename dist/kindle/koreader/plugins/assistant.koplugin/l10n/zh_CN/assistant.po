@@ -1,0 +1,1750 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 02:44+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: 简体中文 (AI translation)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " - p. %1/%2"
+msgstr " - 第 %1/%2 页"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "书籍的“X-Ray”摘要，按特定部分组织，如人物、地点、主题、术语与概念、时间线和重新沉浸。"
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### 您可能会对这些主题感兴趣："
+
+msgid "%1 - choose an action"
+msgstr "%1 - 选择操作"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 处理器不支持连接测试"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "“翻译”存为标注"
+
+msgid "(No response)"
+msgstr "（无回答）"
+
+msgid "(empty response body)"
+msgstr "（空响应体）"
+
+msgid "(none)"
+msgstr "（无）"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1：</b> %2\n"
+"\n"
+"将此按钮添加到高亮菜单？"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI 笔记文件：</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API 繁忙</b>\n"
+"已尝试 %1/%2 次 … (%d 秒后重试)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API 错误</b>\n"
+"%1\n"
+"\n"
+"<b>提供商：</b> %2\n"
+"<b>模型：</b> %3\n"
+"\n"
+"请在设置对话框中尝试其他提供商。"
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API 返回错误</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API 未返回可用的回答</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>正在为 Term X-Ray 分析书籍上下文...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>就本书提问：</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>无法访问默认日志文件夹：%1</b>\n"
+"将使用原始位置。"
+
+msgid "<b>Detail:</b>"
+msgstr "<b>详情：</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>正在下载…</b>\n"
+"<b>URL：</b>%1\n"
+"<b>分支/标签：</b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>错误：</b>未收到任何闪卡"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>错误：</b>未收到响应"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>正在获取模型...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>正在安装 %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>模型回复：</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>尚未设置服务提供商。</b>\n"
+"请在设置或 configuration.lua 中添加服务提供商。"
+
+msgid "<b>Parameters</b>"
+msgstr "<b>参数</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>推理过程（无最终回答）</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>推理：</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>请求</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>响应</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>正在测试连接……</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>未知功能类型：</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "检测到 %1 插件的新版本（%2）。请更新！"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "截至当前阅读进度的、非常简短且无剧透的书籍摘要。"
+
+msgid "AI Assistant"
+msgstr "AI 助手"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI 助手：检查更新失败：%1"
+
+msgid "AI Dictionary"
+msgstr "AI 词典"
+
+msgid "AI Language: "
+msgstr "AI 语言： "
+
+msgid "AI Note Name"
+msgstr "AI 笔记名称"
+
+msgid "AI Notes"
+msgstr "AI 笔记"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI 笔记（AI 对话记录）"
+
+msgid "AI Notes Folder"
+msgstr "AI 笔记文件夹"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI 笔记文件夹：%1"
+
+msgid "AI Notes Settings"
+msgstr "AI 笔记设置"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI 笔记文件夹路径：\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI 笔记就是你的对话记录：AI 的回答和速记会追加到其中。你可以创建多个 AI 笔记来整理记录。"
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI 笔记路径不是目录：%1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI 笔记保存失败，继续……"
+
+msgid "AI Notes: %1"
+msgstr "AI 笔记：%1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "下次打开长时间未读的图书时，将启用 AI 回顾。"
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI 回顾"
+
+msgid "AI Response Language"
+msgstr "AI 回复语言"
+
+msgid "AI Response Language Setting"
+msgstr "AI 回复语言设置"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI 术语 X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI 维基百科"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI 正在响应"
+
+msgid "AI note name cannot be empty."
+msgstr "AI 笔记名称不能为空。"
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI 笔记名称不能包含“..”。"
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI 笔记名称不能包含路径分隔符。"
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI 笔记名称不能以空格或句点结尾。"
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI 笔记名称包含文件系统不支持的字符。"
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI 笔记名称已被文件系统保留。"
+
+msgid "AI note name must be text."
+msgstr "AI 笔记名称必须为文本。"
+
+msgid "AI note path is not a file: %1"
+msgstr "AI 笔记路径不是文件：%1"
+
+msgid "AI note path is unavailable."
+msgstr "AI 笔记路径不可用。"
+
+msgid "API Key"
+msgstr "API 密钥"
+
+msgid "API error: %1"
+msgstr "API 错误：%1"
+
+msgid "API key is required for %1."
+msgstr "%1 需要 API 密钥。"
+
+msgid "API key is required."
+msgstr "API 密钥必填。"
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "%1 的 API 密钥不能包含空格或换行符。"
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API 密钥不能包含空格或换行符。"
+
+msgid "About the Author"
+msgstr "关于作者"
+
+msgid "Actionable Takeaways"
+msgstr "可执行要点"
+
+msgid "Active: %1"
+msgstr "当前：%1"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Add %1"
+msgstr "添加 %1"
+
+msgid "Add %1 Provider"
+msgstr "添加 %1 服务商"
+
+msgid "Add Book Metadata as Context"
+msgstr "将书籍元数据作为上下文"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "添加邻近页面文本作为上下文"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"从主菜单添加提供商：\n"
+"%1 -> AI 助手 -> 设置 -> API 提供商"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "已添加 <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "已添加到生词本"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "只要查询结果一出现，就将你在词典中查询的每个单词添加到生词本。"
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "对书中你的高亮、批注和 AI 笔记内容进行分析。"
+
+msgid "Annotate"
+msgstr "添加批注"
+
+msgid "Annotation added successfully"
+msgstr "批注添加成功"
+
+msgid "Answer"
+msgstr "答案"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"确定要清除助手插件的设置吗？\n"
+"这会将助手插件重置为首次安装时的状态。\n"
+"\n"
+"configuration.lua 不受影响，仅清除设置。"
+
+msgid "Ask"
+msgstr "提问"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "再问一个问题"
+
+msgid "Ask a Question"
+msgstr "提问"
+
+msgid "Ask a general question"
+msgstr "提出一般性问题"
+
+msgid "Ask a question about the highlighted text"
+msgstr "就高亮文本提问"
+
+msgid "Ask anything about this book..."
+msgstr "询问关于本书的任何问题..."
+
+msgid "Ask anything..."
+msgstr "询问任何问题..."
+
+msgid "Ask the AI a question"
+msgstr "向 AI 提问"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "让 AI 根据开头文本识别当前打开书籍的标题和作者。"
+
+msgid "Assistant settings are not available."
+msgstr "助手设置不可用。"
+
+msgid "Attach Prior Text"
+msgstr "附加上文"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "将答案作为笔记附加到当前高亮，然后关闭此窗口"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Auto"
+msgstr "自动"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "自动将单词加入生词本"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "打开长时间未读的图书时自动生成回顾"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "自动将对话保存到 AI 笔记"
+
+msgid "Base URL"
+msgstr "基础 URL"
+
+msgid "Base URL is required for %1."
+msgstr "%1 需要基础 URL。"
+
+msgid "Base URL is required."
+msgstr "基础 URL 必填。"
+
+msgid "Base URL must not contain spaces."
+msgstr "Base URL 不能包含空格。"
+
+msgid "Base URL must start with http:// or https://"
+msgstr "基础 URL 必须以 http:// 或 https:// 开头"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "基础 URL，例如 https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "书籍分析"
+
+msgid "Book Info (AI)"
+msgstr "图书信息 (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "书籍信息"
+
+msgid "Book Insights"
+msgstr "书籍洞察"
+
+msgid "Book Summary & Recs"
+msgstr "书籍摘要与推荐"
+
+msgid "Book metadata updated."
+msgstr "书籍元数据已更新。"
+
+msgid "Both Question and Answer are required."
+msgstr "问题和答案均为必填项。"
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "未找到分支/标签“%1”。"
+
+msgid "Browse Models"
+msgstr "浏览模型"
+
+msgid "Browse available models from the current provider"
+msgstr "浏览当前服务商提供的可用模型"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"内置搜索使用提供商的原生搜索工具：\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses（OpenAI Responses API）\n"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"卡片 %1\n"
+"问题：%2\n"
+"答案：%3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "角色"
+
+msgid "Checking for updates..."
+msgstr "正在检查更新..."
+
+msgid "Choose Definition Sections"
+msgstr "选择释义部分"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "选择将笔记保存到哪个 AI 笔记。"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Composing answer ..."
+msgstr "正在生成回答 ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "简洁 - 用简短的句子回答"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "未找到配置。请先设置 configuration.lua。"
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "配置 AI 大语言模型的回复语言。默认使用 KOReader 界面语言。"
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "配置的 AI 笔记文件夹无法访问：%1"
+
+msgid "Connection test successful."
+msgstr "连接测试成功。"
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "上下文限制"
+
+msgid "Context Settings"
+msgstr "上下文设置"
+
+msgid "Contextual Connections"
+msgstr "上下文关联"
+
+msgid "Contextual Notes"
+msgstr "情境笔记"
+
+msgid "Contextual Notes / Reflections"
+msgstr "情境笔记/反思"
+
+msgid "Continue"
+msgstr "继续"
+
+msgid "Contradictions / Open Questions"
+msgstr "矛盾/未解问题"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "对话已保存到 AI 笔记"
+
+msgid "Copied to clipboard."
+msgstr "已复制到剪贴板。"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copy to Clipboard"
+msgstr "复制到剪贴板"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "核心论点"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "核心思想"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "无法为闪卡导出选择唯一的文件名。"
+
+msgid "Could not close AI note file."
+msgstr "无法关闭 AI 笔记文件。"
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "无法创建 AI 笔记文件夹：%1"
+
+msgid "Could not create AI note."
+msgstr "无法创建 AI 笔记。"
+
+msgid "Could not create AI note: %1"
+msgstr "无法创建 AI 笔记：%1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "无法创建 TSV 文件：%1"
+
+msgid "Could not extract text from this book."
+msgstr "无法从本书中提取文本。"
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "无法完成 TSV 文件的写入：%1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "无法列出 AI 笔记文件夹：%1"
+
+msgid "Could not open AI note file."
+msgstr "无法打开 AI 笔记文件。"
+
+msgid "Could not parse the identification result."
+msgstr "无法解析识别结果。"
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"无法保存到所选的 AI 笔记。\n"
+"已保存到：%1"
+
+msgid "Could not select AI note."
+msgstr "无法选择 AI 笔记。"
+
+msgid "Could not write AI note file."
+msgstr "无法写入 AI 笔记文件。"
+
+msgid "Create"
+msgstr "创建"
+
+msgid "Create an AI note."
+msgstr "创建 AI 笔记。"
+
+msgid "Cultural Significance"
+msgstr "文化意义"
+
+msgid "Current Chapter Only"
+msgstr "仅当前章节"
+
+msgid "Current version:"
+msgstr "当前版本："
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Custom Prompt"
+msgstr "自定义提示词"
+
+msgid "Custom Prompts"
+msgstr "自定义提示词"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"删除文件？\n"
+"%1\n"
+"此操作不可撤销。"
+
+msgid "Delete provider %1?"
+msgstr "删除提供商 %1？"
+
+msgid "Description: %1"
+msgstr "简介：%1"
+
+msgid "Development branch:"
+msgstr "开发分支："
+
+msgid "Device"
+msgstr "设备"
+
+msgid "Dictionary"
+msgstr "词典"
+
+msgid "Dictionary Language"
+msgstr "词典语言"
+
+msgid "Dictionary Popup Buttons"
+msgstr "词典弹窗按钮"
+
+msgid "Dictionary Settings"
+msgstr "词典设置"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"词典还是翻译？\n"
+"\n"
+"所选内容看起来是一个单词或短语。\n"
+"\n"
+"稍后可在 设置 > 其他设置 > 针对“翻译”的智能词典查询 中更改。"
+
+msgid "Display name"
+msgstr "显示名称"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"需要 AI 回顾吗？\n"
+"关于 %1，作者 %2。\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5（简单解释）"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit %1"
+msgstr "编辑 %1"
+
+msgid "Edit Card %1"
+msgstr "编辑卡片 %1"
+
+msgid "Empty Error"
+msgstr "空错误"
+
+msgid "Enable Stream Response"
+msgstr "启用流式响应"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "使用 AI 提升您的 KOReader 体验"
+
+msgid "Enter Model ID"
+msgstr "输入模型 ID"
+
+msgid "Enter a question before proceeding."
+msgstr "请先输入问题再继续。"
+
+msgid "Enter a question to ask the AI."
+msgstr "输入要向 AI 提出的问题。"
+
+msgid "Enter a word to look up..."
+msgstr "输入要查询的单词..."
+
+msgid "Enter text to search for"
+msgstr "输入要搜索的文本"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "时代与背景"
+
+msgid "Error Correction (If Applicable)"
+msgstr "错误纠正（如适用）"
+
+msgid "Error Message"
+msgstr "错误信息"
+
+msgid "Essential Facts & Conclusions"
+msgstr "关键事实与结论"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "演变与关联"
+
+msgid "Example"
+msgstr "示例"
+
+msgid "Explain"
+msgstr "解释"
+
+msgid "Export to AnkiDroid"
+msgstr "导出到 AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "获取模型失败"
+
+msgid "Failed to save provider."
+msgstr "保存提供商失败。"
+
+msgid "Failed to save search tool."
+msgstr "保存搜索工具失败。"
+
+msgid "Failed to start subprocess for request"
+msgstr "无法为请求启动子进程"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"文件不存在。\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "筛选：“%1”"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Find first"
+msgstr "查找第一个"
+
+msgid "Find next"
+msgstr "查找下一个"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "闪卡 %1 缺少问题或答案。"
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "闪卡 %1 不是有效的问答卡片。"
+
+msgid "Flashcards"
+msgstr "闪卡"
+
+msgid "Flashcards exported to %1"
+msgstr "闪卡已导出到 %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "详情请参阅 github 上的“Configuration”wiki 页面。"
+
+msgid "Full - full definitions"
+msgstr "完整 - 完整释义"
+
+msgid "Fun Analogy"
+msgstr "有趣类比"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "通用对话"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"通常<b>不要</b>选择多个——请选择与你的模型和平台相匹配的参数。错误的参数可能会导致 API 报错。 \n"
+"\n"
+"所选项会覆盖配置中的 additional_parameters。如果所选项具有相同的键，则只会使用列表中的最后一项。"
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "根据提供的文本生成简洁的问答闪卡。"
+
+msgid "Genre"
+msgstr "体裁"
+
+msgid "Grammar"
+msgstr "语法"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "处理程序 %1 不适用于提供商：%2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "未找到 %1 的处理程序。请检查您的 configuration.lua 文件。"
+
+msgid "Highlight & Note Analysis"
+msgstr "高亮与笔记分析"
+
+msgid "Highlight functionality not available"
+msgstr "高亮功能不可用"
+
+msgid "Highlighted text:"
+msgstr "高亮文本："
+
+msgid "Historical Context"
+msgstr "历史背景"
+
+msgid "Historical and Cultural Context"
+msgstr "历史文化背景"
+
+msgid "Identify (AI)"
+msgstr "识别（AI）"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "识别本书"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"通过实时网络结果提高回复准确性。\n"
+"注意：会产生更高的 token 用量和额外的 API 费用。"
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "根据开头文本推断当前打开书籍的标题和作者，并将其保存为自定义元数据。"
+
+msgid "Integrated Summary"
+msgstr "综合摘要"
+
+msgid "Invalid AI note entry."
+msgstr "无效的 AI 笔记条目。"
+
+msgid "Invalid AI note filename."
+msgstr "无效的 AI 笔记文件名。"
+
+msgid "Justify"
+msgstr "两端对齐"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "保持词典回答简短：每个部分最多一到两句话。"
+
+msgid "Key Points"
+msgstr "要点"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "关键要点"
+
+msgid "Large Streaming Window"
+msgstr "大流式窗口"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "上次阅读是在 %1 小时前。"
+
+msgid "Latest version:"
+msgstr "最新版本："
+
+msgid "Leave blank to use: %1"
+msgstr "留空以使用：%1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "将这些字段留空以使用界面语言：%1"
+
+msgid "Left to Right"
+msgstr "从左到右"
+
+msgid "Locations"
+msgstr "地点"
+
+msgid "Look Up"
+msgstr "查询"
+
+msgid "Main Themes"
+msgstr "主要主题"
+
+msgid "Markdown Engine"
+msgstr "Markdown 引擎"
+
+msgid "Meaning & Usage"
+msgstr "含义与用法"
+
+msgid "Metadata could not be saved."
+msgstr "无法保存元数据。"
+
+msgid "Minimalist Mode"
+msgstr "极简模式"
+
+msgid "Model"
+msgstr "模型"
+
+msgid "Model Built-In"
+msgstr "模型内置"
+
+msgid "Model reset: %1"
+msgstr "模型已重置：%1"
+
+msgid "Model: %1"
+msgstr "模型：%1"
+
+msgid "Models"
+msgstr "模型"
+
+msgid "Models: %1"
+msgstr "模型：%1"
+
+msgid "Models: %1 (matched)"
+msgstr "模型: %1 (已匹配)"
+
+msgid "Multiple AI Notes"
+msgstr "多个 AI 笔记"
+
+msgid "Narrative element in focus:"
+msgstr "当前重点叙事元素："
+
+msgid "New AI Note"
+msgstr "新建 AI 笔记"
+
+msgid "New AI Note..."
+msgstr "新建 AI 笔记..."
+
+msgid "No"
+msgstr "否"
+
+msgid "No AI Notes folder is set."
+msgstr "未设置 AI 笔记文件夹。"
+
+msgid "No AI notes yet"
+msgstr "还没有 AI 笔记"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "未配置有效的提供商。请在设置中添加一个。"
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI 笔记没有可用的基础文件夹。"
+
+msgid "No book is open."
+msgstr "没有打开任何书籍。"
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "当前没有打开的书。请在文件管理器中长按一本书，然后选择“图书信息 (AI)”。"
+
+msgid "No cards remain. Close this preview."
+msgstr "没有剩余的卡片。请关闭此预览。"
+
+msgid "No common parameters are available for handler %1."
+msgstr "处理程序 %1 没有可用的通用参数。"
+
+msgid "No folder is available for the flashcard export."
+msgstr "没有可用于闪卡导出的文件夹。"
+
+msgid "No highlight to annotate"
+msgstr "没有可批注的高亮内容"
+
+msgid "No models available."
+msgstr "没有可用模型。"
+
+msgid "No models matching \"%1\"."
+msgstr "没有匹配“%1”的模型。"
+
+msgid "No path is available for the default AI note."
+msgstr "默认 AI 笔记没有可用的路径。"
+
+msgid "No response received."
+msgstr "未收到响应。"
+
+msgid "No text left to annotate"
+msgstr "没有可批注的文本了"
+
+msgid "No text selected"
+msgstr "未选中文本"
+
+msgid "No text to annotate"
+msgstr "没有可批注的文本"
+
+msgid "No valid custom prompt found"
+msgstr "未找到有效的自定义提示词"
+
+msgid "No word to add"
+msgstr "没有可添加的单词"
+
+msgid "None"
+msgstr "无"
+
+msgid "Not found."
+msgstr "未找到。"
+
+msgid "OK"
+msgstr "确定"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA 更新成功。\n"
+"需要重启。"
+
+msgid "OTA Update"
+msgstr "OTA 更新"
+
+msgid "OTA update canceled."
+msgstr "OTA 更新已取消。"
+
+msgid "OTA update failed: %1"
+msgstr "OTA 更新失败：%1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA 更新失败：输入无效 %1。请使用分支、标签、user/repo 或 user/repo@branch。"
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "只有内置的“翻译”操作（即被“将 AI 助手用于‘翻译’”取代的那个）遵循此开关：其结果将保存为所选内容新建高亮的笔记，并显示在上方的小型悬浮窗中，而不是结果窗口。助手自带的翻译按钮始终会打开结果窗口。保存失败时，将照常打开结果窗口。"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "仅由启用了书籍上下文的提示词使用（默认包括：解释、历史背景、总结、要点和 ELI5）。启用后，高亮所在页面及其相邻页面的文本会作为背景参考发送给 AI。需要先选中文本，并且会增加 token 消耗。"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open conflict or mystery:"
+msgstr "未解决的冲突或谜团："
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI 兼容的 Chat Completions API"
+
+msgid "Other Settings"
+msgstr "其他设置"
+
+msgid "Outstanding questions:"
+msgstr "悬而未决的问题："
+
+msgid "Page"
+msgstr "页面"
+
+msgid "Parts of Speech & Tenses"
+msgstr "词性与时态"
+
+msgid "Pick one via Browse Models"
+msgstr "通过“浏览模型”选择一个"
+
+msgid "Platform"
+msgstr "平台"
+
+msgid "Please enter a note before saving."
+msgstr "保存前请输入笔记。"
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "请先打开这本书并开始阅读，然后再请求回顾。"
+
+msgid "Plot Summary"
+msgstr "情节摘要"
+
+msgid "Plugin is not configured."
+msgstr "插件未配置。"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "为启用了书籍上下文的提示词前置添加书籍元数据（书名、作者以及当前阅读位置，包括章节）（默认包括：解释、历史背景、总结、要点和 ELI5）。可在配置文件中通过 use_book_context 覆盖单个提示词的行为。"
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI 词典部分的预设列表。"
+
+msgid "Prevailing emotional state/tone:"
+msgstr "主导情绪/基调："
+
+msgid "Pronunciation"
+msgstr "发音"
+
+msgid "Protagonist's current objective:"
+msgstr "主角当前目标："
+
+msgid "Protocol: %1"
+msgstr "协议：%1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "服务商 %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "服务商 %1 未配置"
+
+msgid "Provider API"
+msgstr "提供商 API"
+
+msgid "Provider Name"
+msgstr "提供商名称"
+
+msgid "Provider data not initialized."
+msgstr "提供商数据未初始化。"
+
+msgid "Provider name is required."
+msgstr "提供商名称必填。"
+
+msgid "Provider not found."
+msgstr "未找到提供商。"
+
+msgid "Provider record must be a table."
+msgstr "提供商记录必须是表。"
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "未找到提供商 %1 的设置。请检查您的 configuration.lua 文件。"
+
+msgid "Providers and Models"
+msgstr "提供商和模型"
+
+msgid "Publication Date"
+msgstr "出版日期"
+
+msgid "Publisher"
+msgstr "出版社"
+
+msgid "Purge"
+msgstr "清除"
+
+msgid "Purge Settings"
+msgstr "清除设置"
+
+msgid "Question"
+msgstr "问题"
+
+msgid "Quick Note"
+msgstr "快速笔记"
+
+msgid "Quick note saved successfully"
+msgstr "快速笔记保存成功"
+
+msgid "Re-immersion"
+msgstr "重新沉浸"
+
+msgid "Reader settings are not available."
+msgstr "阅读设置不可用。"
+
+msgid "Reading progress"
+msgstr "阅读进度"
+
+msgid "Reasoning Option"
+msgstr "推理选项"
+
+msgid "Reasoning Options - %1"
+msgstr "推理选项 - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "回顾"
+
+msgid "Recap (AI)"
+msgstr "回顾 (AI)"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Remove Card %1?"
+msgstr "移除卡片 %1？"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "从高亮菜单中移除 [%s]？"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "已移除 <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "请求已被用户取消。"
+
+msgid "Request cancelled by user."
+msgstr "请求已被用户取消。"
+
+msgid "Request failed: %1"
+msgstr "请求失败：%1"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Reset Assistant Settings"
+msgstr "重置助手设置"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"重置所有 assistant.koplugin 设置？\n"
+"\n"
+"这将把插件恢复到出厂默认状态。通过设置界面添加的提供商、API 密钥和\n"
+"搜索工具凭据将被删除。\n"
+"文件 configuration.lua 将被保留。"
+
+msgid "Response Font: %1"
+msgstr "回复字体：%1"
+
+msgid "Response Settings"
+msgstr "响应设置"
+
+msgid "Response Text Font Size"
+msgstr "回复文本字号"
+
+msgid "Right to Left"
+msgstr "从右到左"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "角色与功能"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"将较短的所选内容交给 AI 词典而非翻译器处理。\n"
+"\n"
+"- 视为短内容：最多 5 个单词；对于没有单词分隔符的\n"
+"  CJK 文本，最多 8 个字符。\n"
+"- 短内容会打开 AI 词典；较长的内容\n"
+"  照常翻译。"
+
+msgid "Runtime"
+msgstr "运行时"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save conversation to"
+msgstr "将对话保存到"
+
+msgid "Saved as Annotation"
+msgstr "已存为标注"
+
+msgid "Saved to: %1"
+msgstr "已保存到：%1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "将对话保存到 AI 笔记"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "将单词保存到生词本"
+
+msgid "Scroll"
+msgstr "滚动"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Search Models"
+msgstr "搜索模型"
+
+msgid "Search keywords are empty."
+msgstr "搜索关键词为空。"
+
+msgid "Search tool data not initialized."
+msgstr "搜索工具数据未初始化。"
+
+msgid "Search tool not found."
+msgstr "未找到搜索工具。"
+
+msgid "Search tool record must be a table."
+msgstr "搜索工具记录必须是表格。"
+
+msgid "Searching with %1 ... [%2]"
+msgstr "正在使用 %1 搜索 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "选择 AI 笔记"
+
+msgid "Select a model:"
+msgstr "选择模型："
+
+msgid "Set"
+msgstr "设置"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"要设置书籍元数据吗？\n"
+"标题：%1\n"
+"作者：%2"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Show Follow-up Questions"
+msgstr "显示后续问题"
+
+msgid "Show Highlighted Text at Top"
+msgstr "在顶部显示高亮文本"
+
+msgid "Show Reasoning"
+msgstr "显示推理过程"
+
+msgid "Show Reasoning Text"
+msgstr "显示推理文本"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "如果 AI 响应中存在深度思考过程（推理），则显示。"
+
+msgid "Show follow up questions related to the response content."
+msgstr "显示与响应内容相关的后续问题。"
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "仅显示回答本身:不显示用户/助手标题、不显示首行按钮、不显示推理内容,也不显示追问。仅保留回答本身的操作(批注、生词本),与关闭按钮相邻。启用时会关闭推理文本和追问功能。"
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "将提示词所指向的文本作为独立区块显示在本轮对话的顶部、问题上方，以便将原文与回答进行对比。提问气泡中便不再重复显示该文本。"
+
+msgid "Similar Books Recommendations"
+msgstr "相似书籍推荐"
+
+msgid "Simplify"
+msgstr "简化"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "针对“翻译”的智能词典查询"
+
+msgid "Standard - standard definitions"
+msgstr "标准 - 标准释义"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stopped Reason: "
+msgstr "停止原因： "
+
+msgid "Stream Text Auto Scroll"
+msgstr "流式文本自动滚动"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "流式传输结束，但无内容且无工具调用。"
+
+msgid "Stream failed with no error message."
+msgstr "流式传输失败，且无错误信息。"
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "结构与从句"
+
+msgid "Summarize"
+msgstr "总结"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "使用高亮和笔记生成摘要"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "使用您的高亮和笔记生成的书籍摘要。"
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "书籍摘要、作者简介、历史背景，以及带描述的类似书籍推荐列表。"
+
+msgid "Switch"
+msgstr "切换"
+
+msgid "Synonyms"
+msgstr "同义词"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "太长不看"
+
+msgid "Take Quick Notes"
+msgstr "快速笔记"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "快速记录笔记，将保存到你的 AI 笔记中。"
+
+msgid "Tap a card to edit or remove it."
+msgstr "点击卡片即可编辑或移除它。"
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "术语 X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "术语与概念"
+
+msgid "Test"
+msgstr "测试"
+
+msgid "Text Appearance"
+msgstr "文字外观"
+
+msgid "Text Direction: %1"
+msgstr "文字方向：%1"
+
+msgid "Text Size: %1"
+msgstr "字号：%1"
+
+msgid "Text copied to the clipboard"
+msgstr "文本已复制到剪贴板"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI 响应中包含无效的闪卡 JSON。"
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI 响应中包含过多的闪卡。"
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI 响应中不包含任何闪卡。"
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI 响应中不包含有效的闪卡数据。"
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "内置的“翻译”会将其结果保存为标注，并显示在小型悬浮窗中。"
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "未找到 %1 的处理程序。请确保处理程序存在于 api_handlers 目录中。"
+
+msgid "The model could not identify this book."
+msgstr "模型无法识别这本书。"
+
+msgid "Thinking ..."
+msgstr "思考中……"
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "无法从文件管理器中读取此书的文本。请打开该书并使用“识别此书”。"
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "此按钮使用高亮文本创建快速笔记。"
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"此文件为 %2：\n"
+"\n"
+"%1\n"
+"\n"
+"确定要打开它吗？\n"
+"\n"
+"打开大文件可能需要一些时间。"
+
+msgid "This is a custom prompt"
+msgstr "这是一个自定义提示词"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "此提示词充当结合书籍上下文的词典，用于解释所选文本（单词或短语）。"
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "此提示词分析高亮文本的语法，详细解释其结构及任何语法错误。"
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "此提示词分析高亮文本的词汇，识别复杂词语并提供定义、同义词和用法示例。"
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "此提示词构建了一个结构化系统，通过分析高亮词语在周围文本中的用法，为文学作品中的词语或短语生成结合上下文的定义，从而提供既包含字面含义又包含语境意义的细致解释。"
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "此提示词以向五岁小孩解释的方式讲解高亮文本，将复杂概念简化为易于理解的表述。"
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "此提示词详细解释高亮文本，确保清晰易懂。"
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "此提示词从高亮文本中提取并列出要点，确保清晰有序。"
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "此提示词根据高亮文本生成一篇全面的维基百科风格文章，确保事实准确和立场中立。"
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "此提示词为高亮文本提供详细的历史背景，解释其意义和来龙去脉。"
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "此提示词简化高亮文本，使其更易于理解。"
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "此提示词总结高亮文本，提取其要点和关键细节。"
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "此提示词将高亮文本翻译成另一种语言。"
+
+msgid "Timeline"
+msgstr "时间线"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "提示：输入 user/repo 表示使用分叉仓库的 main 分支，输入 user/repo@branch 可指定具体分支或标签。"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "标题或作者元数据缺失或不完整，因此 AI 结果可能不可靠。请先使用“识别（AI）”进行设置。"
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"要在 AnkiDroid 中导入，请选择以下位置的 TSV 文件：\n"
+"%1\n"
+"\n"
+"将分隔符设为 Tab，选择 Basic 笔记类型，将字段 1 映射到 Front、字段 2 映射到 Back，然后选择一个牌组并导入。该文件没有标题行；每一行即一张卡片。"
+
+msgid "To-Do / Action Items"
+msgstr "待办/行动事项"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "工具调用轮数过多，正在中止。"
+
+msgid "Tool call did not include id."
+msgstr "工具调用未包含 id。"
+
+msgid "Tool call did not include search keywords."
+msgstr "工具调用未包含搜索关键词。"
+
+msgid "Translate"
+msgstr "翻译"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "翻译 (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "使用 AI 翻译图书简介。"
+
+msgid "Translation"
+msgstr "翻译"
+
+msgid "Type your question here"
+msgstr "在此输入您的问题"
+
+msgid "Type your question here..."
+msgstr "在此输入您的问题..."
+
+msgid "URL: %1"
+msgstr "URL：%1"
+
+msgid "Unknown Author"
+msgstr "未知作者"
+
+msgid "Unknown Title"
+msgstr "未知标题"
+
+msgid "Unknown error"
+msgstr "未知错误"
+
+msgid "Unknown search tool: %1"
+msgstr "未知搜索工具：%1"
+
+msgid "Unsupported API protocol."
+msgstr "不支持的 API 协议。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"使用技巧\n"
+"\n"
+"选择：\n"
+"在书中高亮文本（或一个词），然后在弹出的菜单中选择 [AI 助手]。\n"
+"\n"
+"长按：\n"
+"- 长按提示按钮：添加到高亮菜单。\n"
+"- 长按高亮菜单按钮以移除。\n"
+"- 长按关闭按钮一步返回书籍。\n"
+"\n"
+"超长按（超过3秒）：\n"
+"在书中的单个词上超长按，以显示高亮菜单（而不是词典）。\n"
+"\n"
+"多指滑动（例如 %1、%2、%3）：\n"
+"在结果对话框上滑动以关闭（因为关闭按钮难以触及）。\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "使用 AI 助手进行“翻译”"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "将图书正文用于 X-Ray 和回顾"
+
+msgid "Use web search"
+msgstr "使用网络搜索"
+
+msgid "User:"
+msgstr "用户："
+
+msgid "Version Info"
+msgstr "版本信息"
+
+msgid "View"
+msgstr "查看"
+
+msgid "Vocabulary"
+msgstr "词汇"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "生词本"
+
+msgid "Waiting for the model ..."
+msgstr "正在等待模型……"
+
+msgid "Web Search"
+msgstr "网络搜索"
+
+msgid "Web Search %1 %2"
+msgstr "网络搜索 %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "它是什么"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "启用后，回顾和 X-Ray 功能会自动将截至当前阅读进度的图书正文作为上下文一并加入。此设置仅影响图书级功能，不影响高亮菜单中的提示词，并会显著增加 token 用量。"
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "情节停在哪里："
+
+msgid "Wikipedia"
+msgstr "维基百科"
+
+msgid "Word Form & Lemma"
+msgstr "词形与词元"
+
+msgid "Word Origin"
+msgstr "词源"
+
+msgid "Write a question"
+msgstr "编写问题"
+
+msgid "Write an answer"
+msgstr "编写答案"
+
+msgid "Write quick notes here"
+msgstr "在此输入快速笔记"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "你才刚刚开始阅读这本书（完成进度不足 3%），可能先读一些会更好。你仍然需要 AI 回顾吗？"
+
+msgid "Your API key"
+msgstr "您的 API 密钥"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "您在配置文件中定义的自定义提示词"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "压缩包不是有效的 assistant.koplugin 安装包"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "分支、标签、user/repo 或 user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua：模型提供商无效。"
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "例如：google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON：解析返回的数据失败"
+
+msgid "invalid repository or branch/tag"
+msgstr "无效的仓库或分支/标签"

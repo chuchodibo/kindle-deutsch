@@ -1,0 +1,1749 @@
+# Urdu translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 04:44+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: اردو (AI translation)\n"
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid " - p. %1/%2"
+msgstr " - ص۔ %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "کتاب کے لیے \"X-Ray\" خلاصہ، مخصوص حصوں میں ترتیب شدہ جیسے کردار، مقامات، موضوعات، اصطلاحات و تصورات، ٹائم لائن، اور دوبارہ غوطہ۔"
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### شاید یہ موضوعات آپ کے لیے دلچسپ ہوں:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - ایک عمل منتخب کریں"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 ہینڈلر کنکشن ٹیسٹنگ کی حمایت نہیں کرتا"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'ترجمہ' بطور حاشیہ"
+
+msgid "(No response)"
+msgstr "(کوئی جواب نہیں)"
+
+msgid "(empty response body)"
+msgstr "(خالی جوابی باڈی)"
+
+msgid "(none)"
+msgstr "(کوئی نہیں)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"کیا یہ بٹن ہائی لائٹ مینیو میں شامل کیا جائے؟"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI نوٹس فائل:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API مصروف ہے</b>\n"
+"کوششیں %1/%2 ... دوبارہ کوشش (%d سیکنڈ میں)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API خرابی</b>\n"
+"%1\n"
+"\n"
+"<b>فراہم کنندہ:</b> %2\n"
+"<b>ماڈل:</b> %3\n"
+"\n"
+"سیٹنگز ڈائیلاگ میں کوئی اور فراہم کنندہ آزمائیں۔"
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API نے ایک خرابی واپس کی</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API نے کوئی قابلِ استعمال جواب نہیں دیا</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Term X-Ray کے لیے کتاب کے سیاق و سباق کا تجزیہ کیا جا رہا ہے...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>اس کتاب کے بارے میں سوال پوچھیں:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>لاگز کے لیے ڈیفالٹ فولڈر تک رسائی ممکن نہیں: %1</b>\n"
+"اصل مقام استعمال کیا جا رہا ہے۔"
+
+msgid "<b>Detail:</b>"
+msgstr "<b>تفصیل:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>ڈاؤن لوڈ ہو رہا ہے ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>برانچ/ٹیگ: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>خرابی:</b> کوئی فلیش کارڈ موصول نہیں ہوا"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>خرابی:</b> کوئی جواب موصول نہیں ہوا"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>ماڈلز حاصل کیے جا رہے ہیں...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>%1 انسٹال ہو رہا ہے...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>ماڈل کا جواب:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>ابھی تک کوئی فراہم کنندہ ترتیب نہیں دیا گیا۔</b>\n"
+"براہ کرم ترتیبات یا configuration.lua میں فراہم کنندہ شامل کریں۔"
+
+msgid "<b>Parameters</b>"
+msgstr "<b>پیرامیٹرز</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>استدلال (کوئی حتمی جواب نہیں)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>استدلال:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>درخواست</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>جواب</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>کنکشن جانچا جا رہا ہے…</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>نامعلوم فیچر کی قسم:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "%1 پلگ ان کا نیا ورژن (%2) دستیاب ہے۔ براہ کرم اپ ڈیٹ کریں!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "کتاب کا ایک انتہائی مختصر، بغیر اسپوئلر خلاصہ جو موجودہ مطالعے کی پیش رفت تک محدود ہو۔"
+
+msgid "AI Assistant"
+msgstr "AI اسسٹنٹ"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "اے آئی اسسٹنٹ: اپ ڈیٹس چیک کرنے میں ناکامی: %1"
+
+msgid "AI Dictionary"
+msgstr "AI لغت"
+
+msgid "AI Language: "
+msgstr "AI زبان: "
+
+msgid "AI Note Name"
+msgstr "AI نوٹ کا نام"
+
+msgid "AI Notes"
+msgstr "AI نوٹس"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI نوٹس (AI گفتگو لاگ)"
+
+msgid "AI Notes Folder"
+msgstr "AI نوٹس فولڈر"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI نوٹس فولڈر: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI نوٹس کی ترتیبات"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI نوٹس فولڈر کا راستہ:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI نوٹس آپ کی گفتگو کا لاگ ہے: AI کے جوابات اور فوری نوٹس اس میں شامل کیے جاتے ہیں۔ آپ اپنے لاگز کو منظم کرنے کے لیے متعدد AI نوٹس بنا سکتے ہیں۔"
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI نوٹس کا راستہ ایک ڈائریکٹری نہیں ہے: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI نوٹس محفوظ کرنا ناکام ہو گیا۔ جاری ہے..."
+
+msgid "AI Notes: %1"
+msgstr "AI نوٹس: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI ری کیپ اگلی بار جب کوئی طویل عرصے سے نہ پڑھی گئی کتاب کھولی جائے گی فعال ہو جائے گا۔"
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI ری کیپس"
+
+msgid "AI Response Language"
+msgstr "AI جواب کی زبان"
+
+msgid "AI Response Language Setting"
+msgstr "AI جواب کی زبان کی ترتیب"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI ٹرم ایکس رے"
+
+msgid "AI Wikipedia"
+msgstr "AI ویکیپیڈیا"
+
+msgid "AI X-Ray"
+msgstr "AI ایکس رے"
+
+msgid "AI is responding"
+msgstr "AI جواب دے رہا ہے"
+
+msgid "AI note name cannot be empty."
+msgstr "AI نوٹ کا نام خالی نہیں ہو سکتا۔"
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI نوٹ کے نام میں '..' شامل نہیں ہو سکتا۔"
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI نوٹ کے نام میں راستے کے جدا کرنے والے حروف شامل نہیں ہو سکتے۔"
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI نوٹ کا نام خالی جگہ یا نقطے پر ختم نہیں ہو سکتا۔"
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI نوٹ کے نام میں ایسے حروف شامل ہیں جو فائل سسٹم سپورٹ نہیں کرتا۔"
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "اے آئی نوٹ کا نام فائل سسٹم کے لیے مخصوص ہے۔"
+
+msgid "AI note name must be text."
+msgstr "اے آئی نوٹ کا نام متن ہونا چاہیے۔"
+
+msgid "AI note path is not a file: %1"
+msgstr "اے آئی نوٹ کا راستہ فائل نہیں ہے: %1"
+
+msgid "AI note path is unavailable."
+msgstr "اے آئی نوٹ کا راستہ دستیاب نہیں ہے۔"
+
+msgid "API Key"
+msgstr "API کلید"
+
+msgid "API error: %1"
+msgstr "API خرابی: %1"
+
+msgid "API key is required for %1."
+msgstr "%1 کے لیے API کلید درکار ہے۔"
+
+msgid "API key is required."
+msgstr "API کلید ضروری ہے۔"
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "‎%1 کے لیے API کلید میں خالی جگہیں یا لائن بریک نہیں ہونے چاہئیں۔"
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API کلید میں خالی جگہیں یا لائن بریک نہیں ہونے چاہئیں۔"
+
+msgid "About the Author"
+msgstr "مصنف کے بارے میں"
+
+msgid "Actionable Takeaways"
+msgstr "قابلِ عمل نکات"
+
+msgid "Active: %1"
+msgstr "فعال: %1"
+
+msgid "Add"
+msgstr "شامل کریں"
+
+msgid "Add %1"
+msgstr "%1 شامل کریں"
+
+msgid "Add %1 Provider"
+msgstr "%1 فراہم کنندہ شامل کریں"
+
+msgid "Add Book Metadata as Context"
+msgstr "بک میٹا ڈیٹا بطور سیاق شامل کریں"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "قریبی صفحے کا متن بطور سیاق شامل کریں"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"مرکزی مینو سے فراہم کنندگان شامل کریں:\n"
+"%1 -> AI اسسٹنٹ -> ترتیبات -> فراہم کنندہ API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "<b>[%1 (AI)]</b> شامل کر دیا گیا"
+
+msgid "Added to vocabulary builder"
+msgstr "ذخیرۂ الفاظ بنانے والے میں شامل کر دیا گیا"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "آپ词典 میں جو بھی لفظ دیکھیں، اس کا نتیجہ ظاہر ہوتے ہی اسے Vocabulary Builder میں شامل کر دیتا ہے۔"
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "کتاب سے آپ کی ہائی لائٹس، نوٹس، اور اے آئی نوٹس کے مواد کا تجزیہ۔"
+
+msgid "Annotate"
+msgstr "حاشیہ لکھیں"
+
+msgid "Annotation added successfully"
+msgstr "حاشیہ کامیابی سے شامل کر دیا گیا"
+
+msgid "Answer"
+msgstr "جواب"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"کیا آپ واقعی اسسٹنٹ پلگ اِن کی سیٹنگز صاف کرنا چاہتے ہیں؟\n"
+"یہ اسسٹنٹ پلگ اِن کو اس حالت میں واپس لے جائے گا جب آپ نے اسے پہلی بار انسٹال کیا تھا۔\n"
+"\n"
+"configuration.lua محفوظ ہے، صرف سیٹنگز صاف کی جائیں گی۔"
+
+msgid "Ask"
+msgstr "پوچھیں"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "ایک اور سوال پوچھیں"
+
+msgid "Ask a Question"
+msgstr "سوال پوچھیں"
+
+msgid "Ask a general question"
+msgstr "ایک عمومی سوال پوچھیں"
+
+msgid "Ask a question about the highlighted text"
+msgstr "نمایاں کردہ متن کے بارے میں سوال پوچھیں"
+
+msgid "Ask anything about this book..."
+msgstr "اس کتاب کے بارے میں کچھ بھی پوچھیں..."
+
+msgid "Ask anything..."
+msgstr "کچھ بھی پوچھیں..."
+
+msgid "Ask the AI a question"
+msgstr "AI سے سوال پوچھیں"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "AI سے کہیں کہ وہ کھلی کتاب کے آغاز کے متن سے اس کا عنوان اور مصنف کی شناخت کرے۔"
+
+msgid "Assistant settings are not available."
+msgstr "اسسٹنٹ کی ترتیبات دستیاب نہیں ہیں۔"
+
+msgid "Attach Prior Text"
+msgstr "پچھلا متن منسلک کریں"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "جواب کو موجودہ ہائی لائٹ سے کتاب کے نوٹ کے طور پر منسلک کرتا ہے، پھر یہ ونڈو بند کر دیتا ہے"
+
+msgid "Author"
+msgstr "مصنف"
+
+msgid "Auto"
+msgstr "خودکار"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "خودکار طور پر لفظ Vocabulary Builder میں شامل کریں"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "طویل عرصے سے نہ پڑھی گئی کتابیں کھولنے پر خودکار ری کیپ"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "گفتگو کو خودکار طور پر اے آئی نوٹس میں محفوظ کریں"
+
+msgid "Base URL"
+msgstr "بیس URL"
+
+msgid "Base URL is required for %1."
+msgstr "%1 کے لیے بیس URL درکار ہے۔"
+
+msgid "Base URL is required."
+msgstr "بیس URL ضروری ہے۔"
+
+msgid "Base URL must not contain spaces."
+msgstr "بنیادی URL میں خالی جگہیں نہیں ہونی چاہئیں۔"
+
+msgid "Base URL must start with http:// or https://"
+msgstr "بیس URL کا آغاز http:// یا https:// سے ہونا چاہیے۔"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "بیس یو آر ایل، مثلاً https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "کتاب کا تجزیہ"
+
+msgid "Book Info (AI)"
+msgstr "کتاب کی معلومات (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "کتاب کی معلومات"
+
+msgid "Book Insights"
+msgstr "کتاب کی بصیرتیں"
+
+msgid "Book Summary & Recs"
+msgstr "کتاب کا خلاصہ اور سفارشات"
+
+msgid "Book metadata updated."
+msgstr "کتاب کا میٹاڈیٹا اپ ڈیٹ ہو گیا۔"
+
+msgid "Both Question and Answer are required."
+msgstr "سوال اور جواب دونوں ضروری ہیں۔"
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "برانچ/ٹیگ \"%1\" موجود نہیں ہے۔"
+
+msgid "Browse Models"
+msgstr "ماڈلز براؤز کریں"
+
+msgid "Browse available models from the current provider"
+msgstr "موجودہ پرووائیڈر سے دستیاب ماڈلز براؤز کریں"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"بلٹ اِن تلاش فراہم کنندہ کے مقامی سرچ ٹول کا استعمال کرتی ہے:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "منسوخ"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"کارڈ %1\n"
+"سوال: %2\n"
+"جواب: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "کردار"
+
+msgid "Checking for updates..."
+msgstr "اپ ڈیٹس کی جانچ ہو رہی ہے..."
+
+msgid "Choose Definition Sections"
+msgstr "تعریف کے حصے منتخب کریں"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "منتخب کریں کہ آپ کے نوٹس کس اے آئی نوٹ میں محفوظ کیے جائیں۔"
+
+msgid "Clear"
+msgstr "صاف کریں"
+
+msgid "Close"
+msgstr "بند کریں"
+
+msgid "Composing answer ..."
+msgstr "جواب تیار کیا جا رہا ہے ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "مختصر - مختصر جملوں میں جواب دیں"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "کنفیگریشن نہیں ملی۔ براہ کرم پہلے configuration.lua ترتیب دیں۔"
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "AI LLM کی جوابی زبان ترتیب دیں۔ ڈیفالٹ KOReader انٹرفیس زبان ہوتی ہے۔"
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "کنفیگر شدہ اے آئی نوٹس فولڈر قابل رسائی نہیں ہے: %1"
+
+msgid "Connection test successful."
+msgstr "کنکشن ٹیسٹ کامیاب۔"
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "سیاق و سباق کی حدود"
+
+msgid "Context Settings"
+msgstr "سیاق کی ترتیبات"
+
+msgid "Contextual Connections"
+msgstr "سیاقی روابط"
+
+msgid "Contextual Notes"
+msgstr "سیاق و سباق کے نوٹس"
+
+msgid "Contextual Notes / Reflections"
+msgstr "سیاق و سباق کے نوٹس / غور و فکر"
+
+msgid "Continue"
+msgstr "جاری رکھیں"
+
+msgid "Contradictions / Open Questions"
+msgstr "تضادات / کھلے سوالات"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "گفتگو اے آئی نوٹس میں محفوظ کر دی گئی ہے"
+
+msgid "Copied to clipboard."
+msgstr "کلپ بورڈ پر کاپی ہو گیا۔"
+
+msgid "Copy"
+msgstr "کاپی کریں"
+
+msgid "Copy to Clipboard"
+msgstr "کلپ بورڈ پر کاپی کریں"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "بنیادی دلائل"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "بنیادی خیال"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "فلیش کارڈ ایکسپورٹ کے لیے منفرد فائل نام منتخب نہیں کیا جا سکا۔"
+
+msgid "Could not close AI note file."
+msgstr "اے آئی نوٹ فائل کو بند نہیں کیا جا سکا۔"
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "اے آئی نوٹس فولڈر نہیں بنایا جا سکا: %1"
+
+msgid "Could not create AI note."
+msgstr "اے آئی نوٹ نہیں بنایا جا سکا۔"
+
+msgid "Could not create AI note: %1"
+msgstr "اے آئی نوٹ نہیں بنایا جا سکا: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSV فائل نہیں بنائی جا سکی: %1"
+
+msgid "Could not extract text from this book."
+msgstr "اس کتاب سے متن نکالا نہیں جا سکا۔"
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSV فائل لکھنا مکمل نہیں ہو سکا: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "اے آئی نوٹس فولڈر کی فہرست نہیں بنائی جا سکی: %1"
+
+msgid "Could not open AI note file."
+msgstr "اے آئی نوٹ فائل نہیں کھولی جا سکی۔"
+
+msgid "Could not parse the identification result."
+msgstr "شناخت کے نتیجے کو پارس نہیں کیا جا سکا۔"
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"منتخب کردہ اے آئی نوٹ میں محفوظ نہیں کیا جا سکا۔\n"
+"محفوظ کیا گیا: %1"
+
+msgid "Could not select AI note."
+msgstr "اے آئی نوٹ منتخب نہیں کیا جا سکا۔"
+
+msgid "Could not write AI note file."
+msgstr "اے آئی نوٹ فائل میں لکھا نہیں جا سکا۔"
+
+msgid "Create"
+msgstr "بنائیں"
+
+msgid "Create an AI note."
+msgstr "ایک اے آئی نوٹ بنائیں۔"
+
+msgid "Cultural Significance"
+msgstr "ثقافتی اہمیت"
+
+msgid "Current Chapter Only"
+msgstr "صرف موجودہ باب"
+
+msgid "Current version:"
+msgstr "موجودہ ورژن:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "اپنی مرضی"
+
+msgid "Custom Prompt"
+msgstr "کسٹم پرامپٹ"
+
+msgid "Custom Prompts"
+msgstr "حسب ضرورت پرامپٹس"
+
+msgid "Default"
+msgstr "طے شدہ"
+
+msgid "Delete"
+msgstr "حذف کریں"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"فائل حذف کریں؟\n"
+"%1\n"
+"یہ عمل ناقابلِ واپسی ہے۔"
+
+msgid "Delete provider %1?"
+msgstr "پرووائیڈر %1 کو حذف کریں؟"
+
+msgid "Description: %1"
+msgstr "تفصیل: %1"
+
+msgid "Development branch:"
+msgstr "ڈویلپمنٹ برانچ:"
+
+msgid "Device"
+msgstr "ڈیوائس"
+
+msgid "Dictionary"
+msgstr "لغت"
+
+msgid "Dictionary Language"
+msgstr "لغت کی زبان"
+
+msgid "Dictionary Popup Buttons"
+msgstr "ڈکشنری پاپ اپ بٹن"
+
+msgid "Dictionary Settings"
+msgstr "لغت کی ترتیبات"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"لغت یا ترجمہ؟\n"
+"\n"
+"یہ انتخاب کسی لفظ یا مختصر فقرے جیسا لگتا ہے۔\n"
+"\n"
+"آپ اسے بعد میں ترتیبات > دیگر ترتیبات > 'ترجمہ' کے لیے سمارٹ لغت تلاش میں تبدیل کر سکتے ہیں۔"
+
+msgid "Display name"
+msgstr "ظاہری نام"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"کیا آپ AI ری کیپ چاہتے ہیں؟\n"
+"%1 (از %2) کے لیے۔\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "ترمیم"
+
+msgid "Edit %1"
+msgstr "%1 میں ترمیم کریں"
+
+msgid "Edit Card %1"
+msgstr "کارڈ %1 میں ترمیم کریں"
+
+msgid "Empty Error"
+msgstr "خالی خرابی"
+
+msgid "Enable Stream Response"
+msgstr "اسٹریم جواب فعال کریں"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "AI کے ساتھ اپنے KOReader کے تجربے کو بہتر بنائیں"
+
+msgid "Enter Model ID"
+msgstr "ماڈل آئی ڈی درج کریں"
+
+msgid "Enter a question before proceeding."
+msgstr "آگے بڑھنے سے پہلے ایک سوال درج کریں۔"
+
+msgid "Enter a question to ask the AI."
+msgstr "AI سے پوچھنے کے لیے سوال درج کریں۔"
+
+msgid "Enter a word to look up..."
+msgstr "تلاش کے لیے ایک لفظ درج کریں..."
+
+msgid "Enter text to search for"
+msgstr "تلاش کرنے کے لیے متن درج کریں"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "دور اور پس منظر"
+
+msgid "Error Correction (If Applicable)"
+msgstr "غلطی کی اصلاح (اگر قابل اطلاق ہو)"
+
+msgid "Error Message"
+msgstr "خرابی کا پیغام"
+
+msgid "Essential Facts & Conclusions"
+msgstr "ضروری حقائق اور نتائج"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "ارتقاء اور روابط"
+
+msgid "Example"
+msgstr "مثال"
+
+msgid "Explain"
+msgstr "وضاحت کریں"
+
+msgid "Export to AnkiDroid"
+msgstr "AnkiDroid میں ایکسپورٹ کریں"
+
+msgid "Failed to fetch models"
+msgstr "ماڈلز حاصل نہیں ہو سکے"
+
+msgid "Failed to save provider."
+msgstr "فراہم کنندہ محفوظ کرنے میں ناکام۔"
+
+msgid "Failed to save search tool."
+msgstr "تلاش کا آلہ محفوظ کرنے میں ناکامی۔"
+
+msgid "Failed to start subprocess for request"
+msgstr "درخواست کے لیے ذیلی عمل شروع کرنے میں ناکامی ہوئی"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"فائل موجود نہیں ہے۔\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "فلٹر: \"%1\""
+
+msgid "Find"
+msgstr "تلاش کریں"
+
+msgid "Find first"
+msgstr "پہلا تلاش کریں"
+
+msgid "Find next"
+msgstr "اگلا تلاش کریں"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "فلیش کارڈ %1 میں سوال یا جواب موجود نہیں ہے۔"
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "فلیش کارڈ %1 درست سوال و جواب کارڈ نہیں ہے۔"
+
+msgid "Flashcards"
+msgstr "فلیش کارڈز"
+
+msgid "Flashcards exported to %1"
+msgstr "فلیش کارڈز %1 میں ایکسپورٹ ہو گئے"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "تفصیلات کے لیے github پر 'Configuration' ویکی صفحہ دیکھیں۔"
+
+msgid "Full - full definitions"
+msgstr "مکمل - مکمل تعریفات"
+
+msgid "Fun Analogy"
+msgstr "دلچسپ تشبیہ"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "عام گفتگو"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"عام طور پر ایک سے زیادہ منتخب <b>نہ</b> کریں - ایسا پیرامیٹر چنیں جو آپ کے ماڈل اور پلیٹ فارم سے مطابقت رکھتا ہو۔ غلط پیرامیٹر API کی غلطیاں پیدا کر سکتا ہے۔\n"
+"\n"
+"منتخب کردہ قدر کنفیگریشن کے additional_parameters کو زیر کر دیتی ہے۔ اگر منتخب اختیارات کا ایک ہی کلید ہو، تو فہرست میں صرف آخری استعمال ہوگا۔"
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "دیے گئے متن سے مختصر سوال و جواب کے فلیش کارڈز بنائیں۔"
+
+msgid "Genre"
+msgstr "صنف"
+
+msgid "Grammar"
+msgstr "گرامر"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "ہینڈلر %1 فراہم کنندہ %2 کے لیے دستیاب نہیں ہے۔"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "ہینڈلر %1 کے لیے نہیں ملا۔ براہ کرم اپنی configuration.lua فائل چیک کریں۔"
+
+msgid "Highlight & Note Analysis"
+msgstr "ہائی لائٹ اور نوٹ کا تجزیہ"
+
+msgid "Highlight functionality not available"
+msgstr "ہائی لائٹ کی فعالیت دستیاب نہیں ہے"
+
+msgid "Highlighted text:"
+msgstr "نمایاں کردہ متن:"
+
+msgid "Historical Context"
+msgstr "تاریخی سیاق و سباق"
+
+msgid "Historical and Cultural Context"
+msgstr "تاریخی اور ثقافتی پس منظر"
+
+msgid "Identify (AI)"
+msgstr "شناخت کریں (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "اس کتاب کی شناخت کریں"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"حقیقی وقت کے ویب نتائج سے جواب کی درستگی بہتر ہوتی ہے۔ \n"
+"نوٹ: زیادہ ٹوکن استعمال اور اضافی API چارجز لاگو ہوتے ہیں۔"
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "کھلی کتاب کے آغاز کے متن سے اس کا عنوان اور مصنف اخذ کریں اور انہیں کسٹم میٹاڈیٹا کے طور پر محفوظ کریں۔"
+
+msgid "Integrated Summary"
+msgstr "مربوط خلاصہ"
+
+msgid "Invalid AI note entry."
+msgstr "غلط اے آئی نوٹ اندراج۔"
+
+msgid "Invalid AI note filename."
+msgstr "AI نوٹ فائل نام درست نہیں ہے۔"
+
+msgid "Justify"
+msgstr "دونوں طرف سیدھ"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "لغت کے جوابات مختصر رکھیں: فی حصہ زیادہ سے زیادہ ایک یا دو جملے۔"
+
+msgid "Key Points"
+msgstr "اہم نکات"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "اہم نکات"
+
+msgid "Large Streaming Window"
+msgstr "بڑی اسٹریمنگ ونڈو"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "ایک گھنٹہ پہلے آخری بار پڑھی گئی۔"
+msgstr[1] "%1 گھنٹے پہلے آخری بار پڑھی گئی۔"
+
+msgid "Latest version:"
+msgstr "تازہ ترین ورژن:"
+
+msgid "Leave blank to use: %1"
+msgstr "خالی چھوڑیں تاکہ استعمال ہو: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "UI زبان استعمال کرنے کے لیے ان خانوں کو خالی چھوڑیں: %1"
+
+msgid "Left to Right"
+msgstr "بائیں سے دائیں"
+
+msgid "Locations"
+msgstr "مقامات"
+
+msgid "Look Up"
+msgstr "تلاش کریں"
+
+msgid "Main Themes"
+msgstr "مرکزی موضوعات"
+
+msgid "Markdown Engine"
+msgstr "مارک ڈاؤن انجن"
+
+msgid "Meaning & Usage"
+msgstr "معنی اور استعمال"
+
+msgid "Metadata could not be saved."
+msgstr "میٹاڈیٹا محفوظ نہیں کیا جا سکا۔"
+
+msgid "Minimalist Mode"
+msgstr "کم سے کم موڈ"
+
+msgid "Model"
+msgstr "ماڈل"
+
+msgid "Model Built-In"
+msgstr "ماڈل کا بلٹ ان"
+
+msgid "Model reset: %1"
+msgstr "ماڈل ری سیٹ: %1"
+
+msgid "Model: %1"
+msgstr "ماڈل: %1"
+
+msgid "Models"
+msgstr "ماڈلز"
+
+msgid "Models: %1"
+msgstr "ماڈلز: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "مآڈلز: %1 (مطابق)"
+
+msgid "Multiple AI Notes"
+msgstr "متعدد AI نوٹس"
+
+msgid "Narrative element in focus:"
+msgstr "زیرِ توجہ بیانیہ عنصر:"
+
+msgid "New AI Note"
+msgstr "نیا AI نوٹ"
+
+msgid "New AI Note..."
+msgstr "نیا AI نوٹ..."
+
+msgid "No"
+msgstr "نہیں"
+
+msgid "No AI Notes folder is set."
+msgstr "کوئی AI نوٹس فولڈر سیٹ نہیں ہے۔"
+
+msgid "No AI notes yet"
+msgstr "ابھی کوئی AI نوٹ نہیں"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "کوئی فعال فراہم کنندہ ترتیب نہیں دیا گیا۔ براہ کرم ترتیبات میں ایک شامل کریں۔"
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI نوٹس کے لیے کوئی بنیادی فولڈر دستیاب نہیں ہے۔"
+
+msgid "No book is open."
+msgstr "کوئی کتاب کھلی نہیں ہے۔"
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "کوئی کتاب کھلی نہیں ہے۔ فائل مینیجر میں کسی کتاب پر طویل دبائیں اور کتاب کی معلومات (AI) منتخب کریں۔"
+
+msgid "No cards remain. Close this preview."
+msgstr "کوئی کارڈ باقی نہیں۔ یہ پیش نظارہ بند کریں۔"
+
+msgid "No common parameters are available for handler %1."
+msgstr "ہینڈلر %1 کے لیے کوئی عام پیرامیٹرز دستیاب نہیں ہیں۔"
+
+msgid "No folder is available for the flashcard export."
+msgstr "فلیش کارڈ ایکسپورٹ کے لیے کوئی فولڈر دستیاب نہیں ہے۔"
+
+msgid "No highlight to annotate"
+msgstr "تشریح کے لیے کوئی ہائی لائٹ نہیں"
+
+msgid "No models available."
+msgstr "کوئی ماڈل دستیاب نہیں۔"
+
+msgid "No models matching \"%1\"."
+msgstr "\"%1\" سے مماثل کوئی ماڈل نہیں۔"
+
+msgid "No path is available for the default AI note."
+msgstr "پہلے سے طے شدہ AI نوٹ کے لیے کوئی راستہ دستیاب نہیں ہے۔"
+
+msgid "No response received."
+msgstr "کوئی جواب موصول نہیں ہوا۔"
+
+msgid "No text left to annotate"
+msgstr "حاشیہ لگانے کے لیے کوئی متن باقی نہیں"
+
+msgid "No text selected"
+msgstr "کوئی متن منتخب نہیں"
+
+msgid "No text to annotate"
+msgstr "حاشیہ لگانے کے لیے کوئی متن نہیں"
+
+msgid "No valid custom prompt found"
+msgstr "کوئی درست حسب ضرورت پرامپٹ نہیں ملا"
+
+msgid "No word to add"
+msgstr "شامل کرنے کے لیے کوئی لفظ نہیں"
+
+msgid "None"
+msgstr "کوئی نہیں"
+
+msgid "Not found."
+msgstr "نہیں ملا۔"
+
+msgid "OK"
+msgstr "ٹھیک ہے"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA اپ ڈیٹ کامیاب۔\n"
+" دوبارہ شروع کرنا ضروری ہے۔"
+
+msgid "OTA Update"
+msgstr "OTA اپ ڈیٹ"
+
+msgid "OTA update canceled."
+msgstr "OTA اپ ڈیٹ منسوخ کر دیا گیا۔"
+
+msgid "OTA update failed: %1"
+msgstr "OTA اپ ڈیٹ ناکام رہا: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA اپ ڈیٹ ناکام: غلط ان پٹ %1۔ برانچ، ٹیگ، user/repo یا user/repo@branch استعمال کریں۔"
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "صرف بلٹ ان 'ترجمہ' عمل (وہی جسے \"'ترجمہ' کے لیے AI اسسٹنٹ استعمال کریں\" سے بدل دیا گیا ہے) اس سوئچ پر عمل کرتا ہے: اس کا نتیجہ منتخب متن کے لیے نئی ہائی لائٹ کے نوٹ کے طور پر محفوظ کیا جاتا ہے اور نتیجے والی ونڈو کے بجائے اس کے اوپر ایک چھوٹے تیرتے اوورلے میں دکھایا جاتا ہے۔ اسسٹنٹ کے اپنے ترجمے والے بٹن ہمیشہ نتیجے والی ونڈو کھولتے ہیں۔ محفوظ کرنے میں ناکامی پر نتیجے والی ونڈو معمول کے مطابق کھلتی ہے۔"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "صرف ان پرامپٹس کے ذریعے استعمال ہوتا ہے جو کتاب کے سیاق و سباق کو شامل کرنے کا انتخاب کرتے ہیں (بطور ڈیفالٹ: وضاحت، تاریخی سیاق و سباق، خلاصہ، اہم نکات اور ELI5)۔ جب فعال ہو، تو ہائی لائٹ شدہ صفحے اور اس کے ملحقہ صفحات کا متن AI کو پس منظر کے حوالے کے طور پر بھیجا جاتا ہے۔ اس کے لیے متن کا انتخاب ضروری ہے اور یہ ٹوکن کے استعمال میں اضافہ کرتا ہے۔"
+
+msgid "Open"
+msgstr "کھولیں"
+
+msgid "Open conflict or mystery:"
+msgstr "کھلا تنازع یا معمہ:"
+
+msgid "OpenAI Responses API"
+msgstr "اوپن اے آئی ریسپانسز اے پی آئی"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI سے ہم آہنگ Chat Completions API"
+
+msgid "Other Settings"
+msgstr "دیگر ترتیبات"
+
+msgid "Outstanding questions:"
+msgstr "بقایا سوالات:"
+
+msgid "Page"
+msgstr "صفحہ"
+
+msgid "Parts of Speech & Tenses"
+msgstr "اجزائے کلام اور زمانیں"
+
+msgid "Pick one via Browse Models"
+msgstr "براؤز ماڈلز کے ذریعے ایک منتخب کریں"
+
+msgid "Platform"
+msgstr "پلیٹ فارم"
+
+msgid "Please enter a note before saving."
+msgstr "براہ کرم محفوظ کرنے سے پہلے ایک نوٹ درج کریں۔"
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "براہ کرم خلاصہ کی درخواست کرنے سے پہلے یہ کتاب کھولیں اور پڑھنا شروع کریں۔"
+
+msgid "Plot Summary"
+msgstr "پلاٹ کا خلاصہ"
+
+msgid "Plugin is not configured."
+msgstr "پلگ ان کنفیگر نہیں کیا گیا ہے۔"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "کتاب کے میٹا ڈیٹا (عنوان، مصنف اور موجودہ پڑھنے کی پوزیشن بشمول باب) کو ان پرامپٹس کے آغاز میں شامل کرتا ہے جو کتاب کے سیاق و سباق کو شامل کرنے کا انتخاب کرتے ہیں (بطور ڈیفالٹ: وضاحت، تاریخی سیاق و سباق، خلاصہ، اہم نکات اور ELI5)۔ فی پرامپٹ رویے کو کنفیگریشن فائل میں use_book_context کے ذریعے اوور رائیڈ کیا جا سکتا ہے۔"
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI لغت کے حصوں کی پیشگی مقرر فہرست۔"
+
+msgid "Prevailing emotional state/tone:"
+msgstr "غالب جذباتی کیفیت/لہجہ:"
+
+msgid "Pronunciation"
+msgstr "تلفظ"
+
+msgid "Protagonist's current objective:"
+msgstr "مرکزی کردار کا موجودہ مقصد:"
+
+msgid "Protocol: %1"
+msgstr "پروٹوکول: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "فراہم کنندہ %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "فراہم کنندہ %1 ترتیب شدہ نہیں ہے"
+
+msgid "Provider API"
+msgstr "فراہم کنندہ API"
+
+msgid "Provider Name"
+msgstr "پرووائیڈر کا نام"
+
+msgid "Provider data not initialized."
+msgstr "فراہم کنندہ کا ڈیٹا ابتدائی نہیں کیا گیا۔"
+
+msgid "Provider name is required."
+msgstr "فراہم کنندہ کا نام ضروری ہے۔"
+
+msgid "Provider not found."
+msgstr "فراہم کنندہ نہیں ملا۔"
+
+msgid "Provider record must be a table."
+msgstr "فراہم کنندہ کا ریکارڈ ایک ٹیبل ہونا چاہیے۔"
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "فراہم کنندہ کی ترتیبات %1 کے لیے نہیں ملیں۔ براہ کرم اپنی configuration.lua فائل چیک کریں۔"
+
+msgid "Providers and Models"
+msgstr "پرووائیڈرز اور ماڈلز"
+
+msgid "Publication Date"
+msgstr "تاریخِ اشاعت"
+
+msgid "Publisher"
+msgstr "ناشر"
+
+msgid "Purge"
+msgstr "صاف کریں"
+
+msgid "Purge Settings"
+msgstr "ترتیبات صاف کریں"
+
+msgid "Question"
+msgstr "سوال"
+
+msgid "Quick Note"
+msgstr "فوری نوٹ"
+
+msgid "Quick note saved successfully"
+msgstr "فوری نوٹ کامیابی سے محفوظ ہو گیا"
+
+msgid "Re-immersion"
+msgstr "دوبارہ غوطہ زنی"
+
+msgid "Reader settings are not available."
+msgstr "ریڈر کی ترتیبات دستیاب نہیں ہیں۔"
+
+msgid "Reading progress"
+msgstr "مطالعے کی پیش رفت"
+
+msgid "Reasoning Option"
+msgstr "استدلال کا اختیار"
+
+msgid "Reasoning Options - %1"
+msgstr "استدلال کے اختیارات - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "ری کیپ"
+
+msgid "Recap (AI)"
+msgstr "خلاصہ (AI)"
+
+msgid "Remove"
+msgstr "ہٹائیں"
+
+msgid "Remove Card %1?"
+msgstr "کارڈ %1 ہٹائیں؟"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "کیا [%s] کو ہائی لائٹ مینیو سے ہٹانا ہے؟"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "<b>[%1 (AI)]</b> ہٹا دیا گیا"
+
+msgid "Request Cancelled by user."
+msgstr "درخواست صارف کی طرف سے منسوخ کر دی گئی۔"
+
+msgid "Request cancelled by user."
+msgstr "درخواست صارف کی طرف سے منسوخ کر دی گئی۔"
+
+msgid "Request failed: %1"
+msgstr "درخواست ناکام ہوئی: %1"
+
+msgid "Reset"
+msgstr "ری سیٹ"
+
+msgid "Reset Assistant Settings"
+msgstr "اسسٹنٹ کی ترتیبات دوبارہ ترتیب دیں"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"تمام assistant.koplugin ترتیبات کو دوبارہ ترتیب دیں؟\n"
+"\n"
+"یہ پلگن کو اس کی فیکٹری ڈیفالٹس پر بحال کر دیتا ہے۔ پرووائیڈرز، API کلیدیں اور تلاش کے آلے کی اسناد جو سیٹنگز UI کے ذریعے شامل کی گئی ہیں ہٹا دی جائیں گی۔\n"
+"فائل configuration.lua محفوظ رہے گی۔"
+
+msgid "Response Font: %1"
+msgstr "جواب کا فونٹ: %1"
+
+msgid "Response Settings"
+msgstr "جواب کی ترتیبات"
+
+msgid "Response Text Font Size"
+msgstr "جوابی متن کا فونٹ سائز"
+
+msgid "Right to Left"
+msgstr "دائیں سے بائیں"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "کردار اور افعال"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"مختصر انتخاب کو مترجم کی بجائے AI لغت کی طرف بھیجیں۔\n"
+"\n"
+"- مختصر شمار ہوگا: زیادہ سے زیادہ 5 الفاظ؛ CJK متن کے لیے، جس میں لفظ\n"
+"  کے جدا کنندہ نہیں ہوتے، زیادہ سے زیادہ 8 حروف۔\n"
+"- مختصر انتخاب AI لغت کھولتا ہے؛ طویل انتخاب حسبِ معمول\n"
+"  ترجمہ کیے جاتے ہیں۔"
+
+msgid "Runtime"
+msgstr "رن ٹائم"
+
+msgid "Save"
+msgstr "محفوظ کریں"
+
+msgid "Save conversation to"
+msgstr "گفتگو محفوظ کریں"
+
+msgid "Saved as Annotation"
+msgstr "حاشیہ کے طور پر محفوظ کیا گیا"
+
+msgid "Saved to: %1"
+msgstr "محفوظ شدہ: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "گفتگو کو AI نوٹس میں محفوظ کرتا ہے"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "لفظ کو ذخیرۂ الفاظ بنانے والے میں محفوظ کرتا ہے"
+
+msgid "Scroll"
+msgstr "اسکرول"
+
+msgid "Search"
+msgstr "تلاش"
+
+msgid "Search Models"
+msgstr "ماڈل تلاش کریں"
+
+msgid "Search keywords are empty."
+msgstr "تلاش کے کلیدی الفاظ خالی ہیں۔"
+
+msgid "Search tool data not initialized."
+msgstr "سرچ ٹول کا ڈیٹا انیشیلائز نہیں کیا گیا۔"
+
+msgid "Search tool not found."
+msgstr "سرچ ٹول نہیں ملا۔"
+
+msgid "Search tool record must be a table."
+msgstr "سرچ ٹول کا ریکارڈ ایک جدول ہونا چاہیے۔"
+
+msgid "Searching with %1 ... [%2]"
+msgstr "%1 کے ساتھ تلاش جاری ہے ... [%2]"
+
+msgid "Select AI Note"
+msgstr "AI نوٹ منتخب کریں"
+
+msgid "Select a model:"
+msgstr "ایک ماڈل منتخب کریں:"
+
+msgid "Set"
+msgstr "سیٹ کریں"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"کتاب کا میٹاڈیٹا سیٹ کریں؟\n"
+"عنوان: %1\n"
+"مصنف: %2"
+
+msgid "Settings"
+msgstr "ترتیبات"
+
+msgid "Show Follow-up Questions"
+msgstr "مزید سوالات دکھائیں"
+
+msgid "Show Highlighted Text at Top"
+msgstr "نمایاں شدہ متن اوپر دکھائیں"
+
+msgid "Show Reasoning"
+msgstr "استدلال دکھائیں"
+
+msgid "Show Reasoning Text"
+msgstr "استدلال کا متن دکھائیں"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "اگر موجود ہو تو AI جواب سے گہری سوچ کا عمل (استدلال) دکھائیں۔"
+
+msgid "Show follow up questions related to the response content."
+msgstr "جواب کے مواد سے متعلق مزید سوالات دکھائیں۔"
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "صرف جواب دکھاتا ہے: نہ صارف/معاون کے عنوانات، نہ بٹنوں کی پہلی قطار، نہ استدلال اور نہ ہی اضافی سوالات۔ جواب کے ساتھ صرف اس کے اپنے اقدامات (تشریح کریں، ذخیرۂ الفاظ) کو بند کریں کے ساتھ رکھتا ہے۔ فعال رہنے کے دوران استدلالی متن اور اضافی سوالات بند کر دیتا ہے۔"
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "جس متن کی طرف پرامپٹ اشارہ کر رہا تھا، اسے باری کے آغاز میں سوال سے اوپر ایک الگ بلاک کے طور پر دکھاتا ہے، تاکہ اصل متن کا جواب سے موازنہ کیا جا سکے۔ پھر سوال کا بلبلہ اسے دہرانا بند کر دیتا ہے۔"
+
+msgid "Similar Books Recommendations"
+msgstr "ملتی جلتی کتابوں کی سفارشات"
+
+msgid "Simplify"
+msgstr "آسان بنائیں"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "'ترجمہ' کے لیے سمارٹ لغت تلاش"
+
+msgid "Standard - standard definitions"
+msgstr "معیاری - معیاری تعریفات"
+
+msgid "Stop"
+msgstr "روکیں"
+
+msgid "Stopped Reason: "
+msgstr "رکنے کی وجہ: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "اسٹریم متن کا خودکار اسکرول"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "اسٹریم بغیر کسی مواد اور بغیر ٹول کال کے ختم ہو گیا۔"
+
+msgid "Stream failed with no error message."
+msgstr "اسٹریم بغیر کسی خرابی کے پیغام کے ناکام ہو گیا۔"
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "ساخت اور جملے"
+
+msgid "Summarize"
+msgstr "خلاصہ کریں"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "ہائی لائٹس اور نوٹس کی بنیاد پر خلاصہ"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "آپ کے ہائی لائٹس اور نوٹس استعمال کرتے ہوئے کتاب کا خلاصہ۔"
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "کتاب کا خلاصہ، مصنف کا سوانحی خاکہ، تاریخی پس منظر، اور تفصیلات کے ساتھ ملتی جلتی کتابوں کی سفارشات کی فہرست۔"
+
+msgid "Switch"
+msgstr "تبدیل کریں"
+
+msgid "Synonyms"
+msgstr "مترادفات"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "فوری نوٹس لیں"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "فوری نوٹس بنائیں جو آپ کے AI نوٹس میں محفوظ ہوں گے۔"
+
+msgid "Tap a card to edit or remove it."
+msgstr "ترمیم یا ہٹانے کے لیے کسی کارڈ پر ٹیپ کریں۔"
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "ٹرم ایکس رے"
+
+msgid "Terms & Concepts"
+msgstr "اصطلاحات اور تصورات"
+
+msgid "Test"
+msgstr "ٹیسٹ"
+
+msgid "Text Appearance"
+msgstr "متن کی ظاہری شکل"
+
+msgid "Text Direction: %1"
+msgstr "متن کی سمت: %1"
+
+msgid "Text Size: %1"
+msgstr "متن کا سائز: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "متن کلپ بورڈ پر کاپی کر دیا گیا"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI کے جواب میں غلط فلیش کارڈ JSON موجود تھا۔"
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI کے جواب میں بہت زیادہ فلیش کارڈز تھے۔"
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI کے جواب میں کوئی فلیش کارڈ نہیں تھا۔"
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI کے جواب میں درست فلیش کارڈ ڈیٹا نہیں تھا۔"
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "بلٹ ان 'ترجمہ' اپنا نتیجہ حاشیہ کے طور پر محفوظ کرے گا اور اسے ایک چھوٹے اوورلے میں دکھائے گا۔"
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "%1 کے لیے ہینڈلر نہیں ملا۔ براہ کرم یقینی بنائیں کہ ہینڈلر api_handlers ڈائریکٹری میں موجود ہے۔"
+
+msgid "The model could not identify this book."
+msgstr "ماڈل اس کتاب کی شناخت نہیں کر سکا۔"
+
+msgid "Thinking ..."
+msgstr "سوچ رہا ہے ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "اس کتاب کا متن فائل مینیجر سے پڑھا نہیں جا سکتا۔ کتاب کھولیں اور اس کتاب کی شناخت کریں استعمال کریں۔"
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "یہ بٹن نمایاں کردہ متن کے ساتھ ایک فوری نوٹ تخلیق کرتا ہے۔"
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"یہ فائل %2 ہے:\n"
+"\n"
+"%1\n"
+"\n"
+"کیا آپ واقعی اسے کھولنا چاہتے ہیں؟\n"
+"\n"
+"بڑی فائلیں کھولنے میں کچھ وقت لگ سکتا ہے۔"
+
+msgid "This is a custom prompt"
+msgstr "یہ ایک حسبِ ضرورت پرامپٹ ہے"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کے لیے، کسی ایک لفظ یا فقرے تک، کتاب سے واقف لغت کا کردار ادا کرتا ہے۔"
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کے گرامر کا تجزیہ کرتا ہے، اس کی ساخت اور کسی بھی گرامری غلطی کی تفصیلی وضاحت فراہم کرتا ہے۔"
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کے ذخیرہ الفاظ کا تجزیہ کرتا ہے، پیچیدہ الفاظ کی نشاندہی کرتا ہے اور تعریفات، مترادفات اور استعمال کی مثالیں فراہم کرتا ہے۔"
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "یہ پرامپٹ ادب سے الفاظ یا فقروں کے سیاق و سباق سے آگاہ تعریفات تخلیق کرنے کے لیے ایک منظم نظام تشکیل دیتا ہے، جس میں نمایاں کردہ اصطلاح کو اس کے ارد گرد کے متن میں تجزیہ کرکے باریک بینی سے وضاحتیں فراہم کی جاتی ہیں جو لغوی معنی اور سیاقی اہمیت دونوں کو واضح کرتی ہیں۔"
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کو اس طرح سمجھاتا ہے جیسے پانچ سالہ بچے کو سمجھایا جائے، پیچیدہ تصورات کو آسان فہم الفاظ میں سادہ بناتے ہوئے۔"
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کی تفصیل سے وضاحت کرتا ہے، وضاحت اور فہم کو یقینی بناتے ہوئے۔"
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "یہ پرامپٹ نمایاں کردہ متن سے اہم نکات نکالتا ہے اور انہیں فہرست کی صورت میں پیش کرتا ہے، وضاحت اور ترتیب کو یقینی بناتے ہوئے۔"
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کی بنیاد پر ایک جامع ویکیپیڈیا طرز کا مضمون تخلیق کرتا ہے، حقائق کی درستگی اور غیر جانبداری کو یقینی بناتے ہوئے۔"
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کے لیے تفصیلی تاریخی سیاق و سباق فراہم کرتا ہے، اس کی اہمیت اور پس منظر کی وضاحت کرتا ہے۔"
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کو آسان بناتا ہے تاکہ اسے سمجھنا آسان ہو۔"
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کا خلاصہ پیش کرتا ہے، اس کے اہم نکات اور ضروری تفصیلات کو شامل کرتے ہوئے۔"
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "یہ پرامپٹ نمایاں کردہ متن کا دوسری زبان میں ترجمہ کرتا ہے۔"
+
+msgid "Timeline"
+msgstr "خطِ زمانی"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "مشورہ: فورک (مین برانچ) کے لیے user/repo، یا مخصوص برانچ یا ٹیگ کے لیے user/repo@branch درج کریں۔"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "عنوان یا مصنف کا میٹاڈیٹا غائب یا نامکمل ہے، لہٰذا AI کا نتیجہ ناقابلِ اعتماد ہو سکتا ہے۔ پہلے اسے سیٹ کرنے کے لیے شناخت کریں (AI) استعمال کریں۔"
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid میں درآمد کرنے کے لیے، اس مقام پر TSV فائل منتخب کریں:\n"
+"%1\n"
+"\n"
+"separator کو Tab پر سیٹ کریں، Basic نوٹ کی قسم منتخب کریں، فیلڈ 1 کو Front اور فیلڈ 2 کو Back سے منسوب کریں، پھر ایک ڈیک منتخب کریں اور درآمد کریں۔ فائل میں ہیڈر قطار نہیں ہے؛ ہر قطار ایک کارڈ ہے۔"
+
+msgid "To-Do / Action Items"
+msgstr "کرنے کے کام / عملی اقدامات"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "ٹول کال کے بہت زیادہ مراحل؛ منسوخ کیا جا رہا ہے۔"
+
+msgid "Tool call did not include id."
+msgstr "ٹول کال میں id شامل نہیں تھا۔"
+
+msgid "Tool call did not include search keywords."
+msgstr "ٹول کال میں تلاش کے کلیدی الفاظ شامل نہیں تھے۔"
+
+msgid "Translate"
+msgstr "ترجمہ کریں"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "ترجمہ کریں (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "AI کی مدد سے کتاب کی تفصیل کا ترجمہ کرتا ہے۔"
+
+msgid "Translation"
+msgstr "ترجمہ"
+
+msgid "Type your question here"
+msgstr "اپنا سوال یہاں لکھیں"
+
+msgid "Type your question here..."
+msgstr "اپنا سوال یہاں لکھیں..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "نامعلوم مصنف"
+
+msgid "Unknown Title"
+msgstr "نامعلوم عنوان"
+
+msgid "Unknown error"
+msgstr "نامعلوم خرابی"
+
+msgid "Unknown search tool: %1"
+msgstr "نامعلوم سرچ ٹول: %1"
+
+msgid "Unsupported API protocol."
+msgstr "غیر تعاون یافتہ API پروٹوکول۔"
+
+msgid "Update"
+msgstr "اپ ڈیٹ"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"استعمال کی تجاویز\n"
+"\n"
+"منتخب کریں:\n"
+"کتاب میں متن (یا ایک لفظ) کو ہائی لائٹ کریں، پھر پاپ اپ مینو میں [AI اسسٹنٹ] دبائیں۔\n"
+"\n"
+"لانگ پریس:\n"
+"- پرامپٹ بٹن پر: ہائی لائٹ مینو میں شامل کریں۔\n"
+"- ہائی لائٹ مینو بٹن پر اسے ہٹانے کے لیے۔\n"
+"- بند کریں بٹن پر ایک قدم میں کتاب پر واپس جانے کے لیے۔\n"
+"\n"
+"بہت طویل پریس (3 سیکنڈ سے زیادہ):\n"
+"کتاب میں کسی ایک لفظ پر ہائی لائٹ مینو دکھانے کے لیے (ڈکشنری کے بجائے)۔\n"
+"\n"
+"ملٹی سوائپ (مثلاً، %1، %2، %3):\n"
+"نتیجہ ڈائیلاگ پر بند کرنے کے لیے (کیونکہ بند کریں بٹن دور ہے)۔\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "'ترجمہ' کے لیے AI اسسٹنٹ استعمال کریں"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "ایکس رے اور ری کیپ کے لیے کتاب کا متن استعمال کریں"
+
+msgid "Use web search"
+msgstr "ویب سرچ استعمال کریں"
+
+msgid "User:"
+msgstr "صارف:"
+
+msgid "Version Info"
+msgstr "ورژن کی معلومات"
+
+msgid "View"
+msgstr "دیکھیں"
+
+msgid "Vocabulary"
+msgstr "ذخیرہ الفاظ"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "ذخیرۂ الفاظ"
+
+msgid "Waiting for the model ..."
+msgstr "ماڈل کا انتظار ..."
+
+msgid "Web Search"
+msgstr "ویب سرچ"
+
+msgid "Web Search %1 %2"
+msgstr "ویب سرچ %1 %2"
+
+msgid "WebSearch API"
+msgstr "ویب سرچ API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "یہ کیا ہے"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "جب یہ فعال ہو، تو ری کیپ اور ایکس رے کی خصوصیات خود بخود آپ کی موجودہ پڑھنے کی پوزیشن تک کا کتابی متن سیاق و سباق کے طور پر شامل کرتی ہیں۔ اس کا اثر صرف کتاب کی سطح کی خصوصیات پر پڑتا ہے، ہائی لائٹ مینو کے پرامپٹس پر نہیں، اور اس سے ٹوکن کا استعمال نمایاں طور پر بڑھ جاتا ہے۔"
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "عمل جہاں رکا تھا:"
+
+msgid "Wikipedia"
+msgstr "ویکیپیڈیا"
+
+msgid "Word Form & Lemma"
+msgstr "لفظ کی شکل اور لمّا"
+
+msgid "Word Origin"
+msgstr "لفظ کی اصل"
+
+msgid "Write a question"
+msgstr "سوال لکھیں"
+
+msgid "Write an answer"
+msgstr "جواب لکھیں"
+
+msgid "Write quick notes here"
+msgstr "یہاں فوری نوٹس لکھیں"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "ہاں"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "آپ نے یہ کتاب ابھی شروع کی ہے (3% سے کم مکمل)۔ بہتر ہوگا کہ پہلے پڑھنا شروع کریں۔ کیا آپ پھر بھی AI Recap چاہتے ہیں؟"
+
+msgid "Your API key"
+msgstr "آپ کی API کلید"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "کنفیگریشن فائل میں بیان کردہ آپ کے اپنے پرامپٹس"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "آرکائیو ایک درست assistant.koplugin پیکیج نہیں ہے"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "برانچ، ٹیگ، user/repo یا user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: ماڈل فراہم کنندگان درست نہیں ہیں۔"
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "مثلاً google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: واپس موصول ڈیٹا کو پارس کرنے میں ناکامی"
+
+msgid "invalid repository or branch/tag"
+msgstr "غلط ریپوزٹری یا برانچ/ٹیگ"

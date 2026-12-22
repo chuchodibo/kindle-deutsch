@@ -1,0 +1,1748 @@
+# Catalan translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - p. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Resum «X-Ray» d'un llibre, estructurat en seccions específiques com Personatges, Llocs, Temes, Termes i conceptes, Cronologia i Re-immersió."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Potser aquests temes us resulten interessants:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - tria una acció"
+
+msgid "%1 handler does not support connection testing"
+msgstr "El gestor %1 no admet proves de connexió"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Tradueix' com a anotació"
+
+msgid "(No response)"
+msgstr "(Sense resposta)"
+
+msgid "(empty response body)"
+msgstr "(cos de resposta buit)"
+
+msgid "(none)"
+msgstr "(cap)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Vols afegir aquest botó al menú de ressaltats?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Fitxer de notes de la IA:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API ocupada</b>\n"
+"Intents %1/%2 ... Reintent en (%d s)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Error d'API</b>\n"
+"%1\n"
+"\n"
+"<b>Proveïdor:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Proveu un altre proveïdor al diàleg de configuració."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>L'API ha retornat un error</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>L'API no ha retornat cap resposta utilitzable</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>S'està analitzant el context del llibre per al Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Feu una pregunta sobre aquest llibre:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>No es pot accedir a la carpeta predeterminada de registres: %1</b>\n"
+"S'utilitzarà la ubicació original."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detall:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>S'està baixant ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branca/Etiqueta: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Error:</b> No s'ha rebut cap fitxa"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Error:</b> No s'ha rebut cap resposta"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>S'estan obtenint els models...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>S'està instal·lant %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Resposta del model:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Encara no hi ha cap proveïdor configurat.</b>\n"
+"Si us plau, afegiu un proveïdor a Configuració o a configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Paràmetres</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Raonament (sense resposta final)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Raonament:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Sol·licitud</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Resposta</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Provant la connexió...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Tipus de funció desconegut:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Hi ha una nova versió del connector %1 (%2) disponible. Actualitzeu-lo!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Un resum molt breu, sense spoilers, del llibre fins al progrés de lectura actual."
+
+msgid "AI Assistant"
+msgstr "Assistent d'IA"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Assistent d'IA: No s'ha pogut comprovar les actualitzacions: %1"
+
+msgid "AI Dictionary"
+msgstr "Diccionari d'IA"
+
+msgid "AI Language: "
+msgstr "Idioma de la IA: "
+
+msgid "AI Note Name"
+msgstr "Nom de la nota de la IA"
+
+msgid "AI Notes"
+msgstr "Notes de la IA"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Notes de la IA (registre de conversa de la IA)"
+
+msgid "AI Notes Folder"
+msgstr "Carpeta de notes de la IA"
+
+msgid "AI Notes Folder: %1"
+msgstr "Carpeta de notes de la IA: %1"
+
+msgid "AI Notes Settings"
+msgstr "Configuració de les notes de la IA"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Camí de la carpeta de notes de la IA:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Les notes de la IA són el vostre registre de conversa: les respostes de la IA i les notes ràpides s'hi afegeixen. Podeu crear diverses notes de la IA per organitzar els vostres registres."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "El camí de les notes de la IA no és un directori: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "No s'han pogut desar les notes de la IA. Es continua..."
+
+msgid "AI Notes: %1"
+msgstr "Notes de la IA: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "La recapitulació amb IA s'activarà la propera vegada que s'obri un llibre que fa temps que no es llegeix."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Recapitulacions amb IA"
+
+msgid "AI Response Language"
+msgstr "Idioma de resposta de la IA"
+
+msgid "AI Response Language Setting"
+msgstr "Configuració de l'idioma de resposta de la IA"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "Radiografia de termes amb IA"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia amb IA"
+
+msgid "AI X-Ray"
+msgstr "X-Ray de la IA"
+
+msgid "AI is responding"
+msgstr "La IA està responent"
+
+msgid "AI note name cannot be empty."
+msgstr "El nom de la nota de la IA no pot estar buit."
+
+msgid "AI note name cannot contain '..'."
+msgstr "El nom de la nota de la IA no pot contenir '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "El nom de la nota de la IA no pot contenir separadors de camí."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "El nom de la nota de la IA no pot acabar amb un espai ni un punt."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "El nom de la nota de la IA conté caràcters que el sistema de fitxers no admet."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "El nom de la nota de la IA està reservat pel sistema de fitxers."
+
+msgid "AI note name must be text."
+msgstr "El nom de la nota de la IA ha de ser text."
+
+msgid "AI note path is not a file: %1"
+msgstr "La ruta de la nota de la IA no és un fitxer: %1"
+
+msgid "AI note path is unavailable."
+msgstr "La ruta de la nota de la IA no està disponible."
+
+msgid "API Key"
+msgstr "Clau de l'API"
+
+msgid "API error: %1"
+msgstr "Error de l'API: %1"
+
+msgid "API key is required for %1."
+msgstr "Es requereix una clau d'API per a %1."
+
+msgid "API key is required."
+msgstr "La clau d'API és obligatòria."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "La clau API no pot contenir espais ni salts de línia per a %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "La clau API no pot contenir espais ni salts de línia."
+
+msgid "About the Author"
+msgstr "Sobre l'autor"
+
+msgid "Actionable Takeaways"
+msgstr "Conclusions aplicables"
+
+msgid "Active: %1"
+msgstr "Actiu: %1"
+
+msgid "Add"
+msgstr "Afegeix"
+
+msgid "Add %1"
+msgstr "Afegeix %1"
+
+msgid "Add %1 Provider"
+msgstr "Afegeix el proveïdor %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Afegeix les metadades del llibre com a context"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Afegeix el text de la pàgina propera com a context"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Afegeix proveïdors des del menú principal:\n"
+"%1 -> Assistent d'IA -> Configuració -> API de proveïdor"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Afegit <b>[%1 (IA)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Afegit al constructor de vocabulari"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Afegeix cada paraula que consultes al diccionari al Constructor de vocabulari tan bon punt apareix el resultat."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Anàlisi dels vostres ressaltats, notes i contingut de les Notes de la IA del llibre."
+
+msgid "Annotate"
+msgstr "Anota"
+
+msgid "Annotation added successfully"
+msgstr "Anotació afegida correctament"
+
+msgid "Answer"
+msgstr "Resposta"
+
+msgid "Anthropic Messages API"
+msgstr "API de missatges d'Anthropic"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Segur que voleu purgar la configuració del connector de l'assistent?\n"
+"Això restableix el connector de l'assistent a l'estat que tenia la primera vegada que el vau instal·lar.\n"
+"\n"
+"configuration.lua està segur, només es purga la configuració."
+
+msgid "Ask"
+msgstr "Pregunta"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Fes una altra pregunta"
+
+msgid "Ask a Question"
+msgstr "Fes una pregunta"
+
+msgid "Ask a general question"
+msgstr "Fes una pregunta general"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Fes una pregunta sobre el text ressaltat"
+
+msgid "Ask anything about this book..."
+msgstr "Pregunta qualsevol cosa sobre aquest llibre..."
+
+msgid "Ask anything..."
+msgstr "Pregunta qualsevol cosa..."
+
+msgid "Ask the AI a question"
+msgstr "Fes una pregunta a la IA"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Demana a la IA que identifiqui el títol i l'autor del llibre obert a partir del seu text inicial."
+
+msgid "Assistant settings are not available."
+msgstr "La configuració de l'assistent no està disponible."
+
+msgid "Attach Prior Text"
+msgstr "Adjunta text anterior"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Adjunta la resposta com a nota del llibre al ressaltat actual i després tanca aquesta finestra"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Auto"
+msgstr "Automàtic"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Afegeix automàticament la paraula al Constructor de vocabulari"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Recapitulació automàtica en obrir llibres que fa temps que no es llegeixen"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Desa automàticament les converses a les Notes de la IA"
+
+msgid "Base URL"
+msgstr "URL base"
+
+msgid "Base URL is required for %1."
+msgstr "Es requereix una URL base per a %1."
+
+msgid "Base URL is required."
+msgstr "L'URL base és obligatori."
+
+msgid "Base URL must not contain spaces."
+msgstr "L'URL base no pot contenir espais."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "L'URL base ha de començar amb http:// o https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "URL base, p. ex. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Anàlisi del llibre"
+
+msgid "Book Info (AI)"
+msgstr "Informació del llibre (IA)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Informació del llibre"
+
+msgid "Book Insights"
+msgstr "Informació del llibre"
+
+msgid "Book Summary & Recs"
+msgstr "Resum del llibre i recomanacions"
+
+msgid "Book metadata updated."
+msgstr "Metadades del llibre actualitzades."
+
+msgid "Both Question and Answer are required."
+msgstr "Calen tant la pregunta com la resposta."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "No s'ha trobat la branca/etiqueta «%1»."
+
+msgid "Browse Models"
+msgstr "Explora els models"
+
+msgid "Browse available models from the current provider"
+msgstr "Explora els models disponibles del proveïdor actual"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"La cerca integrada utilitza l'eina de cerca nativa del proveïdor:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Fitxa %1\n"
+"Pregunta: %2\n"
+"Resposta: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Personatges"
+
+msgid "Checking for updates..."
+msgstr "S'està comprovant si hi ha actualitzacions..."
+
+msgid "Choose Definition Sections"
+msgstr "Tria les seccions de definició"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Trieu a quina nota de la IA es desen les vostres notes."
+
+msgid "Clear"
+msgstr "Neteja"
+
+msgid "Close"
+msgstr "Tanca"
+
+msgid "Composing answer ..."
+msgstr "Redactant la resposta ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Concis: respon amb frases curtes"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "No s'ha trobat la configuració. Si us plau, configureu primer configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Configura l'idioma de resposta del LLM d'IA. Per defecte, l'idioma de la interfície del KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "La carpeta de Notes de la IA configurada no és accessible: %1"
+
+msgid "Connection test successful."
+msgstr "La prova de connexió ha estat correcta."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Limitacions del context"
+
+msgid "Context Settings"
+msgstr "Configuració del context"
+
+msgid "Contextual Connections"
+msgstr "Connexions contextuals"
+
+msgid "Contextual Notes"
+msgstr "Notes contextuals"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Notes contextuals / Reflexions"
+
+msgid "Continue"
+msgstr "Continua"
+
+msgid "Contradictions / Open Questions"
+msgstr "Contradiccions / Preguntes obertes"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "La conversa es desa a les Notes de la IA"
+
+msgid "Copied to clipboard."
+msgstr "Copiat al porta-retalls."
+
+msgid "Copy"
+msgstr "Copia"
+
+msgid "Copy to Clipboard"
+msgstr "Copia al porta-retalls"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Arguments principals"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Idea principal"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "No s'ha pogut triar un nom de fitxer únic per a l'exportació de les fitxes."
+
+msgid "Could not close AI note file."
+msgstr "No s'ha pogut tancar el fitxer de la nota de la IA."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "No s'ha pogut crear la carpeta de Notes de la IA: %1"
+
+msgid "Could not create AI note."
+msgstr "No s'ha pogut crear la nota de la IA."
+
+msgid "Could not create AI note: %1"
+msgstr "No s'ha pogut crear la nota de la IA: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "No s'ha pogut crear el fitxer TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "No s'ha pogut extreure text d'aquest llibre."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "No s'ha pogut acabar d'escriure el fitxer TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "No s'ha pogut llistar la carpeta de Notes de la IA: %1"
+
+msgid "Could not open AI note file."
+msgstr "No s'ha pogut obrir el fitxer de la nota de la IA."
+
+msgid "Could not parse the identification result."
+msgstr "No s'ha pogut analitzar el resultat de la identificació."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"No s'ha pogut desar a la nota de la IA seleccionada.\n"
+"S'ha desat a: %1"
+
+msgid "Could not select AI note."
+msgstr "No s'ha pogut seleccionar la nota de la IA."
+
+msgid "Could not write AI note file."
+msgstr "No s'ha pogut escriure el fitxer de la nota de la IA."
+
+msgid "Create"
+msgstr "Crea"
+
+msgid "Create an AI note."
+msgstr "Crea una nota de la IA."
+
+msgid "Cultural Significance"
+msgstr "Importància cultural"
+
+msgid "Current Chapter Only"
+msgstr "Només el capítol actual"
+
+msgid "Current version:"
+msgstr "Versió actual:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Personalitzat"
+
+msgid "Custom Prompt"
+msgstr "Prompt personalitzat"
+
+msgid "Custom Prompts"
+msgstr "Indicacions personalitzades"
+
+msgid "Default"
+msgstr "Predeterminat"
+
+msgid "Delete"
+msgstr "Elimina"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Suprimir el fitxer?\n"
+"%1\n"
+"Aquesta operació no es pot desfer."
+
+msgid "Delete provider %1?"
+msgstr "Eliminar el proveïdor %1?"
+
+msgid "Description: %1"
+msgstr "Descripció: %1"
+
+msgid "Development branch:"
+msgstr "Branca de desenvolupament:"
+
+msgid "Device"
+msgstr "Dispositiu"
+
+msgid "Dictionary"
+msgstr "Diccionari"
+
+msgid "Dictionary Language"
+msgstr "Idioma del diccionari"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Botons de la finestra del diccionari"
+
+msgid "Dictionary Settings"
+msgstr "Configuració del diccionari"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Diccionari o traducció?\n"
+"\n"
+"Aquesta selecció sembla una paraula o una frase curta.\n"
+"\n"
+"Pots canviar-ho més endavant a Configuració > Altres paràmetres > Cerca intel·ligent al diccionari per a «Traducció»."
+
+msgid "Display name"
+msgstr "Nom visible"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Vols una recapitulació amb IA?\n"
+"Per a %1, de %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Edita"
+
+msgid "Edit %1"
+msgstr "Edita %1"
+
+msgid "Edit Card %1"
+msgstr "Edita la fitxa %1"
+
+msgid "Empty Error"
+msgstr "Error buit"
+
+msgid "Enable Stream Response"
+msgstr "Activa la resposta en streaming"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Millora la teva experiència de KOReader amb IA"
+
+msgid "Enter Model ID"
+msgstr "Introdueix l'ID del model"
+
+msgid "Enter a question before proceeding."
+msgstr "Escriu una pregunta abans de continuar."
+
+msgid "Enter a question to ask the AI."
+msgstr "Introduïu una pregunta per fer a la IA."
+
+msgid "Enter a word to look up..."
+msgstr "Escriu una paraula per consultar..."
+
+msgid "Enter text to search for"
+msgstr "Introduïu el text a cercar"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Època i antecedents"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Correcció d'errors (si escau)"
+
+msgid "Error Message"
+msgstr "Missatge d'error"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Fets essencials i conclusions"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Evolució i connexions"
+
+msgid "Example"
+msgstr "Exemple"
+
+msgid "Explain"
+msgstr "Explica"
+
+msgid "Export to AnkiDroid"
+msgstr "Exporta a AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "No s'han pogut obtenir els models"
+
+msgid "Failed to save provider."
+msgstr "No s'ha pogut desar el proveïdor."
+
+msgid "Failed to save search tool."
+msgstr "No s'ha pogut desar l'eina de cerca."
+
+msgid "Failed to start subprocess for request"
+msgstr "No s'ha pogut iniciar el subprocés per a la sol·licitud"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"El fitxer no existeix.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filtre: \"%1\""
+
+msgid "Find"
+msgstr "Cerca"
+
+msgid "Find first"
+msgstr "Cerca el primer"
+
+msgid "Find next"
+msgstr "Cerca el següent"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "A la fitxa %1 li falta la pregunta o la resposta."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "La fitxa %1 no és una fitxa vàlida de pregunta i resposta."
+
+msgid "Flashcards"
+msgstr "Fitxes"
+
+msgid "Flashcards exported to %1"
+msgstr "Fitxes exportades a %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Per a més detalls, visita la pàgina wiki «Configuration» a GitHub."
+
+msgid "Full - full definitions"
+msgstr "Completa: definicions completes"
+
+msgid "Fun Analogy"
+msgstr "Analogia divertida"
+
+msgid "Gemini API"
+msgstr "API Gemini"
+
+msgid "General Conversation"
+msgstr "Conversa general"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"En general, <b>NO</b> seleccioneu més d'un: trieu un paràmetre que coincideixi amb el vostre model i la vostra plataforma. Un paràmetre incorrecte pot provocar errors de l'API. \n"
+"\n"
+"El valor seleccionat substitueix additional_parameters de la configuració. Si les opcions seleccionades comparteixen la mateixa clau, només s'utilitza l'última de la llista."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Genera fitxes concises de pregunta i resposta a partir del text proporcionat."
+
+msgid "Genre"
+msgstr "Gènere"
+
+msgid "Grammar"
+msgstr "Gramàtica"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "El gestor %1 no està disponible per al proveïdor: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "No s'ha trobat el gestor per a: %1. Comproveu el fitxer configuration.lua."
+
+msgid "Highlight & Note Analysis"
+msgstr "Anàlisi de ressaltats i notes"
+
+msgid "Highlight functionality not available"
+msgstr "La funció de subratllat no està disponible."
+
+msgid "Highlighted text:"
+msgstr "Text ressaltat:"
+
+msgid "Historical Context"
+msgstr "Context històric"
+
+msgid "Historical and Cultural Context"
+msgstr "Context històric i cultural"
+
+msgid "Identify (AI)"
+msgstr "Identifica (IA)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identifica aquest llibre"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Millora la precisió de les respostes amb resultats web en temps real. \n"
+"Nota: s'aplica un ús més elevat de tokens i càrrecs addicionals de l'API."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Infereix el títol i l'autor del llibre obert a partir del seu text inicial i desa'ls com a metadades personalitzades."
+
+msgid "Integrated Summary"
+msgstr "Resum integrat"
+
+msgid "Invalid AI note entry."
+msgstr "Entrada de nota de la IA no vàlida."
+
+msgid "Invalid AI note filename."
+msgstr "Nom de fitxer de nota de la IA no vàlid."
+
+msgid "Justify"
+msgstr "Justifica"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Mantén les respostes del diccionari curtes: com a màxim una o dues frases per secció."
+
+msgid "Key Points"
+msgstr "Punts clau"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Punts clau"
+
+msgid "Large Streaming Window"
+msgstr "Finestra gran de streaming"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Llegit per última vegada fa una hora."
+msgstr[1] "Llegit per última vegada fa %1 hores."
+
+msgid "Latest version:"
+msgstr "Versió més recent:"
+
+msgid "Leave blank to use: %1"
+msgstr "Deixa en blanc per utilitzar: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Deixa aquests camps en blanc per utilitzar l'idioma de la interfície: %1"
+
+msgid "Left to Right"
+msgstr "D'esquerra a dreta"
+
+msgid "Locations"
+msgstr "Llocs"
+
+msgid "Look Up"
+msgstr "Consulta"
+
+msgid "Main Themes"
+msgstr "Temes principals"
+
+msgid "Markdown Engine"
+msgstr "Motor de Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Significat i ús"
+
+msgid "Metadata could not be saved."
+msgstr "No s'han pogut desar les metadades."
+
+msgid "Minimalist Mode"
+msgstr "Mode minimalista"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Model Built-In"
+msgstr "Model integrat"
+
+msgid "Model reset: %1"
+msgstr "Model restablert: %1"
+
+msgid "Model: %1"
+msgstr "Model: %1"
+
+msgid "Models"
+msgstr "Models"
+
+msgid "Models: %1"
+msgstr "Models: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Models: %1 (trobat)"
+
+msgid "Multiple AI Notes"
+msgstr "Diverses notes de la IA"
+
+msgid "Narrative element in focus:"
+msgstr "Element narratiu central:"
+
+msgid "New AI Note"
+msgstr "Nova nota de la IA"
+
+msgid "New AI Note..."
+msgstr "Nova nota de la IA..."
+
+msgid "No"
+msgstr "No"
+
+msgid "No AI Notes folder is set."
+msgstr "No s'ha definit cap carpeta de Notes de la IA."
+
+msgid "No AI notes yet"
+msgstr "Encara no hi ha notes de la IA"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "No hi ha cap proveïdor actiu configurat. Afegeix-ne un a Configuració."
+
+msgid "No base folder is available for AI Notes."
+msgstr "No hi ha cap carpeta base disponible per a les Notes de la IA."
+
+msgid "No book is open."
+msgstr "No hi ha cap llibre obert."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "No hi ha cap llibre obert. Mantén premut un llibre al gestor de fitxers i tria Informació del llibre (IA)."
+
+msgid "No cards remain. Close this preview."
+msgstr "No queden fitxes. Tanca aquesta previsualització."
+
+msgid "No common parameters are available for handler %1."
+msgstr "No hi ha paràmetres comuns disponibles per al gestor %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "No hi ha cap carpeta disponible per a l'exportació de les fitxes."
+
+msgid "No highlight to annotate"
+msgstr "No hi ha cap ressaltat per anotar"
+
+msgid "No models available."
+msgstr "No hi ha models disponibles."
+
+msgid "No models matching \"%1\"."
+msgstr "No hi ha cap model que coincideixi amb \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "No hi ha cap ruta disponible per a la nota de la IA per defecte."
+
+msgid "No response received."
+msgstr "No s'ha rebut cap resposta."
+
+msgid "No text left to annotate"
+msgstr "No queda text per anotar"
+
+msgid "No text selected"
+msgstr "No hi ha cap text seleccionat"
+
+msgid "No text to annotate"
+msgstr "No hi ha text per anotar"
+
+msgid "No valid custom prompt found"
+msgstr "No s'ha trobat cap indicació personalitzada vàlida."
+
+msgid "No word to add"
+msgstr "No hi ha cap paraula per afegir"
+
+msgid "None"
+msgstr "Cap"
+
+msgid "Not found."
+msgstr "No trobat."
+
+msgid "OK"
+msgstr "D'acord"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"ACTUALITZACIÓ OTA CORRECTA.\n"
+" Cal reiniciar."
+
+msgid "OTA Update"
+msgstr "Actualització OTA"
+
+msgid "OTA update canceled."
+msgstr "S'ha cancel·lat l'actualització OTA."
+
+msgid "OTA update failed: %1"
+msgstr "Ha fallat l'actualització OTA: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "L'actualització OTA ha fallat: entrada no vàlida %1. Utilitza una branca, una etiqueta, usuari/repo o usuari/repo@branca."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Només l'acció integrada 'Tradueix' (la substituïda per \"Utilitza l'assistent d'IA per a 'Tradueix'\") segueix aquest interruptor: el resultat es desa com a nota d'un ressaltat nou per a la selecció i es mostra en una petita superposició flotant a sobre, en comptes de la finestra de resultats. Els botons Tradueix propis de l'Assistent sempre obren la finestra de resultats. Si el desament falla, la finestra de resultats s'obre com de costum."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Només l'utilitzen els prompts que activen el context del llibre (per defecte: Explica, Context històric, Resumeix, Punts clau i ELI5). Quan s'activa, el text de la pàgina ressaltada i de les pàgines adjacents s'envia a la IA com a referència de fons. Requereix una selecció de text i augmenta el consum de tokens."
+
+msgid "Open"
+msgstr "Obre"
+
+msgid "Open conflict or mystery:"
+msgstr "Conflicte o misteri obert:"
+
+msgid "OpenAI Responses API"
+msgstr "API de respostes d'OpenAI"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "API Chat Completions compatible amb OpenAI"
+
+msgid "Other Settings"
+msgstr "Altres paràmetres"
+
+msgid "Outstanding questions:"
+msgstr "Preguntes pendents:"
+
+msgid "Page"
+msgstr "Pàgina"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Categories gramaticals i temps verbals"
+
+msgid "Pick one via Browse Models"
+msgstr "Trieu-ne un mitjançant Explora models"
+
+msgid "Platform"
+msgstr "Plataforma"
+
+msgid "Please enter a note before saving."
+msgstr "Si us plau, escriu una nota abans de desar."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Obre aquest llibre i comença a llegir-lo abans de demanar un resum."
+
+msgid "Plot Summary"
+msgstr "Resum de la trama"
+
+msgid "Plugin is not configured."
+msgstr "El complement no està configurat."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Afegeix al davant de les metadades del llibre (títol, autor i posició de lectura actual, incl. el capítol) els prompts que activen el context del llibre (per defecte: Explica, Context històric, Resumeix, Punts clau i ELI5). El comportament de cada prompt es pot sobreescriure amb use_book_context al fitxer de configuració."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Llista predefinida de seccions del diccionari d'IA."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Estat emocional/to predominant:"
+
+msgid "Pronunciation"
+msgstr "Pronunciació"
+
+msgid "Protagonist's current objective:"
+msgstr "Objectiu actual del protagonista:"
+
+msgid "Protocol: %1"
+msgstr "Protocol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Proveïdor %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Proveïdor %1 NO CONFIGURAT"
+
+msgid "Provider API"
+msgstr "API del proveïdor"
+
+msgid "Provider Name"
+msgstr "Nom del proveïdor"
+
+msgid "Provider data not initialized."
+msgstr "Dades del proveïdor no inicialitzades."
+
+msgid "Provider name is required."
+msgstr "El nom del proveïdor és obligatori."
+
+msgid "Provider not found."
+msgstr "Proveïdor no trobat."
+
+msgid "Provider record must be a table."
+msgstr "El registre del proveïdor ha de ser una taula."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "No s'ha trobat la configuració del proveïdor per a: %1. Comproveu el fitxer configuration.lua."
+
+msgid "Providers and Models"
+msgstr "Proveïdors i models"
+
+msgid "Publication Date"
+msgstr "Data de publicació"
+
+msgid "Publisher"
+msgstr "Editorial"
+
+msgid "Purge"
+msgstr "Purga"
+
+msgid "Purge Settings"
+msgstr "Purgar configuració"
+
+msgid "Question"
+msgstr "Pregunta"
+
+msgid "Quick Note"
+msgstr "Nota ràpida"
+
+msgid "Quick note saved successfully"
+msgstr "Nota ràpida desada correctament"
+
+msgid "Re-immersion"
+msgstr "Reimmersió"
+
+msgid "Reader settings are not available."
+msgstr "La configuració del lector no està disponible."
+
+msgid "Reading progress"
+msgstr "Progrés de lectura"
+
+msgid "Reasoning Option"
+msgstr "Opció de raonament"
+
+msgid "Reasoning Options - %1"
+msgstr "Opcions de raonament - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Recapitulació"
+
+msgid "Recap (AI)"
+msgstr "Resum (IA)"
+
+msgid "Remove"
+msgstr "Elimina"
+
+msgid "Remove Card %1?"
+msgstr "Voleu eliminar la targeta %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Voleu eliminar [%s] del menú de subratllats?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Eliminat <b>[%1 (IA)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Sol·licitud cancel·lada per l'usuari."
+
+msgid "Request cancelled by user."
+msgstr "Sol·licitud cancel·lada per l'usuari."
+
+msgid "Request failed: %1"
+msgstr "La sol·licitud ha fallat: %1"
+
+msgid "Reset"
+msgstr "Restableix"
+
+msgid "Reset Assistant Settings"
+msgstr "Restableix la configuració de l'assistent"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Restableix tots els paràmetres d'assistant.koplugin?\n"
+"\n"
+"Això restaura el complement als seus valors predeterminats de fàbrica. Els proveïdors, les claus API i les credencials de l'eina de cerca afegits mitjançant la interfície de configuració s'eliminaran. El fitxer configuration.lua es conservarà."
+
+msgid "Response Font: %1"
+msgstr "Tipus de lletra de la resposta: %1"
+
+msgid "Response Settings"
+msgstr "Configuració de la resposta"
+
+msgid "Response Text Font Size"
+msgstr "Mida de lletra del text de resposta"
+
+msgid "Right to Left"
+msgstr "De dreta a esquerra"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Rol i funció"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Envia les seleccions curtes al diccionari d'IA en lloc del traductor.\n"
+"\n"
+"- Es considera curta: fins a 5 paraules; per a text CJK, que no té\n"
+"  separadors de paraules, fins a 8 caràcters.\n"
+"- Les seleccions curtes obren el diccionari d'IA; les seleccions més\n"
+"  llargues es tradueixen com de costum."
+
+msgid "Runtime"
+msgstr "Runtime"
+
+msgid "Save"
+msgstr "Desa"
+
+msgid "Save conversation to"
+msgstr "Desa la conversa a"
+
+msgid "Saved as Annotation"
+msgstr "Desat com a anotació"
+
+msgid "Saved to: %1"
+msgstr "Desat a: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Desa la conversa a les notes d'IA"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Desa la paraula al constructor de vocabulari"
+
+msgid "Scroll"
+msgstr "Desplaça"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Search Models"
+msgstr "Cerca models"
+
+msgid "Search keywords are empty."
+msgstr "Les paraules clau de cerca són buides."
+
+msgid "Search tool data not initialized."
+msgstr "Les dades de l'eina de cerca no estan inicialitzades."
+
+msgid "Search tool not found."
+msgstr "No s'ha trobat l'eina de cerca."
+
+msgid "Search tool record must be a table."
+msgstr "El registre de l'eina de cerca ha de ser una taula."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "S'està cercant amb %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Selecciona una nota de la IA"
+
+msgid "Select a model:"
+msgstr "Selecciona un model:"
+
+msgid "Set"
+msgstr "Estableix"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Voleu establir les metadades del llibre?\n"
+"Títol: %1\n"
+"Autor: %2"
+
+msgid "Settings"
+msgstr "Configuració"
+
+msgid "Show Follow-up Questions"
+msgstr "Mostra les preguntes de seguiment"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Mostra el text ressaltat a la part superior"
+
+msgid "Show Reasoning"
+msgstr "Mostra el raonament"
+
+msgid "Show Reasoning Text"
+msgstr "Mostra el text de raonament"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Mostra el procés de pensament profund (raonament) de la resposta de la IA, si n'hi ha."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Mostra les preguntes de seguiment relacionades amb el contingut de la resposta."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Mostra només la resposta: sense títols d'Usuari/Assistent, sense la primera fila de botons, sense raonament ni preguntes de seguiment. Conserva només les accions de la mateixa resposta (Anota, Vocabulari) al costat de Tanca. Desactiva el text de raonament i les preguntes de seguiment mentre està actiu."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Mostra el text al qual s'ha adreçat una indicació com a bloc propi a la part superior del torn, per sobre de la pregunta, de manera que l'original es pugui comparar amb la resposta. Aleshores la bombolla de la pregunta deixa de repetir-lo."
+
+msgid "Similar Books Recommendations"
+msgstr "Recomanacions de llibres similars"
+
+msgid "Simplify"
+msgstr "Simplifica"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Cerca intel·ligent al diccionari per a «Traducció»"
+
+msgid "Standard - standard definitions"
+msgstr "Estàndard: definicions estàndard"
+
+msgid "Stop"
+msgstr "Atura"
+
+msgid "Stopped Reason: "
+msgstr "Motiu d'aturada: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Desplaçament automàtic del text en streaming"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "El flux ha acabat sense contingut i sense crides d'eines."
+
+msgid "Stream failed with no error message."
+msgstr "El flux ha fallat sense cap missatge d'error."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Estructura i clàusules"
+
+msgid "Summarize"
+msgstr "Resumeix"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Resum amb ressaltats i notes"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Resum del llibre utilitzant els teus subratllats i notes."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Resum del llibre, biografia de l'autor, context històric i una llista de recomanacions de llibres similars amb descripcions."
+
+msgid "Switch"
+msgstr "Canvia"
+
+msgid "Synonyms"
+msgstr "Sinònims"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Pren notes ràpides"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Fes notes ràpides que es desaran a les teves Notes de la IA."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Toca una targeta per editar-la o eliminar-la."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Radiografia de termes"
+
+msgid "Terms & Concepts"
+msgstr "Termes i conceptes"
+
+msgid "Test"
+msgstr "Prova"
+
+msgid "Text Appearance"
+msgstr "Aparença del text"
+
+msgid "Text Direction: %1"
+msgstr "Direcció del text: %1"
+
+msgid "Text Size: %1"
+msgstr "Mida del text: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "S'ha copiat el text al porta-retalls."
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "La resposta de la IA contenia un JSON de targetes no vàlid."
+
+msgid "The AI response contained too many flashcards."
+msgstr "La resposta de la IA contenia massa targetes."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "La resposta de la IA no contenia cap targeta."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "La resposta de la IA no contenia dades de targetes vàlides."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "La funció integrada 'Tradueix' desarà el resultat com a anotació i el mostrarà en una petita superposició."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "No s'ha trobat el gestor per a %1. Assegureu-vos que el gestor existeix al directori api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "El model no ha pogut identificar aquest llibre."
+
+msgid "Thinking ..."
+msgstr "Pensant ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "No es pot llegir el text d'aquest llibre des del gestor de fitxers. Obre el llibre i utilitza «Identifica aquest llibre»."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Aquest botó crea una nota ràpida amb el text ressaltat."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Aquest fitxer és %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Segur que el vols obrir?\n"
+"\n"
+"Obrir fitxers grans pot trigar una estona."
+
+msgid "This is a custom prompt"
+msgstr "Això és una indicació personalitzada"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Aquest prompt actua com un diccionari conscient del llibre per al text ressaltat, ja sigui una paraula o una frase."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Aquesta indicació analitza la gramàtica del text ressaltat i ofereix una explicació detallada de la seva estructura i de qualsevol error gramatical."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Aquesta indicació analitza el vocabulari del text ressaltat, identificant paraules complexes i proporcionant definicions, sinònims i exemples d'ús."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Aquesta indicació crea un sistema estructurat per generar definicions sensibles al context de paraules o frases de la literatura, analitzant el terme ressaltat dins del text que l'envolta per oferir explicacions matisades que capturen tant el significat literal com la importància contextual."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Aquesta indicació explica el text ressaltat com si ho fes a un infant de cinc anys, simplificant conceptes complexos en termes fàcils d'entendre."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Aquesta indicació explica el text ressaltat en detall, garantint claredat i comprensió."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Aquesta indicació extreu i enumera els punts clau del text ressaltat, garantint claredat i organització."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Aquesta indicació genera un article complet a l'estil de Wikipedia basat en el text ressaltat, garantint la precisió factual i la neutralitat."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Aquesta indicació proporciona un context històric detallat per al text ressaltat, explicant-ne la importància i els antecedents."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Aquesta indicació simplifica el text ressaltat per fer-lo més fàcil d'entendre."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Aquesta indicació resumeix el text ressaltat i n'extreu els punts principals i els detalls essencials."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Aquesta indicació tradueix el text ressaltat a una altra llengua."
+
+msgid "Timeline"
+msgstr "Cronologia"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Consell: introdueix usuari/repo per a una bifurcació (branca main) o usuari/repo@branca per a una branca o etiqueta concreta."
+
+msgid "Title"
+msgstr "Títol"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Les metadades del títol o de l'autor falten o estan incompletes, de manera que el resultat de la IA pot no ser fiable. Utilitzeu «Identifica (IA)» per establir-les primer."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Per importar a AnkiDroid, selecciona el fitxer TSV a:\n"
+"%1\n"
+"\n"
+"Defineix el separador com a Tab, tria el tipus de nota Basic, assigna el camp 1 a Front i el camp 2 a Back, i després tria una baralla i importa. El fitxer no té fila de capçalera; cada fila és una targeta."
+
+msgid "To-Do / Action Items"
+msgstr "Tasques / Accions"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Massa rondes de crides d'eines; s'avorta."
+
+msgid "Tool call did not include id."
+msgstr "La crida a l'eina no incloïa l'ID."
+
+msgid "Tool call did not include search keywords."
+msgstr "La crida a l'eina no incloïa paraules clau de cerca."
+
+msgid "Translate"
+msgstr "Tradueix"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Tradueix (IA)"
+
+msgid "Translates the book description with AI."
+msgstr "Tradueix la descripció del llibre amb IA."
+
+msgid "Translation"
+msgstr "Traducció"
+
+msgid "Type your question here"
+msgstr "Escriu la teva pregunta aquí"
+
+msgid "Type your question here..."
+msgstr "Escriu la teva pregunta aquí..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Autor desconegut"
+
+msgid "Unknown Title"
+msgstr "Títol desconegut"
+
+msgid "Unknown error"
+msgstr "Error desconegut"
+
+msgid "Unknown search tool: %1"
+msgstr "Eina de cerca desconeguda: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Protocol d'API no compatible."
+
+msgid "Update"
+msgstr "Actualitza"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Consells d'ús\n"
+"\n"
+"Selecció:\n"
+"Ressalteu text (o una paraula) al llibre i, a continuació, premeu [AI assistant] al menú emergent.\n"
+"\n"
+"Manteniu premut:\n"
+"- En un botó de prompt: Afegeix al menú de ressaltats.\n"
+"- En un botó del menú de ressaltats per eliminar-lo.\n"
+"- En el botó Tanca per tornar al llibre en 1 pas.\n"
+"\n"
+"Manteniu premut durant molt de temps (més de 3 segons):\n"
+"En una paraula del llibre per mostrar el menú de ressaltats (en lloc del diccionari).\n"
+"\n"
+"Lliscament múltiple (p. ex., %1, %2, %3):\n"
+"Al diàleg de resultats per tancar (ja que el botó Tanca és lluny d'abastar).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Utilitza l'Assistent d'IA per a «Traduir»"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Utilitza el text del llibre per a la radiografia i la recapitulació"
+
+msgid "Use web search"
+msgstr "Utilitza la cerca web"
+
+msgid "User:"
+msgstr "Usuari:"
+
+msgid "Version Info"
+msgstr "Informació de versió"
+
+msgid "View"
+msgstr "Veure"
+
+msgid "Vocabulary"
+msgstr "Vocabulari"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Vocabulari"
+
+msgid "Waiting for the model ..."
+msgstr "S'està esperant el model ..."
+
+msgid "Web Search"
+msgstr "Cerca web"
+
+msgid "Web Search %1 %2"
+msgstr "Cerca web %1 %2"
+
+msgid "WebSearch API"
+msgstr "API de cerca web"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Què és"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Si s'activa, les funcions de recapitulació i radiografia inclouen automàticament el text del llibre fins a la posició de lectura actual com a context. Això només afecta les funcions a nivell de llibre, no les indicacions del menú de ressaltats, i augmenta significativament el consum de tokens."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "On es va aturar l'acció:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Forma de la paraula i lema"
+
+msgid "Word Origin"
+msgstr "Origen de la paraula"
+
+msgid "Write a question"
+msgstr "Escriu una pregunta"
+
+msgid "Write an answer"
+msgstr "Escriu una resposta"
+
+msgid "Write quick notes here"
+msgstr "Escriu notes ràpides aquí"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Acabes de començar aquest llibre (menys del 3% llegit). Potser és millor que primer comencis a llegir. Vols igualment un resum de la IA?"
+
+msgid "Your API key"
+msgstr "La teva clau de l'API"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Les vostres pròpies indicacions definides al fitxer de configuració"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "l'arxiu no és un paquet assistant.koplugin vàlid"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "branca, etiqueta, usuari/repo o usuari/repo@branca"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: els proveïdors de models no són vàlids."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "p. ex. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: no s'ha pogut analitzar les dades retornades"
+
+msgid "invalid repository or branch/tag"
+msgstr "repositori o branca/etiqueta no vàlid"

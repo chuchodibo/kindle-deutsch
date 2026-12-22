@@ -1,0 +1,1750 @@
+# Kabyle translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 04:13+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: Taqbaylit (AI translation)\n"
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+msgid " - p. %1/%2"
+msgstr " - sb. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Tazdeɣt \"X-Ray\" i udlis, i tettwabnan ɣer tigezmiyin timeẓyanin am Iseɣẓanen, Idigan, Isental, Tiwalin & Timusniwin, Azemz, akked Tunezgit."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Ahat ad tafed isental-agi d iɛejben:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - fren tigawt"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 ur yezmir ara ad yesserwes af tujjya n tuqqna"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Translate' am tamuɣli"
+
+msgid "(No response)"
+msgstr "(Ulac tiririt)"
+
+msgid "(empty response body)"
+msgstr "(tiririt tarujigt)"
+
+msgid "(none)"
+msgstr "(ulac)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Ad d-nernu aqeffar-agi ɣer Umuɣ n Usnen?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Afaylu n tizmilin AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API yecɣel</b>\n"
+"Iɛraḍen %1/%2 ... Ɛreḍ tikelt-nniḍen deg (%d n tesinin)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Tuccḍa n API</b>\n"
+"%1\n"
+"\n"
+"<b>Amseddar:</b> %2\n"
+"<b>Amodel:</b> %3\n"
+"\n"
+"Ɛreḍ amseddar-nniḍen deg usfaylu n iɣewwaṛen."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API yerra-d tuccḍa</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API ur d-yerri ara tiririt i izemren ad tettwaseqdec</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Asenqed n tanzeggit n udlis i Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Suter asteqsi ɣef udlis-a:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Ur yezmir ara ad yekcem ɣer ukaram amiran n yilog: %1</b>\n"
+"La nseqdac adeg n taneẓẓi."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Talqayt:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Asider ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Taɣbalut/Tag: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Tuccḍa:</b> Ulac tikarḍiwin n usseqsi i d-yewwḍen"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Tuccḍa:</b> Ur d-tewwi ara tiririt"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Asali n imudellen...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>La nsebded %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Tiririt n temudemt:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Ulac amekki yettwasebded ar tura.</b>\n"
+"Ma ulac aɣilif, rnu amekki deg Iɣewwaṛen neɣ configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Isefra</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Tixeyyest (ulac tiririt taneggarut)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Axemmem:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Tuttrut</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Tiririt</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Aselqem n tuqqna...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Anaw n tmahilt ur yettwassen:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Yella lqem amaynut n plugin %1 (%2). Ma ulac aɣilif, leqqem!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Tazdeɣt tagezzift, war tifessiwin, n udlis armi d aswir amiran n tɣuṛi."
+
+msgid "AI Assistant"
+msgstr "Amɛawan n AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Amɛiwen AI: Ur yezmir ara ad isenqed ileqman: %1"
+
+msgid "AI Dictionary"
+msgstr "Amawal n AI"
+
+msgid "AI Language: "
+msgstr "Tutlayt n AI: "
+
+msgid "AI Note Name"
+msgstr "Isem n tazmilt AI"
+
+msgid "AI Notes"
+msgstr "Tizmilin AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Tizmilin AI (Aɣmis n udiwenni AI)"
+
+msgid "AI Notes Folder"
+msgstr "Akaraw n tizmilin AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Akaraw n tizmilin AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Iɣewwaṛen n tizmilin AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Abrid n ukaraw n tizmilin AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Tizmilin AI d aɣmis-ik n udiwenni: tiriritin n AI d tizmilin tiririyin ttwarnant ɣur-s. Tzemreḍ ad ternuḍ tizmilin AI aṭas i usuddem n iɣmisen-ik."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Abrid n tizmilin AI mačči d akaraw: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Asekles n tizmilin AI yecceḍ. Ad nkemmel..."
+
+msgid "AI Notes: %1"
+msgstr "Tizmilin AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Agzul AI ad yermed tikelt i d-iteddun mi ara yeldi adlis ur yettwaɣra ara seg zik."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Igzul AI"
+
+msgid "AI Response Language"
+msgstr "Tutlayt n tiririt n AI"
+
+msgid "AI Response Language Setting"
+msgstr "Asewleḍ n tutlayt n tiririt n AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "X-Ray n wawal s AI"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia s AI"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI la yettirir."
+
+msgid "AI note name cannot be empty."
+msgstr "Isem n tazmilt AI ur yezmir ara ad yili d ilem."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Isem n tazmilt AI ur yezmir ara ad yegber '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Isem n tazmilt AI ur yezmir ara ad yegber imazdayen n yibriden."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Isem n tazmilt AI ur yezmir ara ad yemmed s tazunegt neɣ s tenqiṭ."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Isem n tazmilt AI yegber isekkilen ur ttwaqbalen ara seg unagraw n yifuyla."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Isem n tazmilt AI yettwaḥbes s anagraw n yifuyla."
+
+msgid "AI note name must be text."
+msgstr "Isem n tazmilt AI yessefk ad yili d aḍris."
+
+msgid "AI note path is not a file: %1"
+msgstr "Abrid n tazmilt AI mačči d afaylu: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Abrid n tazmilt AI ur yella ara."
+
+msgid "API Key"
+msgstr "Tasarut n API"
+
+msgid "API error: %1"
+msgstr "Tuccḍa n API: %1"
+
+msgid "API key is required for %1."
+msgstr "Tasarut n API teḥwaǧ i %1."
+
+msgid "API key is required."
+msgstr "Tasarut n API yettwaḥwaǧ."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Tasarut API ur yessefk ara ad tegber izaguren neɣ tirẓiyin n izirigen i %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Tasarut API ur yessefk ara ad tegber izaguren neɣ tirẓiyin n izirigen."
+
+msgid "About the Author"
+msgstr "Ɣef umeskar"
+
+msgid "Actionable Takeaways"
+msgstr "Timsal tigejdanin n tigawin"
+
+msgid "Active: %1"
+msgstr "Yettwarmed: %1"
+
+msgid "Add"
+msgstr "Rnu"
+
+msgid "Add %1"
+msgstr "Rnu %1"
+
+msgid "Add %1 Provider"
+msgstr "Rnu Amekki n %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Rnu isefka n umata n wedlis d amagrad"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Rnu aḍris n yisebtar i d-yeqqen d amagrad"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Rnu imsudda seg umuɣ agejdan:\n"
+"%1 -> Amyinaw n AI -> Iɣewwaren -> API n Umsudd"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Yettwarna <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Yettwarna ɣer usegraw n wawalen"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Yerna yal awal i tenadiḍ deg umawal ɣer Umeggez n Umawal akken kan ara d-iban ugmuḍ."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Tasleḍt n yisegziwen-ik, tizmilin-ik, d ugbur n Tizmilin AI seg udlis."
+
+msgid "Annotate"
+msgstr "Zmel"
+
+msgid "Annotation added successfully"
+msgstr "Tazmilt tettwarna s rrbeḥ"
+
+msgid "Answer"
+msgstr "Tiririt"
+
+msgid "Anthropic Messages API"
+msgstr "API n yiznan n Anthropic"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Tettekleḍ s tidet ad tesfesxeḍ iɣewwaṛen n uzegrir n umawas?\n"
+"Aya ad yerr azegrir n umawas ɣer waddad-is amezwaru mi t-tessebteḍ.\n"
+"\n"
+"configuration.lua d amestan, iɣewwaṛen kan i d-yettwasfesxen."
+
+msgid "Ask"
+msgstr "Steqsi"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Steqsi aseqsi nniven"
+
+msgid "Ask a Question"
+msgstr "Steqsi"
+
+msgid "Ask a general question"
+msgstr "Suter asteqsi aɣerday"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Suter asteqsi ɣef uḍris yettwasnen"
+
+msgid "Ask anything about this book..."
+msgstr "Suter ayen akk ɣef udlis-agi..."
+
+msgid "Ask anything..."
+msgstr "Suter ayen akk..."
+
+msgid "Ask the AI a question"
+msgstr "Steqsi asteqsi i AI."
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Ssuter i AI ad yissin azwel d umaru n udlis yeldin seg yedris-is amezwaru."
+
+msgid "Assistant settings are not available."
+msgstr "Tiseɣtiwin n umɛawan ur llint ara."
+
+msgid "Attach Prior Text"
+msgstr "Rnu aḍris izrin"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Yettarna tiririt am tamuɣli n wedlis ɣef tcebbḥit tatrart, syin ad yemdil asfaylu-agi"
+
+msgid "Author"
+msgstr "Ameskar"
+
+msgid "Auto"
+msgstr "Awurman"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Rnu awal s wudem awurman ɣer Umeggez n Umawal"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Agzul awurman mi ara ldin idlisen ur ttwaɣran ara seg zik."
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Slekles adiwanniyin s wudem awurman ɣer Tizmilin AI"
+
+msgid "Base URL"
+msgstr "URL agejdan"
+
+msgid "Base URL is required for %1."
+msgstr "URL agejdan teḥwaǧ i %1."
+
+msgid "Base URL is required."
+msgstr "URL agejdan yettwaḥwaǧ."
+
+msgid "Base URL must not contain spaces."
+msgstr "URL tazadurt ur yessefk ara ad tegber izaguren."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "URL agejdan yessefk ad yebdu s http:// neɣ https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Base URL, amedya: https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Taseftit n udlis."
+
+msgid "Book Info (AI)"
+msgstr "Talɣut n udlis (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Talɣut n udlis"
+
+msgid "Book Insights"
+msgstr "Tifratin n udlis"
+
+msgid "Book Summary & Recs"
+msgstr "Tazdeɣt n udlis & Isumar."
+
+msgid "Book metadata updated."
+msgstr "Yettwaleqqem metadata n udlis."
+
+msgid "Both Question and Answer are required."
+msgstr "Ilaq aseqsi akked tiririt."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Branch/Tag \"%1\" ur yettwaf ara."
+
+msgid "Browse Models"
+msgstr "Snirem imudelli"
+
+msgid "Browse available models from the current provider"
+msgstr "Snirem imudelli yellan seg umeddaf amiran."
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Anadi yeddan d usnas iseqdac afecku n unadi amensay n ufurnis:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Sefsex"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Takarḍa %1\n"
+"Aseqsi: %2\n"
+"Tiririt: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Isegra"
+
+msgid "Checking for updates..."
+msgstr "La nsenqed i ileqman..."
+
+msgid "Choose Definition Sections"
+msgstr "Fren tigezmin n tabadut"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Fren anta n tazmilt AI anida ara teskelseḍ tizmilin-ik."
+
+msgid "Clear"
+msgstr "Sfeḍ"
+
+msgid "Close"
+msgstr "Mdel"
+
+msgid "Composing answer ..."
+msgstr "La tettwasekcem tiririt ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "S uqsiṣ - err s tinawin tiqsiṣin"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Ur tettwaf ara configuration. Ma ulac aɣilif, sbadu configuration.lua s uzwar."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Sweṭṭeḍ tutlayt n tririt n LLM n AI. S lexṣas, d tutlayt n ugdil n KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Akaram n Tizmilin AI yettwasewlel ur yettwakcem ara: %1"
+
+msgid "Connection test successful."
+msgstr "Asqerred n tuqqna yedda."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Tigejditin n usatal"
+
+msgid "Context Settings"
+msgstr "Iɣewwaren n usatal"
+
+msgid "Contextual Connections"
+msgstr "Iseɣẓanen n usatal"
+
+msgid "Contextual Notes"
+msgstr "Timuɣliwin n usali"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Timuɣliwin n usali / ineflisen"
+
+msgid "Continue"
+msgstr "Kemmel"
+
+msgid "Contradictions / Open Questions"
+msgstr "Temgaradin / Isteqsiyen yeldin"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Adiwenni yettwasekles ɣer Tizmilin AI"
+
+msgid "Copied to clipboard."
+msgstr "Yettwanɣel ɣer uklibord."
+
+msgid "Copy"
+msgstr "Nɣel"
+
+msgid "Copy to Clipboard"
+msgstr "Ngen ɣer tecfawit n usenɣel"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Timenna tigejdanin"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Tikta tagejdant"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Ur yezmir ara ad yextar isem n ufaylu i usifeḍ n tikarḍiwin n usseqsi."
+
+msgid "Could not close AI note file."
+msgstr "Ur yezmir ara ad yemdel afaylu n tazmilt AI."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Ur yezmir ara ad yexleq akaram n Tizmilin AI: %1"
+
+msgid "Could not create AI note."
+msgstr "Ur yezmir ara ad yexleq tazmilt AI."
+
+msgid "Could not create AI note: %1"
+msgstr "Ur yezmir ara ad yexleq tazmilt AI: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Ur yezmir ara ad yexleq afaylu TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Ur yezmir ara ad d-issuffeɣ aḍris seg udlis-a."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Ur yezmir ara ad yekfu tira n ufaylu TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Ur yezmir ara ad d-yebder akaram n Tizmilin AI: %1"
+
+msgid "Could not open AI note file."
+msgstr "Ur yezmir ara ad yeldi afaylu n tazmilt AI."
+
+msgid "Could not parse the identification result."
+msgstr "Ur yezmir ara ad yselleḍ agmuḍ n usissen."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Ur yezmir ara ad yessekles ɣer tazmilt AI yettwafernen.\n"
+"Yettwasekles ɣer: %1"
+
+msgid "Could not select AI note."
+msgstr "Ur yezmir ara ad yefren tazmilt AI."
+
+msgid "Could not write AI note file."
+msgstr "Ur yezmir ara ad yaru afaylu n tazmilt AI."
+
+msgid "Create"
+msgstr "Xleq"
+
+msgid "Create an AI note."
+msgstr "Xleq tazmilt AI."
+
+msgid "Cultural Significance"
+msgstr "Azal aḍelsan"
+
+msgid "Current Chapter Only"
+msgstr "Agzul amiran kan"
+
+msgid "Current version:"
+msgstr "Lqem amiran:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Yudsen"
+
+msgid "Custom Prompt"
+msgstr "Asuter i d-yettwaseknen"
+
+msgid "Custom Prompts"
+msgstr "Isumer udmawanen"
+
+msgid "Default"
+msgstr "Amezwer"
+
+msgid "Delete"
+msgstr "Kkes"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Kkes afaylu?\n"
+"%1\n"
+"Tigawt-agi ur tettwales ara."
+
+msgid "Delete provider %1?"
+msgstr "Kkes ameddaf %1?"
+
+msgid "Description: %1"
+msgstr "Aglam: %1"
+
+msgid "Development branch:"
+msgstr "Taɣbalut n tneflit:"
+
+msgid "Device"
+msgstr "Aferdis"
+
+msgid "Dictionary"
+msgstr "Amawal"
+
+msgid "Dictionary Language"
+msgstr "Tutlayt n usegzawal"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Tiqeffalin n usfaylu n umawal"
+
+msgid "Dictionary Settings"
+msgstr "Iɣewwaren n umawal"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Amawal neɣ Tasuqilt?\n"
+"\n"
+"Afran-a yettban d awal neɣ d tafir tmeẓẓyant.\n"
+"\n"
+"Tzemreḍ ad tbeddleḍ aya ticki deg Iɣewwaṛen > Iɣewwaṛen-nniḍen > Anadi n umawal amussnan i 'Tasuqilt'."
+
+msgid "Display name"
+msgstr "Isem n uskan"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Tebɣiḍ agzul AI?\n"
+"I %1 s %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Ẓreg"
+
+msgid "Edit %1"
+msgstr "Ẓreg %1"
+
+msgid "Edit Card %1"
+msgstr "Ẓreg takarḍa %1"
+
+msgid "Empty Error"
+msgstr "Tuccḍa ilem"
+
+msgid "Enable Stream Response"
+msgstr "Rmed asuffeɣ n tririt"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Snerni tarmit-ik deg KOReader s AI"
+
+msgid "Enter Model ID"
+msgstr "Sekcem ID n umaḍel"
+
+msgid "Enter a question before proceeding."
+msgstr "Sekcem asteqsi send ad tkemmleḍ."
+
+msgid "Enter a question to ask the AI."
+msgstr "Sekcem asteqsi i wakken ad tsteqseḍ AI."
+
+msgid "Enter a word to look up..."
+msgstr "Sekcem awal i wakken ad t-tsenqeḍ..."
+
+msgid "Enter text to search for"
+msgstr "Sekcem aḍris i unadi"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Tallit d Umezruy"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Asseɣti n tuccḍa (ma yella)"
+
+msgid "Error Message"
+msgstr "Izen n tuccḍa"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Tidyanin tigejdanin d Taggayin"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Asnerni d Iseɣẓanen"
+
+msgid "Example"
+msgstr "Amdya"
+
+msgid "Explain"
+msgstr "Sefhem"
+
+msgid "Export to AnkiDroid"
+msgstr "Sifeḍ ɣer AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Awezgi deg usali n imudellen"
+
+msgid "Failed to save provider."
+msgstr "Yecceḍ usekles n provider."
+
+msgid "Failed to save search tool."
+msgstr "Ur yettwasekles ara ufecku n unadi."
+
+msgid "Failed to start subprocess for request"
+msgstr "Ur yeddi ara usenker n subprocess i usuter."
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Ulac afaylu.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Asefrek: \"%1\""
+
+msgid "Find"
+msgstr "Af"
+
+msgid "Find first"
+msgstr "Af amezwaru"
+
+msgid "Find next"
+msgstr "Af win i d-iteddun"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Deg tkarḍa n usseqsi %1, ulac aseqsi neɣ tiririt."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Takarḍa n usseqsi %1 mačči d takarḍa iṣeḥḥan n usseqsi d tiririt."
+
+msgid "Flashcards"
+msgstr "Tikarḍiwin n usseqsi"
+
+msgid "Flashcards exported to %1"
+msgstr "Tikarḍiwin n usseqsi ttwasifḍent ɣer %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "I wugar n telqayt, ẓer asebtar 'Configuration' wiki deg github."
+
+msgid "Full - full definitions"
+msgstr "Aččuran - isegziyen iččuren"
+
+msgid "Fun Analogy"
+msgstr "Amday aḥlawan"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Ameslay amatu."
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"S umata, <b>UR</b> tfernis ara ugar n yiwen - fren aɣewwaṛ i yemṣadan d tmudemt-ik d unagraw-ik. Aɣewwaṛ n dir yezmer ad d-yeglu s tuccḍiwin n API. \n"
+"\n"
+"Azal yettwafernen yessefsex additional_parameters n twila. Ma yella iɣewwaṛen yettwafernen sɛan asarut am yiwen, ala aneggaru n umuɣ i yettwasqedcen."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Sirew tikarḍiwin n usseqsi d tiririt iwezlen seg uḍris i d-yettunefken."
+
+msgid "Genre"
+msgstr "Anaw"
+
+msgid "Grammar"
+msgstr "Tajerrumt"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Handler %1 ur yelli ara i umseddar: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Handler ur yettwaf i: %1. Ma ulac aɣilif, senqed afaylu configuration.lua."
+
+msgid "Highlight & Note Analysis"
+msgstr "Asenqed n Usnen d Tizmilin"
+
+msgid "Highlight functionality not available"
+msgstr "Taswiɛt n usefrek ur tella ara"
+
+msgid "Highlighted text:"
+msgstr "Aḍris yettwasnen:"
+
+msgid "Historical Context"
+msgstr "Asatal amezruy"
+
+msgid "Historical and Cultural Context"
+msgstr "Asali n umezruy d yidles"
+
+msgid "Identify (AI)"
+msgstr "Sissen (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Sissen adlis-a"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Yessemɣer tiddas n tririt s igmad n web n wakud-agi. \n"
+"Tazmert: Asqerdec n token ugar akked tixxutin nniḍen n API."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Sissen azwel d umaru n udlis yeldin seg yedris-is amezwaru, syen sekles-iten d metadata udmawanen."
+
+msgid "Integrated Summary"
+msgstr "Agzul yedduklen"
+
+msgid "Invalid AI note entry."
+msgstr "Anekcum n tazmilt AI d arameɣtu."
+
+msgid "Invalid AI note filename."
+msgstr "Isem n ufaylu n tira n AI d arameɣtu."
+
+msgid "Justify"
+msgstr "Semsawa"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Eǧǧ tiriritin n umawal d tiqsiḥin: yiwen neɣ sin n tifirin i yal tgezmi."
+
+msgid "Key Points"
+msgstr "Tigirad tigejdanin"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Timsal tigejdanin"
+
+msgid "Large Streaming Window"
+msgstr "Asfaylu ameqqran n usuffeɣ"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Tettwaɣra seg tasragt."
+msgstr[1] "Tettwaɣra seg %1 n tisragin."
+
+msgid "Latest version:"
+msgstr "Lqem aneggaru:"
+
+msgid "Leave blank to use: %1"
+msgstr "Eǧǧ it d ilem i useqdec: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Eǧǧ iẓefran-agi d ilem i useqdec n tutlayt n ugrudem: %1"
+
+msgid "Left to Right"
+msgstr "Si zelmeḍ ɣer yeffus"
+
+msgid "Locations"
+msgstr "Idgan"
+
+msgid "Look Up"
+msgstr "Senqed"
+
+msgid "Main Themes"
+msgstr "Isental tigejdanin"
+
+msgid "Markdown Engine"
+msgstr "Amasi n Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Anamek d useqdec"
+
+msgid "Metadata could not be saved."
+msgstr "Ur yezmir ara ad yettwasekles metadata."
+
+msgid "Minimalist Mode"
+msgstr "Addad Ameẓẓyan"
+
+msgid "Model"
+msgstr "Aneggaf"
+
+msgid "Model Built-In"
+msgstr "Amudel i yebnan"
+
+msgid "Model reset: %1"
+msgstr "Amaḍel yettwales: %1"
+
+msgid "Model: %1"
+msgstr "Amaḍel: %1"
+
+msgid "Models"
+msgstr "Imudalen"
+
+msgid "Models: %1"
+msgstr "Imudellen: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modelen: %1 (tɣerret)"
+
+msgid "Multiple AI Notes"
+msgstr "Aṭas n tira n AI"
+
+msgid "Narrative element in focus:"
+msgstr "Aferdis n tneγruft i d-ittεessin:"
+
+msgid "New AI Note"
+msgstr "Tira n AI tamaynut"
+
+msgid "New AI Note..."
+msgstr "Tira n AI tamaynut..."
+
+msgid "No"
+msgstr "Uhu"
+
+msgid "No AI Notes folder is set."
+msgstr "Ulac akaram n tira n AI i yettwasbadu."
+
+msgid "No AI notes yet"
+msgstr "Mazal ulac tira n AI."
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Ulac amsudd yermed yettwasebded. Ttxil rnu yiwen deg Iɣewwaren."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Ulac akaram azadur i tira n AI."
+
+msgid "No book is open."
+msgstr "Ulac adlis yeldin."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Ulac adlis yeldin. Ḍḍef cwiṭ ɣef wedlis deg umsedday n yifuyla, syen fren Talɣut n udlis (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Ulac tikarḍiwin i d-yeqqimen. Mdel taskant-agi."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Ulac iɣewwaṛen imgarraden yellan i handler %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Ulac akaram i usifeḍ n tikarḍiwin n usseqsi."
+
+msgid "No highlight to annotate"
+msgstr "Ulac tacreḍt i uzmel"
+
+msgid "No models available."
+msgstr "Ulac imḍalen yellan."
+
+msgid "No models matching \"%1\"."
+msgstr "Ulac imḍalen imṣadan ɣef \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Ulac abrid i tira n AI tamezwarut."
+
+msgid "No response received."
+msgstr "Ulac tiririt i d-yusan."
+
+msgid "No text left to annotate"
+msgstr "Ulac aḍris i d-ibeqqen ara yettwazmel"
+
+msgid "No text selected"
+msgstr "Ulac aḍris yettwafren"
+
+msgid "No text to annotate"
+msgstr "Ulac aḍris ara yettwazmel"
+
+msgid "No valid custom prompt found"
+msgstr "Ulac asumer udmawan iṣeḥḥan yettwafan."
+
+msgid "No word to add"
+msgstr "Ulac awal ara yettwarnan"
+
+msgid "None"
+msgstr "Ulac"
+
+msgid "Not found."
+msgstr "Ulac-it."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"Aleqqem OTA yedda.\n"
+" Yessefk ad tsenqed tikkelt nniven."
+
+msgid "OTA Update"
+msgstr "Aleqqem OTA"
+
+msgid "OTA update canceled."
+msgstr "Aleqqem OTA yettwaḥbes."
+
+msgid "OTA update failed: %1"
+msgstr "Aleqqem OTA yexser: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Asnerni OTA yecceḍ: anekcum %1 mačči d ameɣtu. Seqdec tafeggagt, tabzimt, user/repo neɣ user/repo@tafeggagt."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Weḥd-es tigawt n 'Translate' i d-yusan deg uqeddac (tin yettwabedlen s \"Use AI Assistant for 'Translate'\") i iḍefṛen uqallab-agi: tiririt-is tettwasklas am tamuɣli n tcebbḥit tamaynut i tefrit yettwafernen, tettwasken deg usalay afellay ameẓyan yettḥawisen fell-as, deg umḍiq n usfaylu n tiririt. Iqeffalen n Translate n Umɛawen s yiman-nsen ldin-d asfaylu n tiririt yal tikkelt. Ma yecceḍ uskles, asfaylu n tiririt ad yeldi am zik."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Yettwaseqdec kan s tippemin i yeqbalen asatal n wedlis (s lexṣaṣ: Ssefhem, Asatal Amazray, Sgzu, Tixawaliyin Tigejdanin d ELI5). Mi yettwarmed, aḍris n usebter yettwasebgen akked isebtaren iqriben yettwazen ɣer AI d tamawt n ugilal. Yessefk ɣef ufran n uḍris yerna yessemɣar aseqdec n token."
+
+msgid "Open"
+msgstr "Ldi"
+
+msgid "Open conflict or mystery:"
+msgstr "Amennuɣ neɣ tabṛṛist yeldin:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "API n Chat Completions amṣad akked OpenAI"
+
+msgid "Other Settings"
+msgstr "Iɣewwaren nniḍen"
+
+msgid "Outstanding questions:"
+msgstr "Isteqsiyen ur nettwajben:"
+
+msgid "Page"
+msgstr "Asebter"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Iḥricen n wawal d Tanzeggitin"
+
+msgid "Pick one via Browse Models"
+msgstr "Fren yiwen s Browse Models"
+
+msgid "Platform"
+msgstr "Asallal"
+
+msgid "Please enter a note before saving."
+msgstr "Ttxil-k, sekcem tazmilt uqbel ad teskelseḍ."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Ttxil-k, ldi adlis-a, bdu tɣuri qbel ad tessutreḍ agzul."
+
+msgid "Plot Summary"
+msgstr "Agzul n temsalt"
+
+msgid "Plugin is not configured."
+msgstr "Plugin ur yettwasewleḍ ara."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Yerna metadata n wedlis (azwel, ameskar, d wemkan n tɣuri n tura, ula d ixef) zdat n tippemin i yeqbalen asatal n wedlis (s lexṣaṣ: Ssefhem, Asatal Amazray, Sgzu, Tixawaliyin Tigejdanin d ELI5). Tidda n yal prompt tzemmred ad tt-tbeddled s use_book_context deg ufaylu n usegraw."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Tabdart tettwasbadu n tgezmiwin n umawal n AI."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Addad n wul / taneγruft i d-yezgan:"
+
+msgid "Pronunciation"
+msgstr "Tameslayt"
+
+msgid "Protagonist's current objective:"
+msgstr "Taswiɛt tamirant n uneɣru:"
+
+msgid "Protocol: %1"
+msgstr "Aprotokol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Amsudd %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Amsudd %1 UR YETTWASEBDED ARA"
+
+msgid "Provider API"
+msgstr "API n umseddar"
+
+msgid "Provider Name"
+msgstr "Isem n ufaydi"
+
+msgid "Provider data not initialized."
+msgstr "Isefka n umseddar ur ttwabdan."
+
+msgid "Provider name is required."
+msgstr "Isem n umseddar yettwaḥwaǧ."
+
+msgid "Provider not found."
+msgstr "Amseddar ur yettwaf."
+
+msgid "Provider record must be a table."
+msgstr "Asekkil n umseddar yessefk ad yili d tafelwit."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Iɣewwaṛen n umseddar ur ttwafen i: %1. Ma ulac aɣilif, senqed afaylu configuration.lua."
+
+msgid "Providers and Models"
+msgstr "Imeddafen d imudelli"
+
+msgid "Publication Date"
+msgstr "Azemz n uffeɣ"
+
+msgid "Publisher"
+msgstr "Asuffeɣ"
+
+msgid "Purge"
+msgstr "Sfeḍ"
+
+msgid "Purge Settings"
+msgstr "Sfeḍ iɣewwaṛen"
+
+msgid "Question"
+msgstr "Asteqsi"
+
+msgid "Quick Note"
+msgstr "Tazmilt taruradt"
+
+msgid "Quick note saved successfully"
+msgstr "Tazmilt iɣewwaṛen tettwaskles akken iwata."
+
+msgid "Re-immersion"
+msgstr "Anekcum i tikkelt-nni"
+
+msgid "Reader settings are not available."
+msgstr "Iɣewwaren n umɣer ur llin ara."
+
+msgid "Reading progress"
+msgstr "Tikli n tɣuri"
+
+msgid "Reasoning Option"
+msgstr "Aɣewwaṛ n tzemmert"
+
+msgid "Reasoning Options - %1"
+msgstr "Iɣewwaṛen n tzemmert - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Agzul"
+
+msgid "Recap (AI)"
+msgstr "Agzul (AI)"
+
+msgid "Remove"
+msgstr "Kkes"
+
+msgid "Remove Card %1?"
+msgstr "Kkes takarda %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Kkes [%s] seg umuɣ n usefreq?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Yettwakkes <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Asuter yettwaḥbes sɣur useqdac."
+
+msgid "Request cancelled by user."
+msgstr "Asuter yettwaḥbes sɣur useqdac."
+
+msgid "Request failed: %1"
+msgstr "Tuffɣa ur tewwi ara: %1"
+
+msgid "Reset"
+msgstr "Ales"
+
+msgid "Reset Assistant Settings"
+msgstr "Ales iɣewwaren n umɛawan"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Ales akk iɣewwaren n assistant.koplugin?\n"
+"\n"
+"Ayagi ad d-yerr azegrir ɣer iɣewwaren imezwura n l'usine. Imefkan, tisura API akked\n"
+"isallen n wallalen n unadi yettwarnan s UI n Iɣewwaren ad ttwaɣḍlen.\n"
+"Afaylu configuration.lua ad yeqqim."
+
+msgid "Response Font: %1"
+msgstr "Tasefsit n tiririt: %1"
+
+msgid "Response Settings"
+msgstr "Iɣewwaṛen n tririt"
+
+msgid "Response Text Font Size"
+msgstr "Teɣzi n tira n uḍris n tiririt"
+
+msgid "Right to Left"
+msgstr "Si yeffus ɣer zelmeḍ"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Adawel d Tawuri"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Azen ifranen iqessaren ɣer umawal n AI deg wemkan n umusuqel.\n"
+"\n"
+"- Yettwaḥsab d aqsiḥ: ar 5 n wawalen; i uḍris n CJK, i ur nesɛi ara\n"
+"  imsefraqen n wawalen, ar 8 n isekkilen.\n"
+"- Ifranen iqessaren ldin amawal n AI; ifranen iɣezzfen\n"
+"  ttwasuqilen am dima."
+
+msgid "Runtime"
+msgstr "Aselkem"
+
+msgid "Save"
+msgstr "Sekles"
+
+msgid "Save conversation to"
+msgstr "Sekles aheddi ar"
+
+msgid "Saved as Annotation"
+msgstr "Yettwaskles am tamuɣli"
+
+msgid "Saved to: %1"
+msgstr "Yettwasekles ar: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Isekles adiwenni ɣer AI Notes"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Isekles awal ɣer usegraw n wawalen"
+
+msgid "Scroll"
+msgstr "Sgerded"
+
+msgid "Search"
+msgstr "Nadi"
+
+msgid "Search Models"
+msgstr "Nadi ɣef yimḍalen"
+
+msgid "Search keywords are empty."
+msgstr "Awalen n unadi d ilem."
+
+msgid "Search tool data not initialized."
+msgstr "Isefka n ufecku n unadi ur stehwayen ara."
+
+msgid "Search tool not found."
+msgstr "Afecku n unadi ur yettwaf ara."
+
+msgid "Search tool record must be a table."
+msgstr "Asektar n ufecku n unadi yessefk ad yili d tafelwit."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Anadi s %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Fren tira n AI"
+
+msgid "Select a model:"
+msgstr "Fren amaḍel:"
+
+msgid "Set"
+msgstr "Sers"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Ad nmeslay metadata n udlis?\n"
+"Azwel: %1\n"
+"Amaru: %2"
+
+msgid "Settings"
+msgstr "Iɣewwaṛen"
+
+msgid "Show Follow-up Questions"
+msgstr "Sken isteqsiyen n uḍfaṛ"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Sken Aḍris yettwasemmayen deg Ufella"
+
+msgid "Show Reasoning"
+msgstr "Sken axemmem"
+
+msgid "Show Reasoning Text"
+msgstr "Sken aḍris n uxemmem"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Sken axemmem ameqqran (reasoning) n tririt n AI, ma yella."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Sken isteqsiyen n uḍfaṛ yettwaqqnen ɣef ugbur n tririt."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Yessken kan tiririt: ulac izwal n Useqdac/Amallal, ulac izerig amezwaru n tiqeffalin, ulac tmuɣli, ulac isteqsiyen n uḍfaṛ. Yeggar kan tigawin yellan ɣef tiririt s yiman-is (Zmel, Ambani n Umawal) tama n Mdel. Yessexsi Aḍris n Tmuɣli d Isteqsiyen n Uḍfaṛ mi yetteddu."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Yesken-d aḍris-nni i ɣer-s yettwawelleh usumer am ukerdis-nnes deg ufella n tirni, sennig n usteqsi, i wakken aḍris aneṣli ad yezmer ad yettwamqabel d tririt. Taberbult n usteqsi tɛeggel-d tikkelt-nniḍen asider-is."
+
+msgid "Similar Books Recommendations"
+msgstr "Iseggest n yedlisen i ttencabin"
+
+msgid "Simplify"
+msgstr "Sebbṛec"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Anadi n umawal amussnaw i 'Translate'"
+
+msgid "Standard - standard definitions"
+msgstr "Amseggem - tibadutin n umseggem"
+
+msgid "Stop"
+msgstr "Seḥbes"
+
+msgid "Stopped Reason: "
+msgstr "Abrid n useḥbes: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Azray awurman n uḍris n usuffeɣ"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Asuffeɣ yekfa, ulac agbur, ulac isiwel n ifecka."
+
+msgid "Stream failed with no error message."
+msgstr "Asuffeɣ ur yeddi ara, ulac izen n tuccḍa."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Tarrayt d Iẓefran"
+
+msgid "Summarize"
+msgstr "Zger"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Agzul s Usnen d Tizmilin"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Tazdeɣt n udlis s useqdec n yimarkiyen-ik akked tizmertin-ik."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Tazdeɣt n udlis, tameddurt n umeskar, tanekra n umezruy, akked tfelwit n yiwellihen n idlisen i ttencabin s wassifen."
+
+msgid "Switch"
+msgstr "Beddel"
+
+msgid "Synonyms"
+msgstr "Imcawi"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Aru tizmilin iɣewwaṛen"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Ari tira tiruradin ara yettwasekles ɣer tira-ik n AI."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Sit ɣef tekarda akken ad tt-tbeddleḍ neɣ ad tt-tekkseḍ."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "X-Ray n wawal"
+
+msgid "Terms & Concepts"
+msgstr "Iwalen d timsal"
+
+msgid "Test"
+msgstr "Ajeṛṛeb"
+
+msgid "Text Appearance"
+msgstr "Udem n uḍris"
+
+msgid "Text Direction: %1"
+msgstr "Tanila n uḍris: %1"
+
+msgid "Text Size: %1"
+msgstr "Teɣzi n uḍris: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Aḍris yettwanɣel ɣer telwadt"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Tiririt n AI tesɛa-d JSON n tikarda n uselmed mačči d ameɣtu."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Tiririt n AI tesɛa-d aṭas n tikarda n uselmed."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Tiririt n AI ur tesɛi ara tikarda n uselmed."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Tiririt n AI ur tesɛi ara isefka imeɣtu n tikarda n uselmed."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "'Translate' i d-yusan deg uqeddac ad yeskles tiririt-is am tamuɣli, ad t-id-yesken deg usalay afellay ameẓyan."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Handler n %1 ur yettwaf. Ma ulac aɣilif, ḥeqqeq ad yili handler deg ukaram api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Ur yezmir ara umudel ad yissin adlis-a."
+
+msgid "Thinking ..."
+msgstr "La yettxemmem ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Aḍris n wedlis-a ur yezmir ara ad yettwaɣra seg umsefrak n yifuyla. Ldi adlis-a, syen seqdec «Sissen adlis-a»."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Asenqed-a yesskar tazmilt taruradt s udris yettwasemmen."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Afaylu-a d %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Tebɣiḍ s tidet ad t-teldiḍ?\n"
+"\n"
+"Teldi n yifuyla meqqren tezmer ad teṭṭef cwiṭ n wakud."
+
+msgid "This is a custom prompt"
+msgstr "Tawellit-agi tettwafels."
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Asumer-a yexdem am umawal yessnen adlis, i uḍris yettwaseleḍ, i wawal neɣ i taggayt."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Asekkaz-a yesseqdec tajerrumt n udris yettwasemmen, i d-yettak asefhem ussid i tarrayt-is akked tuccḍa tajerrumant."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Asekkaz-a yesseqdec tigemmi n wawalen n udris yettwasemmen, i d-isskan wawalen iwaɛren, i d-yettak tibadutin, imsinawalen akked imedyaten n useqdec."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Asekkaz-a yesskar anagraw iẓerwan i wakken ad d-yefk tibadutin i wawalen neɣ i timyiqin n tsekla, s usleɣ n wawal yettwasemmen deg udris i d-izzin, i wakken ad d-yefk asefhem iǧehden i d-issemdayen anamek n tɣuri akked unamek n usatal."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Asekkaz-a issefhem udris yettwasemmen amzun i ugerruj n 5 iseggasen, i d-issebbṛec isental iwaɛren ɣer wawalen i d-yettwassefhmen s shala."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Asekkaz-a issefhem udris yettwasemmen s ussid, i wakken ad yili ussefhem d afehm."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Asekkaz-a yesuffuɣ d isseknay tigirad tigejdanin n udris yettwasemmen, i wakken ad yili ussefhem d wanaḍ."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Asekkaz-a yesskar amagrad am Wikipedia, yebnan ɣef udris yettwasemmen, i wakken ad yili tidewt n tidyanin d uḥiḍer."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Asekkaz-a i d-yettak asatal amezruy ussid i udris yettwasemmen, i d-isssefhem azal-is akked umezruy-is."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Asekkaz-a issebbṛec udris yettwasemmen i wakken ad yesshel asefhem."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Asekkaz-a yezger udris yettwasemmen, i d-isskan aɣbalu agejdan akked telqayt tagejdant."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Asekkaz-a yesqulel udris yettwasemmen ɣer tutlayt nniven."
+
+msgid "Timeline"
+msgstr "Tasuddest n wakud"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Taxbalut: sekcem user/repo i ufork (tafeggagt tagejdant) neɣ user/repo@tafeggagt i tefeggagt neɣ tabzimt yettwaṣṣfen."
+
+msgid "Title"
+msgstr "Azwel"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Metadata n uzwel neɣ n umaru ulac neɣ d aḥric kan, ihi agmuḍ n AI yezmer ur yettwaḍman ara. Seqdec Sissen (AI) akken ad tent-tesserseḍ di tazwara."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"I ukcim deg AnkiDroid, fren afaylu TSV yellan deg:\n"
+"%1\n"
+"\n"
+"Skellex amsebḍay ɣer Tab, fren anaw n tira Basic, seddu urti 1 ɣer Front d urti 2 ɣer Back, sakin fren agraw n tikarda syen sekcem. Afaylu ur ɣur-s ara izirig n uqqaṛ; yal izirig d takarda."
+
+msgid "To-Do / Action Items"
+msgstr "Tigawin ara nexdem"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Aṭas n tikkwal n isiwel n ifecka; la yefsex."
+
+msgid "Tool call did not include id."
+msgstr "Asiwel n ufecku ur yessekcem ara id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Asiwel n ufecku ur yessekcem ara awalen n unadi."
+
+msgid "Translate"
+msgstr "Suqel"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Suqel (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Yessuqel aglam n udlis s AI."
+
+msgid "Translation"
+msgstr "Asuɣel"
+
+msgid "Type your question here"
+msgstr "Aru asteqsi nnwen dagi."
+
+msgid "Type your question here..."
+msgstr "Aru asteqsi-nnek dagi..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Amaru arussin"
+
+msgid "Unknown Title"
+msgstr "Azwel arussin"
+
+msgid "Unknown error"
+msgstr "Tuccḍa ur nettwassen"
+
+msgid "Unknown search tool: %1"
+msgstr "Afecku n unadi ur nettwassen: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Asnas n API ur yettusefrak."
+
+msgid "Update"
+msgstr "Leqqem"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Iwellihen n Useqdec\n"
+"\n"
+"Fren:\n"
+"Sberreq aḍris (neɣ awal) deg wedlis, syin sit ɣef [Amyinaw n AI] deg umuɣ i d-yettbanen.\n"
+"\n"
+"Tiɣezza taɣezzafant:\n"
+"- Ɣef tqeffalt n Prompt: Rnu-t ɣer umuɣ n usberreq.\n"
+"- Ɣef tqeffalt n umuɣ n usberreq i wakken ad t-kkseḍ.\n"
+"- Ɣef tqeffalt Mdel i wakken ad tuɣaleḍ ɣer wedlis s yiwen n weḥric.\n"
+"\n"
+"Tiɣezza taɣezzafant aṭas (ugar n 3 tsinin):\n"
+"Ɣef yiwen n wawal deg wedlis i wakken ad d-yeban umuɣ n usberreq (deg umḍiq n wamawal).\n"
+"\n"
+"Aẓway s waṭas (amedya, %1, %2, %3):\n"
+"Ɣef tenɣruft n yigmaḍ i wakken ad t-mdeleḍ (acku tqeffalt Mdel tebɛed).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Seqdec Amɛawan n AI i 'Tasuqilt'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Seqdec aḍris n udlis i X-Ray d Ugzul"
+
+msgid "Use web search"
+msgstr "Seqdec anadi n web"
+
+msgid "User:"
+msgstr "Aseqdac:"
+
+msgid "Version Info"
+msgstr "Talɣut n version"
+
+msgid "View"
+msgstr "Sken"
+
+msgid "Vocabulary"
+msgstr "Tigemmi n wawalen"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Ambani n Umawal"
+
+msgid "Waiting for the model ..."
+msgstr "La yettṛaǧu tamudemt ..."
+
+msgid "Web Search"
+msgstr "Anadi n Web"
+
+msgid "Web Search %1 %2"
+msgstr "Anadi n Web %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Acu t"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Mi yettwarmed, timahilin n Ugzul d X-Ray s wudem awurman ɣur-sent aḍris n udlis alamma d wemkan-ik n tɣuri tura am usatal. Aya iḥemmel kan timahilin n uswir n udlis, mačči tineɣrufin n wumuɣ n usenmel, daɣen yernu aseqdec n token s waṭas."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Anda i teḥbes tigawt:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Talɣa n wawal & Aẓar"
+
+msgid "Word Origin"
+msgstr "Aẓar n wawal"
+
+msgid "Write a question"
+msgstr "Aru asteqsi"
+
+msgid "Write an answer"
+msgstr "Aru tiririt"
+
+msgid "Write quick notes here"
+msgstr "Aru tizmilin iɣewwaṛen dagi"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Ih"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Aql-ak tura kan tebdaḍ adlis-a (ddaw n 3% yemmden). Yif-it ma tebdaḍ tɣuriḍ zik. Tebɣiḍ daɣen agzul s AI?"
+
+msgid "Your API key"
+msgstr "Tasarut nnwen n API"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Isumer-ik i d-yettwasewwecen deg ufaylu n tsewwec."
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "archive mačči d akemmus ameɣtu n assistant.koplugin"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "tafeggagt, tabzimt, user/repo neɣ user/repo@tafeggagt"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: imseftiyen n imudel ur llin d izeyliwen."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "Amedya: google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: ur yezmir ara ad yegzu isefka yettwaran"
+
+msgid "invalid repository or branch/tag"
+msgstr "asebter neɣ tafeggagt/tabzimt mačči d ameɣtu"

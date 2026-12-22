@@ -1,0 +1,1750 @@
+# Georgian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 03:58+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: ქართული (AI translation)\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid " - p. %1/%2"
+msgstr " - გვ. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "„X-Ray“ შეჯამება წიგნისთვის, დაყოფილი კონკრეტულ სექციებად, როგორიცაა პერსონაჟები, ადგილები, თემები, ტერმინები და ცნებები, ქრონოლოგია და ხელახალი ჩაღრმავება."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### შესაძლოა დაგაინტერესოთ ეს თემები:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - აირჩიეთ მოქმედება"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 დამმუშავებელი არ უჭერს მხარს კავშირის ტესტირებას"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'თარგმნა' ანოტაციად"
+
+msgid "(No response)"
+msgstr "(პასუხი არ არის)"
+
+msgid "(empty response body)"
+msgstr "(ცარიელი პასუხის სხეული)"
+
+msgid "(none)"
+msgstr "(არცერთი)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"დავამატოთ ეს ღილაკი მონიშვნის მენიუში?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI შენიშვნების ფაილი:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API დაკავებულია</b>\n"
+"მცდელობები %1/%2 ... ხელახლა ცდა (%d წამში)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API შეცდომა</b>\n"
+"%1\n"
+"\n"
+"<b>პროვაიდერი:</b> %2\n"
+"<b>მოდელი:</b> %3\n"
+"\n"
+"სცადეთ სხვა პროვაიდერი პარამეტრების დიალოგში."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API-მ დააბრუნა შეცდომა</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API-მ გამოსადეგი პასუხი არ დააბრუნა</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>მიმდინარეობს წიგნის კონტექსტის ანალიზი Term X-Ray-სთვის...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>დასვით კითხვა ამ წიგნის შესახებ:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>ლოგების ნაგულისხმევ საქაღალდეზე წვდომა შეუძლებელია: %1</b>\n"
+"გამოიყენება თავდაპირველი მდებარეობა."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>დეტალები:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>მიმდინარეობს ჩამოტვირთვა ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>შტო/ტეგი: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>შეცდომა:</b> ფლეშბარათები არ მიღებულა"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>შეცდომა:</b> პასუხი არ მიღებულა"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>მოდელების ჩატვირთვა...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>მიმდინარეობს %1-ის დაყენება...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>მოდელის პასუხი:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>ჯერ არცერთი პროვაიდერი არ არის დაყენებული.</b>\n"
+"გთხოვთ, დაამატოთ პროვაიდერი პარამეტრებში ან configuration.lua-ში."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>პარამეტრები</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>მსჯელობა (საბოლოო პასუხის გარეშე)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>მსჯელობა:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>მოთხოვნა</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>პასუხი</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>კავშირის ტესტირება...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>უცნობი ფუნქციის ტიპი:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "ხელმისაწვდომია %1 პლაგინის ახალი ვერსია (%2). გთხოვთ, განაახლოთ!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "ძალიან მოკლე, სპოილერების გარეშე შეჯამება წიგნის მიმდინარე კითხვის პროგრესამდე."
+
+msgid "AI Assistant"
+msgstr "AI ასისტენტი"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI ასისტენტი: ვერ მოხერხდა განახლებების შემოწმება: %1"
+
+msgid "AI Dictionary"
+msgstr "AI ლექსიკონი"
+
+msgid "AI Language: "
+msgstr "AI ენა: "
+
+msgid "AI Note Name"
+msgstr "AI შენიშვნის სახელი"
+
+msgid "AI Notes"
+msgstr "AI შენიშვნები"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI შენიშვნები (AI საუბრის ლოგი)"
+
+msgid "AI Notes Folder"
+msgstr "AI შენიშვნების საქაღალდე"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI შენიშვნების საქაღალდე: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI შენიშვნების პარამეტრები"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI შენიშვნების საქაღალდის ბილიკი:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI შენიშვნები არის თქვენი საუბრის ლოგი: მას ემატება AI-ის პასუხები და სწრაფი შენიშვნები. შეგიძლიათ შექმნათ რამდენიმე AI შენიშვნა თქვენი ლოგების მოსაწყობად."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI შენიშვნების ბილიკი არ არის საქაღალდე: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI შენიშვნების შენახვა ვერ მოხერხდა. გრძელდება..."
+
+msgid "AI Notes: %1"
+msgstr "AI შენიშვნები: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI მიმოხილვა ჩაირთვება შემდეგ ჯერზე, როცა დიდი ხნის წაუკითხავი წიგნი გაიხსნება."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI მიმოხილვები"
+
+msgid "AI Response Language"
+msgstr "AI პასუხის ენა"
+
+msgid "AI Response Language Setting"
+msgstr "AI პასუხის ენის პარამეტრი"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI ტერმინის X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI ვიკიპედია"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI პასუხობს"
+
+msgid "AI note name cannot be empty."
+msgstr "AI შენიშვნის სახელი არ შეიძლება იყოს ცარიელი."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI შენიშვნის სახელი არ შეიძლება შეიცავდეს '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI შენიშვნის სახელი არ შეიძლება შეიცავდეს ბილიკის გამყოფებს."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI შენიშვნის სახელი არ შეიძლება დასრულდეს ინტერვალით ან წერტილით."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI შენიშვნის სახელი შეიცავს სიმბოლოებს, რომლებსაც ფაილური სისტემა არ უჭერს მხარს."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI შენიშვნის სახელი ფაილური სისტემის მიერაა დაკავებული."
+
+msgid "AI note name must be text."
+msgstr "AI შენიშვნის სახელი ტექსტური უნდა იყოს."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI შენიშვნის ბილიკი ფაილი არ არის: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI შენიშვნის ბილიკი მიუწვდომელია."
+
+msgid "API Key"
+msgstr "API გასაღები"
+
+msgid "API error: %1"
+msgstr "API შეცდომა: %1"
+
+msgid "API key is required for %1."
+msgstr "API გასაღები სავალდებულოა %1-ისთვის."
+
+msgid "API key is required."
+msgstr "API გასაღები სავალდებულოა."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API გასაღები არ უნდა შეიცავდეს ჰარებს ან ხაზის წყვეტებს %1-ისთვის."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API გასაღები არ უნდა შეიცავდეს ჰარებს ან ხაზის წყვეტებს."
+
+msgid "About the Author"
+msgstr "ავტორის შესახებ"
+
+msgid "Actionable Takeaways"
+msgstr "ქმედითი დასკვნები"
+
+msgid "Active: %1"
+msgstr "აქტიური: %1"
+
+msgid "Add"
+msgstr "დამატება"
+
+msgid "Add %1"
+msgstr "%1-ის დამატება"
+
+msgid "Add %1 Provider"
+msgstr "%1 პროვაიდერის დამატება"
+
+msgid "Add Book Metadata as Context"
+msgstr "დაამატეთ წიგნის მეტამონაცემები კონტექსტად"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "მიმდებარე გვერდის ტექსტის დამატება კონტექსტად"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"დაამატეთ პროვაიდერები მთავარი მენიუდან:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "დაემატა <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "დაემატა ლექსიკის შემგროვებელს"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "ყოველ სიტყვას, რომელსაც ლექსიკონში მოძებნით, შედეგის გამოჩენისთანავე ემატება ლექსიკის შემგროვებელს."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "წიგნიდან თქვენი მონიშვნების, შენიშვნებისა და AI შენიშვნების შიგთავსის ანალიზი."
+
+msgid "Annotate"
+msgstr "ანოტირება"
+
+msgid "Annotation added successfully"
+msgstr "ანოტაცია წარმატებით დაემატა"
+
+msgid "Answer"
+msgstr "პასუხი"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"დარწმუნებული ხართ, რომ გსურთ ასისტენტის დანამატის პარამეტრების გასუფთავება?\n"
+"ეს აბრუნებს ასისტენტის დანამატს იმ მდგომარეობაში, როგორიც იყო მისი პირველად დაყენებისას.\n"
+"\n"
+"configuration.lua უსაფრთხოა, მხოლოდ პარამეტრები იშლება."
+
+msgid "Ask"
+msgstr "კითხვა"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "სხვა კითხვის დასმა"
+
+msgid "Ask a Question"
+msgstr "დასვით შეკითხვა"
+
+msgid "Ask a general question"
+msgstr "დასვით ზოგადი კითხვა"
+
+msgid "Ask a question about the highlighted text"
+msgstr "დასვით კითხვა მონიშნულ ტექსტზე"
+
+msgid "Ask anything about this book..."
+msgstr "დასვით ნებისმიერი კითხვა ამ წიგნზე..."
+
+msgid "Ask anything..."
+msgstr "დასვით ნებისმიერი კითხვა..."
+
+msgid "Ask the AI a question"
+msgstr "დაუსვით შეკითხვა AI-ს"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "სთხოვეთ AI-ს, გახსნილი წიგნის შესავალი ტექსტიდან დაადგინოს მისი სათაური და ავტორი."
+
+msgid "Assistant settings are not available."
+msgstr "ასისტენტის პარამეტრები ხელმისაწვდომი არ არის."
+
+msgid "Attach Prior Text"
+msgstr "წინა ტექსტის მიმაგრება"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "პასუხს მიმდინარე მონიშვნას წიგნის შენიშვნად ურთავს, შემდეგ კი ამ ფანჯარას ხურავს"
+
+msgid "Author"
+msgstr "ავტორი"
+
+msgid "Auto"
+msgstr "ავტო"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "სიტყვის ავტომატური დამატება ლექსიკის შემგროვებელში"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "ავტომიმოხილვა დიდი ხნის წაუკითხავი წიგნების გახსნისას"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "საუბრების ავტომატური შენახვა AI შენიშვნებში"
+
+msgid "Base URL"
+msgstr "საბაზო URL"
+
+msgid "Base URL is required for %1."
+msgstr "საბაზო URL სავალდებულოა %1-ისთვის."
+
+msgid "Base URL is required."
+msgstr "საბაზო URL სავალდებულოა."
+
+msgid "Base URL must not contain spaces."
+msgstr "საბაზისო URL არ უნდა შეიცავდეს ჰარებს."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "საბაზო URL უნდა იწყებოდეს http:// ან https://-ით"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "საბაზო URL, მაგ. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "წიგნის ანალიზი"
+
+msgid "Book Info (AI)"
+msgstr "წიგნის ინფორმაცია (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "წიგნის ინფორმაცია"
+
+msgid "Book Insights"
+msgstr "წიგნის ანალიზი"
+
+msgid "Book Summary & Recs"
+msgstr "წიგნის შეჯამება და რეკომენდაციები"
+
+msgid "Book metadata updated."
+msgstr "წიგნის მეტამონაცემები განახლდა."
+
+msgid "Both Question and Answer are required."
+msgstr "კითხვაც და პასუხიც სავალდებულოა."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "ბრანჩი/ტეგი \"%1\" ვერ მოიძებნა."
+
+msgid "Browse Models"
+msgstr "მოდელების დათვალიერება"
+
+msgid "Browse available models from the current provider"
+msgstr "მიმდინარე პროვაიდერის ხელმისაწვდომი მოდელების დათვალიერება"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"ჩაშენებული ძებნა იყენებს პროვაიდერის ნატიურ საძიებო ხელსაწყოს:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"ბარათი %1\n"
+"კითხვა: %2\n"
+"პასუხი: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "პერსონაჟები"
+
+msgid "Checking for updates..."
+msgstr "მიმდინარეობს განახლებების შემოწმება..."
+
+msgid "Choose Definition Sections"
+msgstr "განმარტების სექციების არჩევა"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "აირჩიეთ, რომელ AI შენიშვნაში უნდა შეინახოს თქვენი შენიშვნები."
+
+msgid "Clear"
+msgstr "გასუფთავება"
+
+msgid "Close"
+msgstr "დახურვა"
+
+msgid "Composing answer ..."
+msgstr "პასუხის შედგენა ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "მოკლე - უპასუხეთ მოკლე წინადადებებით"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "კონფიგურაცია ვერ მოიძებნა. გთხოვთ, ჯერ დააყენოთ configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "დააკონფიგურირეთ AI LLM-ის პასუხის ენა. ნაგულისხმევია KOReader-ის ინტერფეისის ენა."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "კონფიგურირებული AI შენიშვნების საქაღალდე მიუწვდომელია: %1"
+
+msgid "Connection test successful."
+msgstr "კავშირის ტესტი წარმატებულია."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "კონტექსტის შეზღუდვები"
+
+msgid "Context Settings"
+msgstr "კონტექსტის პარამეტრები"
+
+msgid "Contextual Connections"
+msgstr "კონტექსტური კავშირები"
+
+msgid "Contextual Notes"
+msgstr "კონტექსტური შენიშვნები"
+
+msgid "Contextual Notes / Reflections"
+msgstr "კონტექსტური შენიშვნები / რეფლექსიები"
+
+msgid "Continue"
+msgstr "გაგრძელება"
+
+msgid "Contradictions / Open Questions"
+msgstr "წინააღმდეგობები / ღია კითხვები"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "საუბარი შენახულია AI შენიშვნებში"
+
+msgid "Copied to clipboard."
+msgstr "დაკოპირდა ბუფერში."
+
+msgid "Copy"
+msgstr "კოპირება"
+
+msgid "Copy to Clipboard"
+msgstr "კოპირება ბუფერში"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "ძირითადი არგუმენტები"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "ძირითადი იდეა"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "ფლეშბარათების ექსპორტისთვის უნიკალური ფაილის სახელის არჩევა ვერ მოხერხდა."
+
+msgid "Could not close AI note file."
+msgstr "AI შენიშვნის ფაილის დახურვა ვერ მოხერხდა."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "AI შენიშვნების საქაღალდის შექმნა ვერ მოხერხდა: %1"
+
+msgid "Could not create AI note."
+msgstr "AI შენიშვნის შექმნა ვერ მოხერხდა."
+
+msgid "Could not create AI note: %1"
+msgstr "AI შენიშვნის შექმნა ვერ მოხერხდა: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSV ფაილის შექმნა ვერ მოხერხდა: %1"
+
+msgid "Could not extract text from this book."
+msgstr "ამ წიგნიდან ტექსტის ამოღება ვერ მოხერხდა."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSV ფაილში ჩაწერის დასრულება ვერ მოხერხდა: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "AI შენიშვნების საქაღალდის შიგთავსის ჩამოთვლა ვერ მოხერხდა: %1"
+
+msgid "Could not open AI note file."
+msgstr "AI შენიშვნის ფაილის გახსნა ვერ მოხერხდა."
+
+msgid "Could not parse the identification result."
+msgstr "იდენტიფიკაციის შედეგის დამუშავება ვერ მოხერხდა."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"არჩეულ AI შენიშვნაში შენახვა ვერ მოხერხდა.\n"
+"შენახულია: %1"
+
+msgid "Could not select AI note."
+msgstr "AI შენიშვნის არჩევა ვერ მოხერხდა."
+
+msgid "Could not write AI note file."
+msgstr "AI შენიშვნის ფაილში ჩაწერა ვერ მოხერხდა."
+
+msgid "Create"
+msgstr "შექმნა"
+
+msgid "Create an AI note."
+msgstr "AI შენიშვნის შექმნა."
+
+msgid "Cultural Significance"
+msgstr "კულტურული მნიშვნელობა"
+
+msgid "Current Chapter Only"
+msgstr "მხოლოდ მიმდინარე თავი"
+
+msgid "Current version:"
+msgstr "მიმდინარე ვერსია:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "მორგებული"
+
+msgid "Custom Prompt"
+msgstr "მორგებული პრომპტი"
+
+msgid "Custom Prompts"
+msgstr "მორგებული პრომპტები"
+
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+msgid "Delete"
+msgstr "წაშლა"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"წავშალოთ ფაილი?\n"
+"%1\n"
+"ეს ოპერაცია შეუქცევადია."
+
+msgid "Delete provider %1?"
+msgstr "წავშალოთ პროვაიდერი %1?"
+
+msgid "Description: %1"
+msgstr "აღწერა: %1"
+
+msgid "Development branch:"
+msgstr "განვითარების შტო:"
+
+msgid "Device"
+msgstr "მოწყობილობა"
+
+msgid "Dictionary"
+msgstr "ლექსიკონი"
+
+msgid "Dictionary Language"
+msgstr "ლექსიკონის ენა"
+
+msgid "Dictionary Popup Buttons"
+msgstr "ლექსიკონის ამომხტარი ფანჯრის ღილაკები"
+
+msgid "Dictionary Settings"
+msgstr "ლექსიკონის პარამეტრები"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"ლექსიკონი თუ თარგმანი?\n"
+"\n"
+"ეს მონიშვნა სიტყვას ან მოკლე ფრაზას ჰგავს.\n"
+"\n"
+"ამის შეცვლა მოგვიანებით შეგიძლიათ პარამეტრებში > სხვა პარამეტრები > ჭკვიანი ლექსიკონის ძიება 'თარგმნისთვის'."
+
+msgid "Display name"
+msgstr "საჩვენებელი სახელი"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"გსურთ AI მიმოხილვა?\n"
+"%1 — %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "რედაქტირება"
+
+msgid "Edit %1"
+msgstr "%1-ის რედაქტირება"
+
+msgid "Edit Card %1"
+msgstr "ბარათის რედაქტირება %1"
+
+msgid "Empty Error"
+msgstr "შეცდომა ცარიელია"
+
+msgid "Enable Stream Response"
+msgstr "სტრიმინგ პასუხის ჩართვა"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "გააუმჯობესეთ თქვენი KOReader გამოცდილება AI-ით"
+
+msgid "Enter Model ID"
+msgstr "შეიყვანეთ მოდელის ID"
+
+msgid "Enter a question before proceeding."
+msgstr "გაგრძელებამდე შეიყვანეთ კითხვა."
+
+msgid "Enter a question to ask the AI."
+msgstr "შეიყვანეთ კითხვა AI-სთვის."
+
+msgid "Enter a word to look up..."
+msgstr "შეიყვანეთ სიტყვა მოსაძებნად..."
+
+msgid "Enter text to search for"
+msgstr "შეიყვანეთ საძიებო ტექსტი"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "ეპოქა და ფონი"
+
+msgid "Error Correction (If Applicable)"
+msgstr "შეცდომების გასწორება (თუ არსებობს)"
+
+msgid "Error Message"
+msgstr "შეცდომის შეტყობინება"
+
+msgid "Essential Facts & Conclusions"
+msgstr "არსებითი ფაქტები და დასკვნები"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "ევოლუცია და კავშირები"
+
+msgid "Example"
+msgstr "მაგალითი"
+
+msgid "Explain"
+msgstr "ახსნა"
+
+msgid "Export to AnkiDroid"
+msgstr "AnkiDroid-ში ექსპორტი"
+
+msgid "Failed to fetch models"
+msgstr "მოდელების ჩატვირთვა ვერ მოხერხდა"
+
+msgid "Failed to save provider."
+msgstr "მომწოდებლის შენახვა ვერ მოხერხდა."
+
+msgid "Failed to save search tool."
+msgstr "საძიებო ხელსაწყოს შენახვა ვერ მოხერხდა."
+
+msgid "Failed to start subprocess for request"
+msgstr "ვერ მოხერხდა ქვეპროცესის გაშვება მოთხოვნისთვის"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"ფაილი არ არსებობს.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "ფილტრი: \"%1\""
+
+msgid "Find"
+msgstr "ძებნა"
+
+msgid "Find first"
+msgstr "პირველის ძებნა"
+
+msgid "Find next"
+msgstr "შემდეგის ძებნა"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "ფლეშბარათს %1 აკლია კითხვა ან პასუხი."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "ფლეშბარათი %1 არ არის სწორი კითხვა-პასუხის ბარათი."
+
+msgid "Flashcards"
+msgstr "ფლეშბარათები"
+
+msgid "Flashcards exported to %1"
+msgstr "ფლეშბარათები ექსპორტირებულია %1-ში"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "დეტალებისთვის ეწვიეთ 'Configuration' ვიკი გვერდს github-ზე."
+
+msgid "Full - full definitions"
+msgstr "სრული - სრული განმარტებები"
+
+msgid "Fun Analogy"
+msgstr "სახალისო ანალოგია"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "ზოგადი საუბარი"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"ზოგადად, <b>არ</b> აირჩიოთ ერთზე მეტი — შეარჩიეთ პარამეტრი, რომელიც თქვენს მოდელსა და პლატფორმას შეესაბამება. არასწორმა პარამეტრმა შეიძლება API შეცდომები გამოიწვიოს. \n"
+"\n"
+"არჩეული მნიშვნელობა ცვლის კონფიგურაციის additional_parameters-ს. თუ არჩეულ ოფციებს ერთი და იგივე გასაღები აქვთ, გამოყენებული იქნება მხოლოდ სიაში ბოლო."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "მოწოდებული ტექსტიდან შექმენით მოკლე კითხვა-პასუხის ფლეშბარათები."
+
+msgid "Genre"
+msgstr "ჟანრი"
+
+msgid "Grammar"
+msgstr "გრამატიკა"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "დამმუშავებელი %1 მიუწვდომელია პროვაიდერისთვის: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "დამმუშავებელი ვერ მოიძებნა: %1. გთხოვთ, შეამოწმოთ თქვენი configuration.lua ფაილი."
+
+msgid "Highlight & Note Analysis"
+msgstr "მონიშვნებისა და შენიშვნების ანალიზი"
+
+msgid "Highlight functionality not available"
+msgstr "მონიშვნის ფუნქცია მიუწვდომელია"
+
+msgid "Highlighted text:"
+msgstr "მონიშნული ტექსტი:"
+
+msgid "Historical Context"
+msgstr "ისტორიული კონტექსტი"
+
+msgid "Historical and Cultural Context"
+msgstr "ისტორიული და კულტურული კონტექსტი"
+
+msgid "Identify (AI)"
+msgstr "იდენტიფიცირება (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "ამ წიგნის იდენტიფიცირება"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"აუმჯობესებს პასუხების სიზუსტეს რეალურ დროში ვებ-შედეგებით. \n"
+"შენიშვნა: მეტი ტოკენის გამოყენება და დამატებითი API გადასახადი მოქმედებს."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "გახსნილი წიგნის შესავალი ტექსტიდან დაადგინეთ სათაური და ავტორი და შეინახეთ ისინი როგორც მორგებული მეტამონაცემები."
+
+msgid "Integrated Summary"
+msgstr "ინტეგრირებული შეჯამება"
+
+msgid "Invalid AI note entry."
+msgstr "AI შენიშვნის არასწორი ჩანაწერი."
+
+msgid "Invalid AI note filename."
+msgstr "არასწორი AI შენიშვნის ფაილის სახელი."
+
+msgid "Justify"
+msgstr "გასწორება"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "ლექსიკონის პასუხები მოკლედ შეინახეთ: მაქსიმუმ ერთი ან ორი წინადადება თითო სექციაზე."
+
+msgid "Key Points"
+msgstr "ძირითადი პუნქტები"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "ძირითადი დასკვნები"
+
+msgid "Large Streaming Window"
+msgstr "დიდი სტრიმინგ ფანჯარა"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "ბოლო წაკითხვა იყო ერთი საათის წინ."
+msgstr[1] "ბოლო წაკითხვა იყო %1 საათის წინ."
+
+msgid "Latest version:"
+msgstr "უახლესი ვერსია:"
+
+msgid "Leave blank to use: %1"
+msgstr "დატოვეთ ცარიელი, რომ გამოყენებულ იქნას: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "დატოვეთ ეს ველები ცარიელი, რომ გამოყენებულ იქნას ინტერფეისის ენა: %1"
+
+msgid "Left to Right"
+msgstr "მარცხნიდან მარჯვნივ"
+
+msgid "Locations"
+msgstr "ადგილები"
+
+msgid "Look Up"
+msgstr "მოძებნა"
+
+msgid "Main Themes"
+msgstr "მთავარი თემები"
+
+msgid "Markdown Engine"
+msgstr "Markdown ძრავა"
+
+msgid "Meaning & Usage"
+msgstr "მნიშვნელობა და გამოყენება"
+
+msgid "Metadata could not be saved."
+msgstr "მეტამონაცემების შენახვა ვერ მოხერხდა."
+
+msgid "Minimalist Mode"
+msgstr "მინიმალისტური რეჟიმი"
+
+msgid "Model"
+msgstr "მოდელი"
+
+msgid "Model Built-In"
+msgstr "მოდელის ჩაშენებული"
+
+msgid "Model reset: %1"
+msgstr "მოდელის გადატვირთვა: %1"
+
+msgid "Model: %1"
+msgstr "მოდელი: %1"
+
+msgid "Models"
+msgstr "მოდელები"
+
+msgid "Models: %1"
+msgstr "მოდელები: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modellebi: %1 (matched)"
+
+msgid "Multiple AI Notes"
+msgstr "მრავალი AI შენიშვნა"
+
+msgid "Narrative element in focus:"
+msgstr "ფოკუსში მყოფი ნარატიული ელემენტი:"
+
+msgid "New AI Note"
+msgstr "ახალი AI შენიშვნა"
+
+msgid "New AI Note..."
+msgstr "ახალი AI შენიშვნა..."
+
+msgid "No"
+msgstr "არა"
+
+msgid "No AI Notes folder is set."
+msgstr "AI შენიშვნების საქაღალდე არ არის დაყენებული."
+
+msgid "No AI notes yet"
+msgstr "AI შენიშვნები ჯერ არ არის"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "აქტიური პროვაიდერი არ არის კონფიგურირებული. გთხოვთ, დაამატეთ ერთი პარამეტრებში."
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI შენიშვნებისთვის საბაზისო საქაღალდე არ არის ხელმისაწვდომი."
+
+msgid "No book is open."
+msgstr "წიგნი გახსნილი არ არის."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "წიგნი არ არის გახსნილი. ფაილების მენეჯერში წიგნს ხანგრძლივად დააჭირეთ და აირჩიეთ წიგნის ინფორმაცია (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "ბარათები აღარ დარჩა. დახურეთ ეს გადახედვა."
+
+msgid "No common parameters are available for handler %1."
+msgstr "დამმუშავებლისთვის %1 საერთო პარამეტრები არ არის ხელმისაწვდომი."
+
+msgid "No folder is available for the flashcard export."
+msgstr "ფლეშბარათების ექსპორტისთვის საქაღალდე ხელმისაწვდომი არ არის."
+
+msgid "No highlight to annotate"
+msgstr "ანოტირებისთვის მონიშნული ტექსტი არ არის"
+
+msgid "No models available."
+msgstr "მოდელები არ არის ხელმისაწვდომი."
+
+msgid "No models matching \"%1\"."
+msgstr "მოდელები, რომლებიც ემთხვევა \"%1\"-ს, არ არსებობს."
+
+msgid "No path is available for the default AI note."
+msgstr "ნაგულისხმევი AI შენიშვნისთვის ბილიკი არ არის ხელმისაწვდომი."
+
+msgid "No response received."
+msgstr "პასუხი არ მიღებულა."
+
+msgid "No text left to annotate"
+msgstr "ანოტირებისთვის ტექსტი აღარ დარჩა"
+
+msgid "No text selected"
+msgstr "ტექსტი არ არის მონიშნული"
+
+msgid "No text to annotate"
+msgstr "ანოტირებისთვის ტექსტი არ არის"
+
+msgid "No valid custom prompt found"
+msgstr "სწორი მორგებული პრომპტი ვერ მოიძებნა"
+
+msgid "No word to add"
+msgstr "დასამატებელი სიტყვა არ არის"
+
+msgid "None"
+msgstr "არცერთი"
+
+msgid "Not found."
+msgstr "ვერ მოიძებნა."
+
+msgid "OK"
+msgstr "კარგი"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA განახლება წარმატებულია.\n"
+" საჭიროა გადატვირთვა."
+
+msgid "OTA Update"
+msgstr "OTA განახლება"
+
+msgid "OTA update canceled."
+msgstr "OTA განახლება გაუქმდა."
+
+msgid "OTA update failed: %1"
+msgstr "OTA განახლება ვერ მოხერხდა: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA განახლება ვერ შესრულდა: არასწორი შეყვანა %1. გამოიყენეთ ტოტი, ტეგი, user/repo ან user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "ამ გადამრთველს მხოლოდ ჩაშენებული მოქმედება 'თარგმნა' ემორჩილება (ის, რომელსაც ცვლის „ხელოვნური ინტელექტის ასისტენტის გამოყენება 'თარგმნისთვის'“): მისი შედეგი ინახება არჩეული ტექსტისთვის შექმნილი ახალი მონიშვნის შენიშვნად და შედეგების ფანჯრის ნაცვლად მის ზემოთ პატარა მცურავ ფანჯარაში გამოჩნდება. ასისტენტის საკუთარი თარგმნის ღილაკები ყოველთვის შედეგების ფანჯარას ხსნის. შენახვის ჩავარდნის შემთხვევაში შედეგების ფანჯარა ჩვეულებრივ გაიხსნება."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "გამოიყენება მხოლოდ იმ პრომპტებისთვის, რომლებსაც წიგნის კონტექსტი აქვთ ჩართული (ნაგულისხმევად: ახსნა, ისტორიული კონტექსტი, შეჯამება, ძირითადი პუნქტები და ELI5). ჩართვისას მონიშნული გვერდის და მიმდებარე გვერდების ტექსტი ეგზავნება AI-ს როგორც ფონური მითითება. საჭიროებს ტექსტის მონიშვნას და ზრდის token-ების მოხმარებას."
+
+msgid "Open"
+msgstr "გახსნა"
+
+msgid "Open conflict or mystery:"
+msgstr "ღია კონფლიქტი ან საიდუმლო:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-თან თავსებადი Chat Completions API"
+
+msgid "Other Settings"
+msgstr "სხვა პარამეტრები"
+
+msgid "Outstanding questions:"
+msgstr "გადაუჭრელი კითხვები:"
+
+msgid "Page"
+msgstr "გვერდი"
+
+msgid "Parts of Speech & Tenses"
+msgstr "მეტყველების ნაწილები და დროები"
+
+msgid "Pick one via Browse Models"
+msgstr "აირჩიეთ Browse Models-ის საშუალებით"
+
+msgid "Platform"
+msgstr "პლატფორმა"
+
+msgid "Please enter a note before saving."
+msgstr "შენახვამდე გთხოვთ შეიყვანოთ ჩანაწერი."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "გთხოვთ, გახსენით ეს წიგნი და დაიწყეთ კითხვა, სანამ შეჯამებას მოითხოვთ."
+
+msgid "Plot Summary"
+msgstr "სიუჟეტის შეჯამება"
+
+msgid "Plugin is not configured."
+msgstr "დამატება არ არის კონფიგურირებული."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "წიგნის მეტამონაცემებს (სათაური, ავტორი და მიმდინარე კითხვის პოზიცია, თავის ჩათვლით) წინ უმატებს იმ პრომპტებს, რომლებსაც წიგნის კონტექსტი აქვთ ჩართული (ნაგულისხმევად: ახსნა, ისტორიული კონტექსტი, შეჯამება, ძირითადი პუნქტები და ELI5). თითოეული პრომპტის ქცევა შეიძლება შეიცვალოს კონფიგურაციის ფაილში use_book_context-ის მეშვეობით."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI ლექსიკონის სექციების წინასწარ განსაზღვრული სია."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "გაბატონებული ემოციური მდგომარეობა/ტონი:"
+
+msgid "Pronunciation"
+msgstr "გამოთქმა"
+
+msgid "Protagonist's current objective:"
+msgstr "პროტაგონისტის ამჟამინდელი მიზანი:"
+
+msgid "Protocol: %1"
+msgstr "პროტოკოლი: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "პროვაიდერი %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "პროვაიდერი %1 არ არის კონფიგურირებული"
+
+msgid "Provider API"
+msgstr "პროვაიდერის API"
+
+msgid "Provider Name"
+msgstr "პროვაიდერის სახელი"
+
+msgid "Provider data not initialized."
+msgstr "პროვაიდერის მონაცემები არ არის ინიციალიზებული."
+
+msgid "Provider name is required."
+msgstr "პროვაიდერის სახელი სავალდებულოა."
+
+msgid "Provider not found."
+msgstr "პროვაიდერი ვერ მოიძებნა."
+
+msgid "Provider record must be a table."
+msgstr "პროვაიდერის ჩანაწერი უნდა იყოს ცხრილი."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "პროვაიდერის პარამეტრები ვერ მოიძებნა: %1. გთხოვთ, შეამოწმოთ თქვენი configuration.lua ფაილი."
+
+msgid "Providers and Models"
+msgstr "პროვაიდერები და მოდელები"
+
+msgid "Publication Date"
+msgstr "გამოქვეყნების თარიღი"
+
+msgid "Publisher"
+msgstr "გამომცემელი"
+
+msgid "Purge"
+msgstr "გასუფთავება"
+
+msgid "Purge Settings"
+msgstr "პარამეტრების გასუფთავება"
+
+msgid "Question"
+msgstr "კითხვა"
+
+msgid "Quick Note"
+msgstr "სწრაფი ჩანაწერი"
+
+msgid "Quick note saved successfully"
+msgstr "სწრაფი ჩანაწერი წარმატებით შეინახა"
+
+msgid "Re-immersion"
+msgstr "ხელახალი ჩაძირვა"
+
+msgid "Reader settings are not available."
+msgstr "მკითხველის პარამეტრები მიუწვდომელია."
+
+msgid "Reading progress"
+msgstr "კითხვის პროგრესი"
+
+msgid "Reasoning Option"
+msgstr "მსჯელობის პარამეტრი"
+
+msgid "Reasoning Options - %1"
+msgstr "მსჯელობის პარამეტრები - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "მიმოხილვა"
+
+msgid "Recap (AI)"
+msgstr "შეჯამება (AI)"
+
+msgid "Remove"
+msgstr "ამოღება"
+
+msgid "Remove Card %1?"
+msgstr "წავშალო ბარათი %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "ამოვიღოთ [%s] მონიშვნის მენიუდან?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "წაიშალა <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "მოთხოვნა გაუქმდა მომხმარებლის მიერ."
+
+msgid "Request cancelled by user."
+msgstr "მოთხოვნა გაუქმდა მომხმარებლის მიერ."
+
+msgid "Request failed: %1"
+msgstr "მოთხოვნა ვერ შესრულდა: %1"
+
+msgid "Reset"
+msgstr "გადატვირთვა"
+
+msgid "Reset Assistant Settings"
+msgstr "ასისტენტის პარამეტრების გადატვირთვა"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"გადატვირთოთ assistant.koplugin-ის ყველა პარამეტრი?\n"
+"\n"
+"ეს აღადგენს პლაგინს ქარხნულ პარამეტრებზე. პროვაიდერები, API გასაღებები და\n"
+"საძიებო ინსტრუმენტების ავტორიზაციის მონაცემები, რომლებიც დამატებულია პარამეტრების ინტერფეისიდან, წაიშლება.\n"
+"configuration.lua ფაილი შენარჩუნდება."
+
+msgid "Response Font: %1"
+msgstr "პასუხის შრიფტი: %1"
+
+msgid "Response Settings"
+msgstr "პასუხის პარამეტრები"
+
+msgid "Response Text Font Size"
+msgstr "პასუხის ტექსტის შრიფტის ზომა"
+
+msgid "Right to Left"
+msgstr "მარჯვნიდან მარცხნივ"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "როლი და ფუნქცია"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"მოკლე მონიშვნები გადაამისამართეთ AI ლექსიკონში მთარგმნელის ნაცვლად.\n"
+"\n"
+"- მოკლედ ითვლება: 5 სიტყვამდე; CJK ტექსტისთვის, რომელსაც სიტყვების\n"
+"  გამყოფები არ აქვს, 8 სიმბოლომდე.\n"
+"- მოკლე მონიშვნები ხსნის AI ლექსიკონს; გრძელი მონიშვნები\n"
+"  ჩვეულებრივად ითარგმნება."
+
+msgid "Runtime"
+msgstr "რანტაიმი"
+
+msgid "Save"
+msgstr "შენახვა"
+
+msgid "Save conversation to"
+msgstr "საუბრის შენახვა"
+
+msgid "Saved as Annotation"
+msgstr "ანოტაციად შენახულია"
+
+msgid "Saved to: %1"
+msgstr "შენახულია: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "საუბარს AI Notes-ში ინახავს"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "სიტყვას ლექსიკის შემგროვებელში ინახავს"
+
+msgid "Scroll"
+msgstr "გადახვევა"
+
+msgid "Search"
+msgstr "ძებნა"
+
+msgid "Search Models"
+msgstr "მოდელების ძებნა"
+
+msgid "Search keywords are empty."
+msgstr "საძიებო საკვანძო სიტყვები ცარიელია."
+
+msgid "Search tool data not initialized."
+msgstr "საძიებო ინსტრუმენტის მონაცემები არ არის ინიციალიზებული."
+
+msgid "Search tool not found."
+msgstr "საძიებო ინსტრუმენტი ვერ მოიძებნა."
+
+msgid "Search tool record must be a table."
+msgstr "საძიებო ინსტრუმენტის ჩანაწერი უნდა იყოს ცხრილი."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "ძიება %1-ით ... [%2]"
+
+msgid "Select AI Note"
+msgstr "აირჩიეთ AI შენიშვნა"
+
+msgid "Select a model:"
+msgstr "აირჩიეთ მოდელი:"
+
+msgid "Set"
+msgstr "დაყენება"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"დავაყენოთ წიგნის მეტამონაცემები?\n"
+"სათაური: %1\n"
+"ავტორი: %2"
+
+msgid "Settings"
+msgstr "პარამეტრები"
+
+msgid "Show Follow-up Questions"
+msgstr "შემდგომი კითხვების ჩვენება"
+
+msgid "Show Highlighted Text at Top"
+msgstr "მონიშნული ტექსტის ზედა ნაწილში ჩვენება"
+
+msgid "Show Reasoning"
+msgstr "მსჯელობის ჩვენება"
+
+msgid "Show Reasoning Text"
+msgstr "მსჯელობის ტექსტის ჩვენება"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "აჩვენე AI პასუხის ღრმა მსჯელობის პროცესი (reasoning), თუ არსებობს."
+
+msgid "Show follow up questions related to the response content."
+msgstr "აჩვენე პასუხის შინაარსთან დაკავშირებული შემდგომი კითხვები."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "აჩვენებს მხოლოდ პასუხს: არც მომხმარებლის/ასისტენტის სათაურები, არც ღილაკების პირველი რიგი, არც მსჯელობა და არც შემდგომი კითხვები. ინარჩუნებს მხოლოდ პასუხზე არსებულ მოქმედებებს (ანოტირება, სიტყვების შემგროვებელი) Close-ის გვერდით. აქტიური ყოფნისას თიშავს მსჯელობის ტექსტს და შემდგომ კითხვებს."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "აჩვენებს ტექსტს, რომელზეც პრომპტი მიუთითებდა, ცალკე ბლოკის სახით მიმოწერის ციკლის თავში, კითხვის ზემოთ, რათა ორიგინალი პასუხს შევადაროთ. შემდეგ კითხვის ბუშტი მას აღარ იმეორებს."
+
+msgid "Similar Books Recommendations"
+msgstr "მსგავსი წიგნების რეკომენდაციები"
+
+msgid "Simplify"
+msgstr "გამარტივება"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "ჭკვიანი ლექსიკონის ძიება 'Translate'-ისთვის"
+
+msgid "Standard - standard definitions"
+msgstr "სტანდარტული — სტანდარტული განმარტებები"
+
+msgid "Stop"
+msgstr "შეჩერება"
+
+msgid "Stopped Reason: "
+msgstr "შეჩერების მიზეზი: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "სტრიმინგ ტექსტის ავტოგადახვევა"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "სტრიმინგი დასრულდა კონტენტისა და ინსტრუმენტების გამოძახების გარეშე."
+
+msgid "Stream failed with no error message."
+msgstr "სტრიმინგი ჩაიშალა შეცდომის შეტყობინების გარეშე."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "სტრუქტურა და წინადადებები"
+
+msgid "Summarize"
+msgstr "შეჯამება"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "შეჯამება მონიშვნებისა და შენიშვნების გამოყენებით"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "წიგნის შეჯამება თქვენი მონიშვნებისა და შენიშვნების გამოყენებით."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "წიგნის შეჯამება, ავტორის ბიოგრაფია, ისტორიული კონტექსტი და მსგავსი წიგნების რეკომენდაციების სია აღწერილობებით."
+
+msgid "Switch"
+msgstr "გადართვა"
+
+msgid "Synonyms"
+msgstr "სინონიმები"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "მოკლედ"
+
+msgid "Take Quick Notes"
+msgstr "სწრაფი ჩანაწერების გაკეთება"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "გააკეთეთ სწრაფი შენიშვნები, რომლებიც შეინახება თქვენს AI შენიშვნებში."
+
+msgid "Tap a card to edit or remove it."
+msgstr "შეეხეთ ბარათს მისი რედაქტირების ან წაშლისთვის."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "ტერმინის X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "ტერმინები და ცნებები"
+
+msgid "Test"
+msgstr "ტესტი"
+
+msgid "Text Appearance"
+msgstr "ტექსტის გარეგნობა"
+
+msgid "Text Direction: %1"
+msgstr "ტექსტის მიმართულება: %1"
+
+msgid "Text Size: %1"
+msgstr "ტექსტის ზომა: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "ტექსტი დაკოპირდა ბუფერში"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI-ის პასუხი შეიცავდა ფლეშბარათების არასწორ JSON-ს."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI-ის პასუხი შეიცავდა ძალიან ბევრ ფლეშბარათს."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI-ის პასუხი არ შეიცავდა არცერთ ფლეშბარათს."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI-ის პასუხი არ შეიცავდა ვალიდურ ფლეშბარათების მონაცემებს."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "ჩაშენებული მოქმედება 'თარგმნა' თავის შედეგს ანოტაციად შეინახავს და მას პატარა მცურავ ფანჯარაში აჩვენებს."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "დამმუშავებელი %1-ისთვის ვერ მოიძებნა. გთხოვთ, დარწმუნდით, რომ დამმუშავებელი არსებობს api_handlers დირექტორიაში."
+
+msgid "The model could not identify this book."
+msgstr "მოდელმა ეს წიგნი ვერ იდენტიფიცირა."
+
+msgid "Thinking ..."
+msgstr "ფიქრობს ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "ამ წიგნის ტექსტის წაკითხვა ფაილების მენეჯერიდან შეუძლებელია. გახსენით წიგნი და გამოიყენეთ „ამ წიგნის იდენტიფიცირება“."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "ეს ღილაკი ქმნის სწრაფ ჩანაწერს მონიშნული ტექსტით."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"ეს ფაილი არის %2:\n"
+"\n"
+"%1\n"
+"\n"
+"დარწმუნებული ხართ, რომ გსურთ მისი გახსნა?\n"
+"\n"
+"დიდი ფაილების გახსნას შეიძლება გარკვეული დრო დასჭირდეს."
+
+msgid "This is a custom prompt"
+msgstr "ეს არის მორგებული პრომპტი"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "ეს პრომპტი მოქმედებს როგორც წიგნის კონტექსტის მცოდნე ლექსიკონი მონიშნული ტექსტისთვის, სიტყვის ან ფრაზის დონეზე."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "ეს პრომპტი აანალიზებს მონიშნული ტექსტის გრამატიკას, გვაწვდის დეტალურ ახსნას მისი სტრუქტურისა და ნებისმიერი გრამატიკული შეცდომის შესახებ."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "ეს პრომპტი აანალიზებს მონიშნული ტექსტის ლექსიკას, განსაზღვრავს რთულ სიტყვებს და გვაწვდის განმარტებებს, სინონიმებსა და გამოყენების მაგალითებს."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "ეს პრომპტი ქმნის სტრუქტურირებულ სისტემას ლიტერატურიდან სიტყვებისა და ფრაზების კონტექსტზე მორგებული განმარტებების შესაქმნელად, მონიშნული ტერმინის მიმდებარე ტექსტში გაანალიზებით, რათა მოგვცეს ნიუანსირებული ახსნა, რომელიც მოიცავს როგორც პირდაპირ, ისე კონტექსტურ მნიშვნელობას."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "ეს პრომპტი განმარტავს მონიშნულ ტექსტს ისე, თითქოს ხუთი წლის ბავშვს ელაპარაკებოდეთ, ამარტივებს რთულ ცნებებს მარტივად გასაგებ ენაზე."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "ეს პრომპტი დეტალურად განმარტავს მონიშნულ ტექსტს, უზრუნველყოფს სიცხადესა და გაგებას."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "ეს პრომპტი ირჩევს და ჩამოთვლის მონიშნული ტექსტის ძირითად პუნქტებს, უზრუნველყოფს სიცხადესა და ორგანიზებულობას."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "ეს პრომპტი ქმნის ვრცელ, ვიკიპედიის სტილის სტატიას მონიშნული ტექსტის საფუძველზე, უზრუნველყოფს ფაქტობრივ სიზუსტესა და ნეიტრალურობას."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "ეს პრომპტი გვაწვდის დეტალურ ისტორიულ კონტექსტს მონიშნული ტექსტისთვის, განმარტავს მის მნიშვნელობასა და ფონს."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "ეს პრომპტი ამარტივებს მონიშნულ ტექსტს, რათა გაადვილდეს მისი გაგება."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "ეს პრომპტი აჯამებს მონიშნულ ტექსტს, გადმოსცემს მის მთავარ აზრებსა და არსებით დეტალებს."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "ეს პრომპტი თარგმნის მონიშნულ ტექსტს სხვა ენაზე."
+
+msgid "Timeline"
+msgstr "ქრონოლოგია"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "რჩევა: ფორკისთვის (მთავარი ტოტი) შეიყვანეთ user/repo, ხოლო კონკრეტული ტოტის ან ტეგისთვის — user/repo@branch."
+
+msgid "Title"
+msgstr "სათაური"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "სათაურის ან ავტორის მეტამონაცემები აკლია ან არასრულია, ამიტომ AI-ის შედეგი შესაძლოა არასანდო იყოს. ჯერ გამოიყენეთ „იდენტიფიცირება (AI)“, რომ დააყენოთ ისინი."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid-ში იმპორტისთვის აირჩიეთ TSV ფაილი:\n"
+"%1\n"
+"\n"
+"დააყენეთ გამყოფი Tab-ად, აირჩიეთ Basic ნოტის ტიპი, მიაბით ველი 1 Front-ს და ველი 2 Back-ს, შემდეგ აირჩიეთ დეკი და შეასრულეთ იმპორტი. ფაილს სათაურის სტრიქონი არ აქვს; თითოეული სტრიქონი ერთი ბარათია."
+
+msgid "To-Do / Action Items"
+msgstr "ამოცანები / სამოქმედო პუნქტები"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "ინსტრუმენტების გამოძახების ძალიან ბევრი რაუნდი; შეწყვეტა."
+
+msgid "Tool call did not include id."
+msgstr "ხელსაწყოს გამოძახება არ შეიცავდა id-ს."
+
+msgid "Tool call did not include search keywords."
+msgstr "ხელსაწყოს გამოძახება არ შეიცავდა საძიებო საკვანძო სიტყვებს."
+
+msgid "Translate"
+msgstr "თარგმნა"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "თარგმნა (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "AI-ს დახმარებით თარგმნის წიგნის აღწერას."
+
+msgid "Translation"
+msgstr "თარგმანი"
+
+msgid "Type your question here"
+msgstr "აკრიფეთ თქვენი შეკითხვა აქ"
+
+msgid "Type your question here..."
+msgstr "აკრიფეთ თქვენი კითხვა აქ..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "უცნობი ავტორი"
+
+msgid "Unknown Title"
+msgstr "უცნობი სათაური"
+
+msgid "Unknown error"
+msgstr "უცნობი შეცდომა"
+
+msgid "Unknown search tool: %1"
+msgstr "უცნობი საძიებო ინსტრუმენტი: %1"
+
+msgid "Unsupported API protocol."
+msgstr "მხარდაუჭერელი API პროტოკოლი."
+
+msgid "Update"
+msgstr "განახლება"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"გამოყენების რჩევები\n"
+"\n"
+"არჩევა:\n"
+"მონიშნეთ ტექსტი (ან სიტყვა) წიგნში, შემდეგ დააჭირეთ [AI ასისტენტი] გამოსულ მენიუში.\n"
+"\n"
+"ხანგრძლივი დაჭერა:\n"
+"- პრომპტ ღილაკზე: ემატება მონიშვნის მენიუში.\n"
+"- მონიშვნის მენიუს ღილაკზე — წასაშლელად.\n"
+"- დახურვის ღილაკზე — წიგნში დასაბრუნებლად ერთი ნაბიჯით.\n"
+"\n"
+"ძალიან ხანგრძლივი დაჭერა (3 წამზე მეტი):\n"
+"წიგნში ერთ სიტყვაზე მონიშვნის მენიუს საჩვენებლად (ლექსიკონის ნაცვლად).\n"
+"\n"
+"მრავალჯერადი სვაიპი (მაგ., %1, %2, %3):\n"
+"შედეგის დიალოგზე დასახურავად (რადგან დახურვის ღილაკი შორს არის).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "AI ასისტენტის გამოყენება „თარგმნისთვის“"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "წიგნის ტექსტის გამოყენება X-Ray-ისა და მიმოხილვისთვის"
+
+msgid "Use web search"
+msgstr "ვებ-ძიების გამოყენება"
+
+msgid "User:"
+msgstr "მომხმარებელი:"
+
+msgid "Version Info"
+msgstr "ვერსიის ინფორმაცია"
+
+msgid "View"
+msgstr "ნახვა"
+
+msgid "Vocabulary"
+msgstr "ლექსიკა"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "სიტყვების შემგროვებელი"
+
+msgid "Waiting for the model ..."
+msgstr "მოდელის მოლოდინში ..."
+
+msgid "Web Search"
+msgstr "ვებ-ძიება"
+
+msgid "Web Search %1 %2"
+msgstr "ვებ-ძიება %1 %2"
+
+msgid "WebSearch API"
+msgstr "ვებ-ძიების API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "რა არის ეს"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "ჩართვისას მიმოხილვისა და X-Ray-ის ფუნქციები კონტექსტად ავტომატურად იყენებენ წიგნის ტექსტს თქვენს მიმდინარე კითხვის პოზიციამდე. ეს გავლენას ახდენს მხოლოდ წიგნის დონის ფუნქციებზე და არა მონიშვნის მენიუს პრომპტებზე, და მნიშვნელოვნად ზრდის ტოკენების მოხმარებას."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "სად გაჩერდა მოქმედება:"
+
+msgid "Wikipedia"
+msgstr "ვიკიპედია"
+
+msgid "Word Form & Lemma"
+msgstr "სიტყვის ფორმა და ლემა"
+
+msgid "Word Origin"
+msgstr "სიტყვის წარმოშობა"
+
+msgid "Write a question"
+msgstr "დაწერეთ კითხვა"
+
+msgid "Write an answer"
+msgstr "დაწერეთ პასუხი"
+
+msgid "Write quick notes here"
+msgstr "ჩაწერეთ სწრაფი ჩანაწერები აქ"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "დიახ"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "თქვენ ახლახან დაიწყეთ ეს წიგნი (დასრულებულია 3%-ზე ნაკლები). შეიძლება უკეთესი იყოს ჯერ კითხვის დაწყება. მაინც გსურთ AI-ის მიმოხილვა?"
+
+msgid "Your API key"
+msgstr "თქვენი API გასაღები"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "თქვენი საკუთარი პრომპტები, რომლებიც განსაზღვრულია კონფიგურაციის ფაილში"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "არქივი არ არის assistant.koplugin-ის ვალიდური პაკეტი."
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "ტოტი, ტეგი, user/repo ან user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: მოდელების პროვაიდერები არასწორია."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "მაგალითად, google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: დაბრუნებული მონაცემების გარჩევა ვერ მოხერხდა"
+
+msgid "invalid repository or branch/tag"
+msgstr "არასწორი რეპოზიტორია ან ტოტი/ტეგი"

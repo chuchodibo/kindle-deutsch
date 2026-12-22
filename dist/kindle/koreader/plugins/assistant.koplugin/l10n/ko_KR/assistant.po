@@ -1,0 +1,1748 @@
+# Korean translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " - p. %1/%2"
+msgstr " - %1/%2쪽"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" 요약: 등장인물, 장소, 주제, 용어 및 개념, 타임라인, 재몰입과 같은 특정 섹션으로 구성된 책 요약."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### 다음 주제가 흥미로울 수 있습니다:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - 동작 선택"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 핸들러는 연결 테스트를 지원하지 않습니다"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Translate'를 주석으로"
+
+msgid "(No response)"
+msgstr "(응답 없음)"
+
+msgid "(empty response body)"
+msgstr "(빈 응답 본문)"
+
+msgid "(none)"
+msgstr "(없음)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"이 버튼을 하이라이트 메뉴에 추가할까요?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI 노트 파일:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API 사용 중</b>\n"
+"시도 %1/%2 ... %d초 후 재시도"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API 오류</b>\n"
+"%1\n"
+"\n"
+"<b>공급자:</b> %2\n"
+"<b>모델:</b> %3\n"
+"\n"
+"설정 대화상자에서 다른 공급자를 시도하세요."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API에서 오류가 반환되었습니다</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API가 사용 가능한 답변을 반환하지 않았습니다</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Term X-Ray를 위해 책 컨텍스트를 분석하는 중...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>이 책에 대해 질문하세요:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>로그 기본 폴더에 접근할 수 없습니다: %1</b>\n"
+"원래 위치를 사용합니다."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>세부 정보:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>다운로드 중 ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>브랜치/태그: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>오류:</b> 플래시카드를 받지 못했습니다"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>오류:</b> 응답을 받지 못했습니다"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>모델을 불러오는 중...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>%1 설치 중...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>모델 응답:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>아직 제공업체가 설정되지 않았습니다.</b>\n"
+"설정 또는 configuration.lua에서 제공업체를 추가하세요."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>매개변수</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>추론 (최종 답변 없음)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>추론:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>요청</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>응답</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>연결 테스트 중...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>알 수 없는 기능 유형:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "%1 플러그인의 새 버전(%2)을 사용할 수 있습니다. 업데이트하세요!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "현재 읽기 진행 상황까지의 스포일러 없는 아주 간단한 책 요약."
+
+msgid "AI Assistant"
+msgstr "AI 어시스턴트"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI 어시스턴트: 업데이트 확인 실패: %1"
+
+msgid "AI Dictionary"
+msgstr "AI 사전"
+
+msgid "AI Language: "
+msgstr "AI 언어: "
+
+msgid "AI Note Name"
+msgstr "AI 노트 이름"
+
+msgid "AI Notes"
+msgstr "AI 노트"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI 노트 (AI 대화 기록)"
+
+msgid "AI Notes Folder"
+msgstr "AI 노트 폴더"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI 노트 폴더: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI 노트 설정"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI 노트 폴더 경로:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI 노트는 대화 기록입니다. AI 답변과 빠른 노트가 여기에 추가됩니다. 여러 개의 AI 노트를 만들어 기록을 정리할 수 있습니다."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI 노트 경로가 디렉터리가 아닙니다: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI 노트 저장에 실패했습니다. 계속합니다..."
+
+msgid "AI Notes: %1"
+msgstr "AI 노트: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI 요약은 다음번에 오랫동안 읽지 않은 책을 열 때 활성화됩니다."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI 요약"
+
+msgid "AI Response Language"
+msgstr "AI 응답 언어"
+
+msgid "AI Response Language Setting"
+msgstr "AI 응답 언어 설정"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI 용어 X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI 위키백과"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI가 응답 중입니다"
+
+msgid "AI note name cannot be empty."
+msgstr "AI 노트 이름은 비어 있을 수 없습니다."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI 노트 이름에는 '..'을 포함할 수 없습니다."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI 노트 이름에는 경로 구분자를 포함할 수 없습니다."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI 노트 이름은 공백이나 마침표로 끝날 수 없습니다."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI 노트 이름에 파일 시스템에서 지원하지 않는 문자가 포함되어 있습니다."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI 노트 이름이 파일 시스템에서 예약되어 있습니다."
+
+msgid "AI note name must be text."
+msgstr "AI 노트 이름은 텍스트여야 합니다."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI 노트 경로가 파일이 아닙니다: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI 노트 경로를 사용할 수 없습니다."
+
+msgid "API Key"
+msgstr "API 키"
+
+msgid "API error: %1"
+msgstr "API 오류: %1"
+
+msgid "API key is required for %1."
+msgstr "%1에 API 키가 필요합니다."
+
+msgid "API key is required."
+msgstr "API 키는 필수입니다."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "%1의 API 키에는 공백이나 줄 바꿈이 포함될 수 없습니다."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API 키에는 공백이나 줄 바꿈이 포함될 수 없습니다."
+
+msgid "About the Author"
+msgstr "작가 소개"
+
+msgid "Actionable Takeaways"
+msgstr "실행 가능한 핵심"
+
+msgid "Active: %1"
+msgstr "활성: %1"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Add %1"
+msgstr "%1 추가"
+
+msgid "Add %1 Provider"
+msgstr "%1 제공자 추가"
+
+msgid "Add Book Metadata as Context"
+msgstr "책 메타데이터를 컨텍스트로 추가"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "주변 페이지 텍스트를 컨텍스트로 추가"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"메인 메뉴에서 공급자 추가:\n"
+"%1 -> AI 어시스턴트 -> 설정 -> 공급자 API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "추가됨 <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "단어장에 추가됨"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "사전에서 찾아본 모든 단어를 결과가 표시되는 즉시 단어장에 추가합니다."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "책의 하이라이트, 메모 및 AI 노트 콘텐츠를 분석합니다."
+
+msgid "Annotate"
+msgstr "주석 달기"
+
+msgid "Annotation added successfully"
+msgstr "주석이 추가되었습니다"
+
+msgid "Answer"
+msgstr "답변"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"어시스턴트 플러그인 설정을 삭제하시겠습니까?\n"
+"이 작업은 어시스턴트 플러그인을 처음 설치했을 때의 상태로 초기화합니다.\n"
+"\n"
+"configuration.lua는 안전하며, 설정만 삭제됩니다."
+
+msgid "Ask"
+msgstr "질문하기"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "다른 질문하기"
+
+msgid "Ask a Question"
+msgstr "질문하기"
+
+msgid "Ask a general question"
+msgstr "일반 질문하기"
+
+msgid "Ask a question about the highlighted text"
+msgstr "하이라이트된 텍스트에 대해 질문하기"
+
+msgid "Ask anything about this book..."
+msgstr "이 책에 대해 무엇이든 물어보세요..."
+
+msgid "Ask anything..."
+msgstr "무엇이든 물어보세요..."
+
+msgid "Ask the AI a question"
+msgstr "AI에게 질문하기"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "AI에게 열린 책의 첫 부분 텍스트를 바탕으로 책 제목과 저자를 식별하도록 요청합니다."
+
+msgid "Assistant settings are not available."
+msgstr "어시스턴트 설정을 사용할 수 없습니다."
+
+msgid "Attach Prior Text"
+msgstr "이전 텍스트 포함"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "답변을 현재 하이라이트의 도서 노트로 첨부한 후 이 창을 닫습니다"
+
+msgid "Author"
+msgstr "저자"
+
+msgid "Auto"
+msgstr "자동"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "단어를 단어장에 자동 추가"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "오랫동안 읽지 않은 책을 열 때 자동 요약"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "대화를 AI 노트에 자동 저장"
+
+msgid "Base URL"
+msgstr "기본 URL"
+
+msgid "Base URL is required for %1."
+msgstr "%1에 기본 URL이 필요합니다."
+
+msgid "Base URL is required."
+msgstr "기본 URL은 필수입니다."
+
+msgid "Base URL must not contain spaces."
+msgstr "Base URL에는 공백이 포함될 수 없습니다."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "기본 URL은 http:// 또는 https://로 시작해야 합니다."
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "기본 URL (예: https://example.com)"
+
+msgid "Book Analysis"
+msgstr "책 분석"
+
+msgid "Book Info (AI)"
+msgstr "책 정보 (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "책 정보"
+
+msgid "Book Insights"
+msgstr "책 인사이트"
+
+msgid "Book Summary & Recs"
+msgstr "책 요약 및 추천"
+
+msgid "Book metadata updated."
+msgstr "책 메타데이터가 업데이트되었습니다."
+
+msgid "Both Question and Answer are required."
+msgstr "질문과 답변을 모두 입력해야 합니다."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "브랜치/태그 \"%1\"을(를) 찾을 수 없습니다."
+
+msgid "Browse Models"
+msgstr "모델 찾아보기"
+
+msgid "Browse available models from the current provider"
+msgstr "현재 공급자에서 사용 가능한 모델 찾아보기"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"내장 검색은 제공자 네이티브 검색 도구를 사용합니다:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"카드 %1\n"
+"질문: %2\n"
+"답변: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "등장인물"
+
+msgid "Checking for updates..."
+msgstr "업데이트 확인 중..."
+
+msgid "Choose Definition Sections"
+msgstr "정의 섹션 선택"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "메모를 저장할 AI 노트를 선택하세요."
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Composing answer ..."
+msgstr "답변 작성 중 ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "간결 - 짧은 문장으로 답변"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "구성 파일을 찾을 수 없습니다. 먼저 configuration.lua를 설정하세요."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "AI LLM의 응답 언어를 설정합니다. 기본값은 KOReader 인터페이스 언어입니다."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "설정된 AI 노트 폴더에 접근할 수 없습니다: %1"
+
+msgid "Connection test successful."
+msgstr "연결 테스트 성공."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "맥락의 한계"
+
+msgid "Context Settings"
+msgstr "컨텍스트 설정"
+
+msgid "Contextual Connections"
+msgstr "맥락적 연관성"
+
+msgid "Contextual Notes"
+msgstr "맥락 메모"
+
+msgid "Contextual Notes / Reflections"
+msgstr "맥락 메모 / 성찰"
+
+msgid "Continue"
+msgstr "계속"
+
+msgid "Contradictions / Open Questions"
+msgstr "모순 / 미해결 질문"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "대화가 AI 노트에 저장되었습니다"
+
+msgid "Copied to clipboard."
+msgstr "클립보드에 복사되었습니다."
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Copy to Clipboard"
+msgstr "클립보드에 복사"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "핵심 논점"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "핵심 아이디어"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "플래시카드 내보내기에 사용할 고유한 파일 이름을 선택할 수 없습니다."
+
+msgid "Could not close AI note file."
+msgstr "AI 노트 파일을 닫을 수 없습니다."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "AI 노트 폴더를 만들 수 없습니다: %1"
+
+msgid "Could not create AI note."
+msgstr "AI 노트를 만들 수 없습니다."
+
+msgid "Could not create AI note: %1"
+msgstr "AI 노트를 만들 수 없습니다: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSV 파일을 만들 수 없습니다: %1"
+
+msgid "Could not extract text from this book."
+msgstr "이 책에서 텍스트를 추출할 수 없습니다."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSV 파일 쓰기를 완료할 수 없습니다: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "AI 노트 폴더의 목록을 나열할 수 없습니다: %1"
+
+msgid "Could not open AI note file."
+msgstr "AI 노트 파일을 열 수 없습니다."
+
+msgid "Could not parse the identification result."
+msgstr "식별 결과를 분석할 수 없습니다."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"선택한 AI 노트에 저장할 수 없습니다.\n"
+"저장 위치: %1"
+
+msgid "Could not select AI note."
+msgstr "AI 노트를 선택할 수 없습니다."
+
+msgid "Could not write AI note file."
+msgstr "AI 노트 파일을 쓸 수 없습니다."
+
+msgid "Create"
+msgstr "만들기"
+
+msgid "Create an AI note."
+msgstr "AI 노트를 만듭니다."
+
+msgid "Cultural Significance"
+msgstr "문화적 중요성"
+
+msgid "Current Chapter Only"
+msgstr "현재 챕터만"
+
+msgid "Current version:"
+msgstr "현재 버전:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgid "Custom Prompt"
+msgstr "사용자 지정 프롬프트"
+
+msgid "Custom Prompts"
+msgstr "사용자 정의 프롬프트"
+
+msgid "Default"
+msgstr "기본값"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"파일을 삭제하시겠습니까?\n"
+"%1\n"
+"이 작업은 되돌릴 수 없습니다."
+
+msgid "Delete provider %1?"
+msgstr "공급자 %1을(를) 삭제하시겠습니까?"
+
+msgid "Description: %1"
+msgstr "설명: %1"
+
+msgid "Development branch:"
+msgstr "개발 브랜치:"
+
+msgid "Device"
+msgstr "기기"
+
+msgid "Dictionary"
+msgstr "사전"
+
+msgid "Dictionary Language"
+msgstr "사전 언어"
+
+msgid "Dictionary Popup Buttons"
+msgstr "사전 팝업 버튼"
+
+msgid "Dictionary Settings"
+msgstr "사전 설정"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"사전 또는 번역?\n"
+"\n"
+"이 선택 항목은 단어나 짧은 구문으로 보입니다.\n"
+"\n"
+"나중에 설정 > 기타 설정 > '번역'에 대한 스마트 사전 조회에서 변경할 수 있습니다."
+
+msgid "Display name"
+msgstr "표시 이름"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"AI 요약을 원하시나요?\n"
+"%2 지음, %1.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Edit %1"
+msgstr "%1 편집"
+
+msgid "Edit Card %1"
+msgstr "카드 %1 편집"
+
+msgid "Empty Error"
+msgstr "빈 오류"
+
+msgid "Enable Stream Response"
+msgstr "스트리밍 응답 활성화"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "AI로 KOReader 경험을 향상시키세요"
+
+msgid "Enter Model ID"
+msgstr "모델 ID 입력"
+
+msgid "Enter a question before proceeding."
+msgstr "계속하려면 질문을 입력하세요."
+
+msgid "Enter a question to ask the AI."
+msgstr "AI에게 물어볼 질문을 입력하세요."
+
+msgid "Enter a word to look up..."
+msgstr "검색할 단어를 입력하세요..."
+
+msgid "Enter text to search for"
+msgstr "검색할 텍스트 입력"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "시대와 배경"
+
+msgid "Error Correction (If Applicable)"
+msgstr "오류 수정(해당하는 경우)"
+
+msgid "Error Message"
+msgstr "오류 메시지"
+
+msgid "Essential Facts & Conclusions"
+msgstr "핵심 사실과 결론"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "변화와 연관성"
+
+msgid "Example"
+msgstr "예문"
+
+msgid "Explain"
+msgstr "설명"
+
+msgid "Export to AnkiDroid"
+msgstr "AnkiDroid로 내보내기"
+
+msgid "Failed to fetch models"
+msgstr "모델을 불러오지 못했습니다"
+
+msgid "Failed to save provider."
+msgstr "제공자를 저장하지 못했습니다."
+
+msgid "Failed to save search tool."
+msgstr "검색 도구를 저장하지 못했습니다."
+
+msgid "Failed to start subprocess for request"
+msgstr "요청에 대한 하위 프로세스를 시작하지 못했습니다"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"파일이 존재하지 않습니다.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "필터: \"%1\""
+
+msgid "Find"
+msgstr "찾기"
+
+msgid "Find first"
+msgstr "첫 번째 찾기"
+
+msgid "Find next"
+msgstr "다음 찾기"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "플래시카드 %1에 질문이나 답변이 없습니다."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "플래시카드 %1은(는) 올바른 질문-답변 카드가 아닙니다."
+
+msgid "Flashcards"
+msgstr "플래시카드"
+
+msgid "Flashcards exported to %1"
+msgstr "플래시카드를 %1에 내보냈습니다"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "자세한 내용은 GitHub의 'Configuration' 위키 페이지를 방문하세요."
+
+msgid "Full - full definitions"
+msgstr "전체 - 전체 정의"
+
+msgid "Fun Analogy"
+msgstr "재미있는 비유"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "일반 대화"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"일반적으로 하나 이상 선택하지 <b>마세요</b> - 모델과 플랫폼에 맞는 매개변수를 하나 선택하세요. 잘못된 매개변수는 API 오류를 일으킬 수 있습니다. \n"
+"\n"
+"선택한 값은 구성의 additional_parameters를 덮어씁니다. 선택한 옵션의 키가 같으면 목록에서 마지막 것만 사용됩니다."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "제공된 텍스트에서 간결한 질문-답변 플래시카드를 생성합니다."
+
+msgid "Genre"
+msgstr "장르"
+
+msgid "Grammar"
+msgstr "문법"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "핸들러 %1은(는) 공급자 %2에서 사용할 수 없습니다."
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "%1에 대한 핸들러를 찾을 수 없습니다. configuration.lua 파일을 확인하세요."
+
+msgid "Highlight & Note Analysis"
+msgstr "하이라이트 및 메모 분석"
+
+msgid "Highlight functionality not available"
+msgstr "하이라이트 기능을 사용할 수 없습니다."
+
+msgid "Highlighted text:"
+msgstr "하이라이트된 텍스트:"
+
+msgid "Historical Context"
+msgstr "역사적 맥락"
+
+msgid "Historical and Cultural Context"
+msgstr "역사적·문화적 배경"
+
+msgid "Identify (AI)"
+msgstr "식별 (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "이 책 식별하기"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"실시간 웹 검색 결과로 응답 정확도를 향상시킵니다. \n"
+"참고: 더 많은 토큰 사용량과 추가 API 비용이 발생합니다."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "열린 책의 첫 부분 텍스트에서 제목과 저자를 추론하여 사용자 지정 메타데이터로 저장합니다."
+
+msgid "Integrated Summary"
+msgstr "통합 요약"
+
+msgid "Invalid AI note entry."
+msgstr "잘못된 AI 노트 항목입니다."
+
+msgid "Invalid AI note filename."
+msgstr "AI 노트 파일 이름이 잘못되었습니다."
+
+msgid "Justify"
+msgstr "양쪽 정렬"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "사전 답변을 짧게 유지: 섹션당 최대 한두 문장."
+
+msgid "Key Points"
+msgstr "핵심 요점"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "핵심 요점"
+
+msgid "Large Streaming Window"
+msgstr "큰 스트리밍 창"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "%1시간 전에 마지막으로 읽었습니다."
+
+msgid "Latest version:"
+msgstr "최신 버전:"
+
+msgid "Leave blank to use: %1"
+msgstr "비워 두면 사용: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "이 필드를 비워 두면 UI 언어를 사용합니다: %1"
+
+msgid "Left to Right"
+msgstr "왼쪽에서 오른쪽"
+
+msgid "Locations"
+msgstr "장소"
+
+msgid "Look Up"
+msgstr "찾기"
+
+msgid "Main Themes"
+msgstr "주요 주제"
+
+msgid "Markdown Engine"
+msgstr "마크다운 엔진"
+
+msgid "Meaning & Usage"
+msgstr "의미 및 용법"
+
+msgid "Metadata could not be saved."
+msgstr "메타데이터를 저장할 수 없습니다."
+
+msgid "Minimalist Mode"
+msgstr "미니멀 모드"
+
+msgid "Model"
+msgstr "모델"
+
+msgid "Model Built-In"
+msgstr "모델 내장"
+
+msgid "Model reset: %1"
+msgstr "모델 초기화: %1"
+
+msgid "Model: %1"
+msgstr "모델: %1"
+
+msgid "Models"
+msgstr "모델"
+
+msgid "Models: %1"
+msgstr "모델: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "모델: %1 (일치)"
+
+msgid "Multiple AI Notes"
+msgstr "여러 AI 노트"
+
+msgid "Narrative element in focus:"
+msgstr "초점이 맞춰진 서사 요소:"
+
+msgid "New AI Note"
+msgstr "새 AI 노트"
+
+msgid "New AI Note..."
+msgstr "새 AI 노트..."
+
+msgid "No"
+msgstr "아니요"
+
+msgid "No AI Notes folder is set."
+msgstr "AI 노트 폴더가 설정되어 있지 않습니다."
+
+msgid "No AI notes yet"
+msgstr "아직 AI 노트가 없습니다"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "활성 공급자가 구성되어 있지 않습니다. 설정에서 추가하세요."
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI 노트에 사용할 기본 폴더가 없습니다."
+
+msgid "No book is open."
+msgstr "열려 있는 책이 없습니다."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "열려 있는 책이 없습니다. 파일 관리자에서 책을 길게 눌러 책 정보 (AI)를 선택하세요."
+
+msgid "No cards remain. Close this preview."
+msgstr "남은 카드가 없습니다. 이 미리보기를 닫으세요."
+
+msgid "No common parameters are available for handler %1."
+msgstr "모델"
+
+msgid "No folder is available for the flashcard export."
+msgstr "플래시카드 내보내기에 사용할 수 있는 폴더가 없습니다."
+
+msgid "No highlight to annotate"
+msgstr "주석을 달 하이라이트가 없습니다"
+
+msgid "No models available."
+msgstr "사용 가능한 모델이 없습니다."
+
+msgid "No models matching \"%1\"."
+msgstr "\"%1\"에 해당하는 모델이 없습니다."
+
+msgid "No path is available for the default AI note."
+msgstr "기본 AI 노트에 사용할 경로가 없습니다."
+
+msgid "No response received."
+msgstr "응답을 받지 못했습니다."
+
+msgid "No text left to annotate"
+msgstr "주석을 달 텍스트가 남아 있지 않습니다"
+
+msgid "No text selected"
+msgstr "선택된 텍스트 없음"
+
+msgid "No text to annotate"
+msgstr "주석을 달 텍스트가 없습니다"
+
+msgid "No valid custom prompt found"
+msgstr "유효한 사용자 정의 프롬프트를 찾을 수 없습니다."
+
+msgid "No word to add"
+msgstr "추가할 단어가 없습니다"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Not found."
+msgstr "찾을 수 없습니다."
+
+msgid "OK"
+msgstr "확인"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA 업데이트 완료.\n"
+" 다시 시작해야 합니다."
+
+msgid "OTA Update"
+msgstr "OTA 업데이트"
+
+msgid "OTA update canceled."
+msgstr "OTA 업데이트가 취소되었습니다."
+
+msgid "OTA update failed: %1"
+msgstr "OTA 업데이트 실패: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA 업데이트 실패: 잘못된 입력 %1입니다. 브랜치, 태그, user/repo 또는 user/repo@branch를 사용하세요."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "이 스위치는 내장 'Translate' 동작(\"Use AI Assistant for 'Translate'\"로 대체되는 동작)에만 적용됩니다. 결과 창 대신 선택 영역에 대한 새 하이라이트의 노트로 결과가 저장되어 그 위에 작은 플로팅 오버레이로 표시됩니다. 어시스턴트 자체의 Translate 버튼은 항상 결과 창을 엽니다. 저장에 실패하면 평소대로 결과 창이 열립니다."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "책 컨텍스트를 사용하도록 설정된 프롬프트에서만 사용됩니다(기본값: 설명, 역사적 배경, 요약, 핵심 포인트, ELI5). 활성화하면 강조 표시된 페이지와 인접 페이지의 텍스트가 배경 참조 자료로 AI에 전송됩니다. 텍스트를 선택해야 하며 토큰 사용량이 증가합니다."
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Open conflict or mystery:"
+msgstr "해결되지 않은 갈등 또는 미스터리:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI 호환 Chat Completions API"
+
+msgid "Other Settings"
+msgstr "기타 설정"
+
+msgid "Outstanding questions:"
+msgstr "남아 있는 질문:"
+
+msgid "Page"
+msgstr "페이지"
+
+msgid "Parts of Speech & Tenses"
+msgstr "품사와 시제"
+
+msgid "Pick one via Browse Models"
+msgstr "모델 찾아보기로 선택하세요"
+
+msgid "Platform"
+msgstr "플랫폼"
+
+msgid "Please enter a note before saving."
+msgstr "저장하기 전에 메모를 입력하세요."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "리캡을 요청하기 전에 이 책을 열고 읽기를 시작하세요."
+
+msgid "Plot Summary"
+msgstr "줄거리 요약"
+
+msgid "Plugin is not configured."
+msgstr "플러그인이 구성되지 않았습니다."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "책 컨텍스트를 사용하도록 설정된 프롬프트 앞에 책 메타데이터(제목, 저자, 챕터를 포함한 현재 읽기 위치)를 추가합니다(기본값: 설명, 역사적 배경, 요약, 핵심 포인트, ELI5). 프롬프트별 동작은 구성 파일에서 use_book_context로 재정의할 수 있습니다."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI 사전 섹션의 사전 설정 목록입니다."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "지배적인 감정 상태/분위기:"
+
+msgid "Pronunciation"
+msgstr "발음"
+
+msgid "Protagonist's current objective:"
+msgstr "주인공의 현재 목표:"
+
+msgid "Protocol: %1"
+msgstr "프로토콜: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "제공자 %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "제공자 %1 구성되지 않음"
+
+msgid "Provider API"
+msgstr "공급자 API"
+
+msgid "Provider Name"
+msgstr "공급자 이름"
+
+msgid "Provider data not initialized."
+msgstr "공급자 데이터가 초기화되지 않았습니다."
+
+msgid "Provider name is required."
+msgstr "공급자 이름은 필수입니다."
+
+msgid "Provider not found."
+msgstr "공급자를 찾을 수 없습니다."
+
+msgid "Provider record must be a table."
+msgstr "공급자 레코드는 테이블이어야 합니다."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "%1에 대한 공급자 설정을 찾을 수 없습니다. configuration.lua 파일을 확인하세요."
+
+msgid "Providers and Models"
+msgstr "공급자 및 모델"
+
+msgid "Publication Date"
+msgstr "출판일"
+
+msgid "Publisher"
+msgstr "출판사"
+
+msgid "Purge"
+msgstr "초기화"
+
+msgid "Purge Settings"
+msgstr "설정 초기화"
+
+msgid "Question"
+msgstr "질문"
+
+msgid "Quick Note"
+msgstr "빠른 메모"
+
+msgid "Quick note saved successfully"
+msgstr "빠른 메모가 성공적으로 저장되었습니다"
+
+msgid "Re-immersion"
+msgstr "재몰입"
+
+msgid "Reader settings are not available."
+msgstr "리더 설정을 사용할 수 없습니다."
+
+msgid "Reading progress"
+msgstr "읽기 진행률"
+
+msgid "Reasoning Option"
+msgstr "추론 옵션"
+
+msgid "Reasoning Options - %1"
+msgstr "추론 옵션 - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "요약"
+
+msgid "Recap (AI)"
+msgstr "리캡 (AI)"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Remove Card %1?"
+msgstr "카드 %1을(를) 삭제할까요?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "하이라이트 메뉴에서 [%s]을(를) 제거하시겠습니까?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "제거됨 <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "사용자가 요청을 취소했습니다."
+
+msgid "Request cancelled by user."
+msgstr "사용자가 요청을 취소했습니다."
+
+msgid "Request failed: %1"
+msgstr "요청 실패: %1"
+
+msgid "Reset"
+msgstr "초기화"
+
+msgid "Reset Assistant Settings"
+msgstr "어시스턴트 설정 초기화"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"모든 assistant.koplugin 설정을 초기화하시겠습니까?\n"
+"\n"
+"이 작업은 플러그인을 공장 기본값으로 복원합니다. 설정 UI를 통해 추가된 공급자, API 키 및 검색 도구 자격 증명이 제거됩니다.\n"
+"configuration.lua 파일은 보존됩니다."
+
+msgid "Response Font: %1"
+msgstr "응답 글꼴: %1"
+
+msgid "Response Settings"
+msgstr "응답 설정"
+
+msgid "Response Text Font Size"
+msgstr "응답 텍스트 글꼴 크기"
+
+msgid "Right to Left"
+msgstr "오른쪽에서 왼쪽"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "역할 및 기능"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"짧은 선택 항목을 번역기 대신 AI 사전으로 보냅니다.\n"
+"\n"
+"- 짧은 것으로 간주: 최대 5단어, 단어 구분자가 없는 CJK\n"
+"  텍스트의 경우 최대 8자.\n"
+"- 짧은 선택 항목은 AI 사전을 열고, 더 긴 선택 항목은\n"
+"  평소처럼 번역됩니다."
+
+msgid "Runtime"
+msgstr "런타임"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Save conversation to"
+msgstr "대화 저장 위치"
+
+msgid "Saved as Annotation"
+msgstr "주석으로 저장됨"
+
+msgid "Saved to: %1"
+msgstr "저장 위치: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "대화를 AI 노트에 저장합니다"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "단어를 단어장에 저장합니다"
+
+msgid "Scroll"
+msgstr "스크롤"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Search Models"
+msgstr "모델 검색"
+
+msgid "Search keywords are empty."
+msgstr "검색 키워드가 비어 있습니다."
+
+msgid "Search tool data not initialized."
+msgstr "검색 도구 데이터가 초기화되지 않았습니다."
+
+msgid "Search tool not found."
+msgstr "검색 도구를 찾을 수 없습니다."
+
+msgid "Search tool record must be a table."
+msgstr "검색 도구 레코드는 테이블이어야 합니다."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "%1(으)로 검색 중 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "AI 노트 선택"
+
+msgid "Select a model:"
+msgstr "모델 선택:"
+
+msgid "Set"
+msgstr "설정"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"책 메타데이터를 설정할까요?\n"
+"제목: %1\n"
+"저자: %2"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Show Follow-up Questions"
+msgstr "후속 질문 표시"
+
+msgid "Show Highlighted Text at Top"
+msgstr "상단에 강조 표시 텍스트 표시"
+
+msgid "Show Reasoning"
+msgstr "추론 과정 표시"
+
+msgid "Show Reasoning Text"
+msgstr "추론 텍스트 표시"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "AI 응답에 추론(깊은 사고 과정)이 포함된 경우 표시합니다."
+
+msgid "Show follow up questions related to the response content."
+msgstr "응답 내용과 관련된 후속 질문을 표시합니다."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "답변만 표시합니다. 사용자/어시스턴트 제목, 첫 번째 버튼 행, 추론, 후속 질문이 모두 표시되지 않습니다. 닫기 옆에 답변 자체에 대한 작업(주석 달기, 단어장)만 유지합니다. 활성화하면 추론 텍스트와 후속 질문이 꺼집니다."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "프롬프트가 가리킨 텍스트를 질문 위, 해당 턴의 맨 위에 별도의 블록으로 표시하여 원문과 답변을 비교할 수 있게 합니다. 그러면 질문 말풍선에서는 해당 텍스트를 더 이상 반복하지 않습니다."
+
+msgid "Similar Books Recommendations"
+msgstr "비슷한 책 추천"
+
+msgid "Simplify"
+msgstr "쉽게 설명"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "'번역'에 대한 스마트 사전 조회"
+
+msgid "Standard - standard definitions"
+msgstr "표준 - 표준 정의"
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "Stopped Reason: "
+msgstr "중지 사유: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "스트리밍 텍스트 자동 스크롤"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "콘텐츠와 도구 호출 없이 스트리밍이 종료되었습니다."
+
+msgid "Stream failed with no error message."
+msgstr "오류 메시지 없이 스트리밍이 실패했습니다."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "구조와 절"
+
+msgid "Summarize"
+msgstr "요약"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "하이라이트 및 메모를 활용한 요약"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "하이라이트와 메모를 활용한 책 요약."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "책 요약, 작가 소개, 역사적 배경, 그리고 설명이 포함된 유사 도서 추천 목록."
+
+msgid "Switch"
+msgstr "전환"
+
+msgid "Synonyms"
+msgstr "동의어"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "빠른 메모 작성"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "AI 노트에 저장할 빠른 메모를 작성하세요."
+
+msgid "Tap a card to edit or remove it."
+msgstr "카드를 탭하여 편집하거나 삭제하세요."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "용어 X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "용어 및 개념"
+
+msgid "Test"
+msgstr "테스트"
+
+msgid "Text Appearance"
+msgstr "텍스트 모양"
+
+msgid "Text Direction: %1"
+msgstr "텍스트 방향: %1"
+
+msgid "Text Size: %1"
+msgstr "글꼴 크기: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "텍스트가 클립보드에 복사되었습니다."
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI 응답에 잘못된 플래시카드 JSON이 포함되어 있습니다."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI 응답에 플래시카드가 너무 많이 포함되어 있습니다."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI 응답에 플래시카드가 포함되어 있지 않습니다."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI 응답에 유효한 플래시카드 데이터가 포함되어 있지 않습니다."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "내장 'Translate'는 결과를 주석으로 저장하고 작은 오버레이로 표시합니다."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "%1에 대한 핸들러를 찾을 수 없습니다. api_handlers 디렉터리에 핸들러가 있는지 확인하세요."
+
+msgid "The model could not identify this book."
+msgstr "모델이 이 책을 식별할 수 없습니다."
+
+msgid "Thinking ..."
+msgstr "생각 중 ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "파일 관리자에서는 이 책의 텍스트를 읽을 수 없습니다. 책을 열고 '이 책 식별' 기능을 사용하세요."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "이 버튼은 강조 표시된 텍스트로 빠른 메모를 만듭니다."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"이 파일은 %2입니다:\n"
+"\n"
+"%1\n"
+"\n"
+"정말 열겠습니까?\n"
+"\n"
+"큰 파일을 여는 데 시간이 걸릴 수 있습니다."
+
+msgid "This is a custom prompt"
+msgstr "사용자 정의 프롬프트입니다."
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 단어나 구문 단위로 설명하는, 책을 인식하는 사전 역할을 합니다."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "이 프롬프트는 강조 표시된 텍스트의 문법을 분석하여 구조와 문법 오류에 대한 자세한 설명을 제공합니다."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "이 프롬프트는 강조 표시된 텍스트의 어휘를 분석하여 어려운 단어를 찾아내고 정의, 동의어, 사용 예를 제공합니다."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "이 프롬프트는 문학 작품 속 단어나 구절에 대해 문맥을 고려한 정의를 생성하는 체계적인 시스템을 만듭니다. 강조 표시된 용어를 주변 텍스트 안에서 분석하여 문자 그대로의 의미와 맥락적 중요성을 모두 담아내는 세밀한 설명을 제공합니다."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 다섯 살 아이에게 설명하듯 풀어서, 복잡한 개념을 이해하기 쉬운 용어로 단순화합니다."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 자세히 설명하여 명확성과 이해를 돕습니다."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "이 프롬프트는 강조 표시된 텍스트에서 핵심 요점을 추출하여 명확하고 체계적으로 나열합니다."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 바탕으로 사실적 정확성과 중립성을 보장하는 포괄적인 Wikipedia 스타일 문서를 생성합니다."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "이 프롬프트는 강조 표시된 텍스트에 대한 자세한 역사적 맥락을 제공하여 그 중요성과 배경을 설명합니다."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 이해하기 쉽도록 단순화합니다."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 요약하여 주요 내용과 핵심 세부 사항을 담아냅니다."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "이 프롬프트는 강조 표시된 텍스트를 다른 언어로 번역합니다."
+
+msgid "Timeline"
+msgstr "타임라인"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "팁: 포크(기본 브랜치)의 경우 user/repo를, 특정 브랜치나 태그의 경우 user/repo@branch를 입력하세요."
+
+msgid "Title"
+msgstr "제목"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "제목 또는 저자 메타데이터가 없거나 불완전하여 AI 결과가 부정확할 수 있습니다. 먼저 식별 (AI)을 사용하여 설정하세요."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid에서 가져오려면 다음 위치의 TSV 파일을 선택하세요:\n"
+"%1\n"
+"\n"
+"구분 기호를 탭(Tab)으로 설정하고, Basic 노트 유형을 선택한 뒤 필드 1을 앞면(Front), 필드 2를 뒷면(Back)에 매핑하고 덱을 선택하여 가져오세요. 파일에는 헤더 행이 없으며, 각 행이 하나의 카드입니다."
+
+msgid "To-Do / Action Items"
+msgstr "할 일 / 실행 항목"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "도구 호출 라운드가 너무 많아 중단합니다."
+
+msgid "Tool call did not include id."
+msgstr "도구 호출에 id가 포함되지 않았습니다."
+
+msgid "Tool call did not include search keywords."
+msgstr "도구 호출에 검색 키워드가 포함되지 않았습니다."
+
+msgid "Translate"
+msgstr "번역"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "번역 (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "AI로 책 설명을 번역합니다."
+
+msgid "Translation"
+msgstr "번역"
+
+msgid "Type your question here"
+msgstr "질문을 입력하세요"
+
+msgid "Type your question here..."
+msgstr "여기에 질문을 입력하세요..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "알 수 없는 저자"
+
+msgid "Unknown Title"
+msgstr "알 수 없는 제목"
+
+msgid "Unknown error"
+msgstr "알 수 없는 오류"
+
+msgid "Unknown search tool: %1"
+msgstr "알 수 없는 검색 도구: %1"
+
+msgid "Unsupported API protocol."
+msgstr "지원되지 않는 API 프로토콜입니다."
+
+msgid "Update"
+msgstr "업데이트"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"사용 팁\n"
+"\n"
+"선택:\n"
+"책에서 텍스트(또는 단어)를 강조한 후, 나타난 메뉴에서 [AI 어시스턴트]를 누르세요.\n"
+"\n"
+"길게 누르기:\n"
+"- 프롬프트 버튼에서: 하이라이트 메뉴에 추가합니다.\n"
+"- 하이라이트 메뉴 버튼에서: 제거합니다.\n"
+"- 닫기 버튼에서: 한 단계로 책으로 돌아갑니다.\n"
+"\n"
+"초길게 누르기(3초 이상):\n"
+"책의 단어 하나에서 하이라이트 메뉴를 표시합니다(사전 대신).\n"
+"\n"
+"멀티 스와이프(예: %1, %2, %3):\n"
+"결과 대화상자에서 닫습니다(닫기 버튼이 멀리 있으므로).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "'번역'에 AI 어시스턴트 사용"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "X-Ray 및 요약에 책 본문 사용"
+
+msgid "Use web search"
+msgstr "웹 검색 사용"
+
+msgid "User:"
+msgstr "사용자:"
+
+msgid "Version Info"
+msgstr "버전 정보"
+
+msgid "View"
+msgstr "보기"
+
+msgid "Vocabulary"
+msgstr "어휘"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "단어장"
+
+msgid "Waiting for the model ..."
+msgstr "모델 대기 중 ..."
+
+msgid "Web Search"
+msgstr "웹 검색"
+
+msgid "Web Search %1 %2"
+msgstr "웹 검색 %1 %2"
+
+msgid "WebSearch API"
+msgstr "웹 검색 API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "정의"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "활성화하면 요약 및 X-Ray 기능이 현재 읽기 위치까지의 책 본문을 자동으로 컨텍스트에 포함합니다. 이는 책 수준 기능에만 적용되며 하이라이트 메뉴 프롬프트에는 영향을 주지 않고, 토큰 사용량을 크게 증가시킵니다."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "줄거리가 중단된 지점:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "단어 형태 및 표제어"
+
+msgid "Word Origin"
+msgstr "어원"
+
+msgid "Write a question"
+msgstr "질문 작성하기"
+
+msgid "Write an answer"
+msgstr "답변 작성하기"
+
+msgid "Write quick notes here"
+msgstr "여기에 빠른 메모를 작성하세요"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "이 책을 이제 막 시작하셨습니다(3% 미만 진행). 먼저 읽기 시작하는 것이 좋을 수 있습니다. 그래도 AI Recap을 원하시나요?"
+
+msgid "Your API key"
+msgstr "내 API 키"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "구성 파일에 정의된 나만의 프롬프트"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "archive는 유효한 assistant.koplugin 패키지가 아닙니다"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "브랜치, 태그, user/repo 또는 user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: 모델 제공자가 유효하지 않습니다."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "예: google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: 반환된 데이터를 파싱하지 못했습니다."
+
+msgid "invalid repository or branch/tag"
+msgstr "잘못된 저장소 또는 브랜치/태그"

@@ -1,0 +1,1749 @@
+# Indonesian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 03:45+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: Bahasa Indonesia (AI translation)\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " - p. %1/%2"
+msgstr " - hlm. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Ringkasan \"X-Ray\" untuk sebuah buku, disusun dalam bagian-bagian tertentu seperti Karakter, Lokasi, Tema, Istilah & Konsep, Linimasa, dan Re-immersion."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Anda mungkin tertarik dengan topik-topik ini:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - pilih tindakan"
+
+msgid "%1 handler does not support connection testing"
+msgstr "Penangan %1 tidak mendukung pengujian koneksi"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Translate' sebagai Anotasi"
+
+msgid "(No response)"
+msgstr "(Tidak ada respons)"
+
+msgid "(empty response body)"
+msgstr "(isi respons kosong)"
+
+msgid "(none)"
+msgstr "(tidak ada)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Tambahkan tombol ini ke Menu Sorotan?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Berkas Catatan AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API Sibuk</b>\n"
+"Percobaan %1/%2 ... Coba lagi dalam (%d dtk)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Kesalahan API</b>\n"
+"%1\n"
+"\n"
+"<b>Penyedia:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Coba penyedia lain di dialog pengaturan."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API mengembalikan error</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API tidak mengembalikan jawaban yang dapat digunakan</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Menganalisis konteks buku untuk Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Ajukan pertanyaan tentang buku ini:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Tidak dapat mengakses folder bawaan untuk log: %1</b>\n"
+"Menggunakan lokasi asli."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detail:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Mengunduh ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Cabang/Tag: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Kesalahan:</b> Tidak ada flashcard yang diterima"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Kesalahan:</b> Tidak ada respons yang diterima"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Mengambil model...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Menginstal %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Balasan model:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Belum ada penyedia yang disiapkan.</b>\n"
+"Silakan tambahkan penyedia di Pengaturan atau configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parameter</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Penalaran (tanpa jawaban akhir)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Penalaran:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Permintaan</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Respons</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Menguji koneksi...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Jenis fitur tidak dikenal:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Versi baru dari plugin %1 (%2) tersedia. Silakan perbarui!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Ringkasan yang sangat singkat dan bebas spoiler dari buku hingga progres membaca saat ini."
+
+msgid "AI Assistant"
+msgstr "Asisten AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Asisten AI: Gagal memeriksa pembaruan: %1"
+
+msgid "AI Dictionary"
+msgstr "Kamus AI"
+
+msgid "AI Language: "
+msgstr "Bahasa AI: "
+
+msgid "AI Note Name"
+msgstr "Nama Catatan AI"
+
+msgid "AI Notes"
+msgstr "Catatan AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Catatan AI (Log Percakapan AI)"
+
+msgid "AI Notes Folder"
+msgstr "Folder Catatan AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Folder Catatan AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Pengaturan Catatan AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Jalur folder Catatan AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Catatan AI adalah log percakapan Anda: jawaban AI dan catatan cepat ditambahkan ke dalamnya. Anda dapat membuat beberapa catatan AI untuk mengatur log Anda."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Jalur Catatan AI bukan sebuah direktori: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Gagal menyimpan Catatan AI. Melanjutkan..."
+
+msgid "AI Notes: %1"
+msgstr "Catatan AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Rekap AI akan diaktifkan saat buku yang lama tidak dibaca dibuka berikutnya."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Rekap AI"
+
+msgid "AI Response Language"
+msgstr "Bahasa Respons AI"
+
+msgid "AI Response Language Setting"
+msgstr "Pengaturan Bahasa Respons AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Term X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia AI"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI sedang merespons"
+
+msgid "AI note name cannot be empty."
+msgstr "Nama catatan AI tidak boleh kosong."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Nama catatan AI tidak boleh mengandung '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Nama catatan AI tidak boleh mengandung pemisah jalur."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Nama catatan AI tidak boleh diakhiri dengan spasi atau titik."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Nama catatan AI mengandung karakter yang tidak didukung oleh sistem berkas."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Nama catatan AI dicadangkan oleh sistem berkas."
+
+msgid "AI note name must be text."
+msgstr "Nama catatan AI harus berupa teks."
+
+msgid "AI note path is not a file: %1"
+msgstr "Jalur catatan AI bukan berkas: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Jalur catatan AI tidak tersedia."
+
+msgid "API Key"
+msgstr "Kunci API"
+
+msgid "API error: %1"
+msgstr "Error API: %1"
+
+msgid "API key is required for %1."
+msgstr "Kunci API diperlukan untuk %1."
+
+msgid "API key is required."
+msgstr "Kunci API wajib diisi."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Kunci API tidak boleh berisi spasi atau jeda baris untuk %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Kunci API tidak boleh berisi spasi atau jeda baris."
+
+msgid "About the Author"
+msgstr "Tentang Penulis"
+
+msgid "Actionable Takeaways"
+msgstr "Poin Tindak Lanjut"
+
+msgid "Active: %1"
+msgstr "Aktif: %1"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Add %1"
+msgstr "Tambah %1"
+
+msgid "Add %1 Provider"
+msgstr "Tambah Penyedia %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Tambahkan Metadata Buku sebagai Konteks"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Tambahkan Teks Halaman Sekitar sebagai Konteks"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Tambahkan penyedia dari menu utama:\n"
+"%1 -> AI Assistant -> Pengaturan -> Penyedia API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Ditambahkan <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Ditambahkan ke pembuat kosakata"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Menambahkan setiap kata yang Anda cari di kamus ke Vocabulary Builder begitu hasilnya muncul."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Analisis sorotan, catatan, dan konten Catatan AI Anda dari buku ini."
+
+msgid "Annotate"
+msgstr "Beri anotasi"
+
+msgid "Annotation added successfully"
+msgstr "Anotasi berhasil ditambahkan"
+
+msgid "Answer"
+msgstr "Jawaban"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Apakah Anda yakin ingin menghapus setelan plugin asisten?\n"
+"Ini mengembalikan plugin asisten ke status saat pertama kali Anda memasangnya.\n"
+"\n"
+"configuration.lua aman, hanya setelannya yang dihapus."
+
+msgid "Ask"
+msgstr "Tanya"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Ajukan Pertanyaan Lain"
+
+msgid "Ask a Question"
+msgstr "Ajukan Pertanyaan"
+
+msgid "Ask a general question"
+msgstr "Ajukan pertanyaan umum"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Ajukan pertanyaan tentang teks yang disorot"
+
+msgid "Ask anything about this book..."
+msgstr "Tanyakan apa saja tentang buku ini..."
+
+msgid "Ask anything..."
+msgstr "Tanyakan apa saja..."
+
+msgid "Ask the AI a question"
+msgstr "Ajukan pertanyaan ke AI"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Minta AI mengidentifikasi judul dan penulis buku yang sedang dibuka dari teks awalnya."
+
+msgid "Assistant settings are not available."
+msgstr "Pengaturan asisten tidak tersedia."
+
+msgid "Attach Prior Text"
+msgstr "Lampirkan Teks Sebelumnya"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Lampirkan jawaban sebagai catatan buku pada sorotan saat ini, lalu tutup jendela ini"
+
+msgid "Author"
+msgstr "Penulis"
+
+msgid "Auto"
+msgstr "Otomatis"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Tambahkan Kata ke Vocabulary Builder Secara Otomatis"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Rekap otomatis saat membuka buku yang lama tidak dibaca"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Simpan Otomatis Percakapan ke Catatan AI"
+
+msgid "Base URL"
+msgstr "URL Dasar"
+
+msgid "Base URL is required for %1."
+msgstr "URL dasar diperlukan untuk %1."
+
+msgid "Base URL is required."
+msgstr "URL dasar wajib diisi."
+
+msgid "Base URL must not contain spaces."
+msgstr "URL Dasar tidak boleh berisi spasi."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "URL dasar harus diawali dengan http:// atau https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "URL dasar, mis. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Analisis Buku"
+
+msgid "Book Info (AI)"
+msgstr "Info Buku (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Informasi Buku"
+
+msgid "Book Insights"
+msgstr "Wawasan Buku"
+
+msgid "Book Summary & Recs"
+msgstr "Ringkasan Buku & Rekomendasi"
+
+msgid "Book metadata updated."
+msgstr "Metadata buku diperbarui."
+
+msgid "Both Question and Answer are required."
+msgstr "Pertanyaan dan Jawaban wajib diisi."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Cabang/Tag \"%1\" tidak ditemukan."
+
+msgid "Browse Models"
+msgstr "Jelajahi Model"
+
+msgid "Browse available models from the current provider"
+msgstr "Jelajahi model yang tersedia dari penyedia saat ini"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Pencarian bawaan menggunakan alat pencarian native dari penyedia:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kartu %1\n"
+"Pertanyaan: %2\n"
+"Jawaban: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Tokoh"
+
+msgid "Checking for updates..."
+msgstr "Memeriksa pembaruan..."
+
+msgid "Choose Definition Sections"
+msgstr "Pilih Bagian Definisi"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Pilih catatan AI tempat catatan Anda disimpan."
+
+msgid "Clear"
+msgstr "Bersihkan"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Composing answer ..."
+msgstr "Menyusun jawaban ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Ringkas - balas dengan kalimat pendek"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfigurasi tidak ditemukan. Silakan atur configuration.lua terlebih dahulu."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Konfigurasikan bahasa respons dari AI LLM. Bawaan menggunakan bahasa antarmuka KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Folder Catatan AI yang dikonfigurasi tidak dapat diakses: %1"
+
+msgid "Connection test successful."
+msgstr "Uji koneksi berhasil."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Keterbatasan Konteks"
+
+msgid "Context Settings"
+msgstr "Pengaturan Konteks"
+
+msgid "Contextual Connections"
+msgstr "Keterkaitan Kontekstual"
+
+msgid "Contextual Notes"
+msgstr "Catatan Kontekstual"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Catatan Kontekstual / Refleksi"
+
+msgid "Continue"
+msgstr "Lanjutkan"
+
+msgid "Contradictions / Open Questions"
+msgstr "Kontradiksi / Pertanyaan Terbuka"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Percakapan disimpan ke Catatan AI"
+
+msgid "Copied to clipboard."
+msgstr "Disalin ke papan klip."
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Copy to Clipboard"
+msgstr "Salin ke Papan Klip"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Argumen Inti"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Ide Inti"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Tidak dapat memilih nama berkas yang unik untuk ekspor flashcard."
+
+msgid "Could not close AI note file."
+msgstr "Tidak dapat menutup berkas catatan AI."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Tidak dapat membuat folder Catatan AI: %1"
+
+msgid "Could not create AI note."
+msgstr "Tidak dapat membuat catatan AI."
+
+msgid "Could not create AI note: %1"
+msgstr "Tidak dapat membuat catatan AI: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Tidak dapat membuat berkas TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Tidak dapat mengekstrak teks dari buku ini."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Tidak dapat menyelesaikan penulisan berkas TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Tidak dapat menampilkan isi folder Catatan AI: %1"
+
+msgid "Could not open AI note file."
+msgstr "Tidak dapat membuka berkas catatan AI."
+
+msgid "Could not parse the identification result."
+msgstr "Tidak dapat mengurai hasil identifikasi."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Tidak dapat menyimpan ke catatan AI yang dipilih.\n"
+"Disimpan ke: %1"
+
+msgid "Could not select AI note."
+msgstr "Tidak dapat memilih catatan AI."
+
+msgid "Could not write AI note file."
+msgstr "Tidak dapat menulis berkas catatan AI."
+
+msgid "Create"
+msgstr "Buat"
+
+msgid "Create an AI note."
+msgstr "Buat catatan AI."
+
+msgid "Cultural Significance"
+msgstr "Signifikansi Budaya"
+
+msgid "Current Chapter Only"
+msgstr "Hanya Bab Saat Ini"
+
+msgid "Current version:"
+msgstr "Versi saat ini:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Kustom"
+
+msgid "Custom Prompt"
+msgstr "Prompt Kustom"
+
+msgid "Custom Prompts"
+msgstr "Prompt Kustom"
+
+msgid "Default"
+msgstr "Bawaan"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Hapus file?\n"
+"%1\n"
+"Operasi ini tidak dapat dibatalkan."
+
+msgid "Delete provider %1?"
+msgstr "Hapus penyedia %1?"
+
+msgid "Description: %1"
+msgstr "Deskripsi: %1"
+
+msgid "Development branch:"
+msgstr "Cabang pengembangan:"
+
+msgid "Device"
+msgstr "Perangkat"
+
+msgid "Dictionary"
+msgstr "Kamus"
+
+msgid "Dictionary Language"
+msgstr "Bahasa Kamus"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Tombol Popup Kamus"
+
+msgid "Dictionary Settings"
+msgstr "Pengaturan Kamus"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Kamus atau Terjemahan?\n"
+"\n"
+"Pilihan ini tampak seperti kata atau frasa pendek.\n"
+"\n"
+"Anda dapat mengubahnya nanti di Pengaturan > Pengaturan Lain > Pencarian Kamus Pintar untuk 'Terjemahkan'."
+
+msgid "Display name"
+msgstr "Nama tampilan"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Apakah Anda ingin Rekap AI?\n"
+"Untuk %1 oleh %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Edit %1"
+msgstr "Edit %1"
+
+msgid "Edit Card %1"
+msgstr "Edit Kartu %1"
+
+msgid "Empty Error"
+msgstr "Kesalahan Kosong"
+
+msgid "Enable Stream Response"
+msgstr "Aktifkan Respons Streaming"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Tingkatkan pengalaman KOReader Anda dengan AI"
+
+msgid "Enter Model ID"
+msgstr "Masukkan ID Model"
+
+msgid "Enter a question before proceeding."
+msgstr "Masukkan pertanyaan sebelum melanjutkan."
+
+msgid "Enter a question to ask the AI."
+msgstr "Masukkan pertanyaan untuk diajukan ke AI."
+
+msgid "Enter a word to look up..."
+msgstr "Masukkan kata untuk dicari..."
+
+msgid "Enter text to search for"
+msgstr "Masukkan teks yang ingin dicari"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Era & Latar Belakang"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Koreksi Kesalahan (Jika Ada)"
+
+msgid "Error Message"
+msgstr "Pesan Kesalahan"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Fakta Penting & Kesimpulan"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Evolusi & Keterkaitan"
+
+msgid "Example"
+msgstr "Contoh"
+
+msgid "Explain"
+msgstr "Jelaskan"
+
+msgid "Export to AnkiDroid"
+msgstr "Ekspor ke AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Gagal mengambil model"
+
+msgid "Failed to save provider."
+msgstr "Gagal menyimpan penyedia."
+
+msgid "Failed to save search tool."
+msgstr "Gagal menyimpan alat pencarian."
+
+msgid "Failed to start subprocess for request"
+msgstr "Gagal memulai subproses untuk permintaan"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"File tidak ada.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filter: \"%1\""
+
+msgid "Find"
+msgstr "Cari"
+
+msgid "Find first"
+msgstr "Cari pertama"
+
+msgid "Find next"
+msgstr "Cari berikutnya"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Flashcard %1 tidak memiliki pertanyaan atau jawaban."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Flashcard %1 bukan kartu pertanyaan-dan-jawaban yang valid."
+
+msgid "Flashcards"
+msgstr "Flashcard"
+
+msgid "Flashcards exported to %1"
+msgstr "Flashcard diekspor ke %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Untuk detail, kunjungi halaman wiki 'Configuration' di github."
+
+msgid "Full - full definitions"
+msgstr "Lengkap - definisi lengkap"
+
+msgid "Fun Analogy"
+msgstr "Analogi Seru"
+
+msgid "Gemini API"
+msgstr "API Gemini"
+
+msgid "General Conversation"
+msgstr "Percakapan Umum"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Umumnya <b>JANGAN</b> memilih lebih dari satu - pilih parameter yang sesuai dengan model dan platform Anda. Parameter yang salah dapat menyebabkan error API. \n"
+"\n"
+"Nilai yang dipilih akan menimpa additional_parameters pada konfigurasi. Jika opsi yang dipilih memiliki kunci yang sama, hanya opsi terakhir dalam daftar yang digunakan."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Buat flashcard pertanyaan-dan-jawaban yang ringkas dari teks yang diberikan."
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Grammar"
+msgstr "Tata Bahasa"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Handler %1 tidak tersedia untuk penyedia: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Handler tidak ditemukan untuk: %1. Silakan periksa file configuration.lua Anda."
+
+msgid "Highlight & Note Analysis"
+msgstr "Analisis Sorotan & Catatan"
+
+msgid "Highlight functionality not available"
+msgstr "Fungsi sorotan tidak tersedia"
+
+msgid "Highlighted text:"
+msgstr "Teks yang disorot:"
+
+msgid "Historical Context"
+msgstr "Konteks Sejarah"
+
+msgid "Historical and Cultural Context"
+msgstr "Konteks Sejarah dan Budaya"
+
+msgid "Identify (AI)"
+msgstr "Identifikasi (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identifikasi Buku Ini"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Meningkatkan akurasi respons dengan hasil web real-time. \n"
+"Catatan: Penggunaan token lebih tinggi dan biaya API tambahan berlaku."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Simpulkan judul dan penulis buku yang sedang dibuka dari teks awalnya, lalu simpan sebagai metadata khusus."
+
+msgid "Integrated Summary"
+msgstr "Ringkasan Terintegrasi"
+
+msgid "Invalid AI note entry."
+msgstr "Entri catatan AI tidak valid."
+
+msgid "Invalid AI note filename."
+msgstr "Nama berkas catatan AI tidak valid."
+
+msgid "Justify"
+msgstr "Rata kanan-kiri"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Jaga jawaban kamus tetap singkat: paling banyak satu atau dua kalimat per bagian."
+
+msgid "Key Points"
+msgstr "Poin-Poin Utama"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Poin-Poin Penting"
+
+msgid "Large Streaming Window"
+msgstr "Jendela Streaming Besar"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Terakhir dibaca %1 jam yang lalu."
+
+msgid "Latest version:"
+msgstr "Versi terbaru:"
+
+msgid "Leave blank to use: %1"
+msgstr "Kosongkan untuk menggunakan: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Kosongkan kolom ini untuk menggunakan bahasa antarmuka: %1"
+
+msgid "Left to Right"
+msgstr "Kiri ke Kanan"
+
+msgid "Locations"
+msgstr "Lokasi"
+
+msgid "Look Up"
+msgstr "Cari"
+
+msgid "Main Themes"
+msgstr "Tema Utama"
+
+msgid "Markdown Engine"
+msgstr "Mesin Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Arti & Penggunaan"
+
+msgid "Metadata could not be saved."
+msgstr "Metadata tidak dapat disimpan."
+
+msgid "Minimalist Mode"
+msgstr "Mode Minimalis"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Model Built-In"
+msgstr "Model Bawaan"
+
+msgid "Model reset: %1"
+msgstr "Model direset: %1"
+
+msgid "Model: %1"
+msgstr "Model: %1"
+
+msgid "Models"
+msgstr "Model"
+
+msgid "Models: %1"
+msgstr "Model: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Model: %1 (cocok)"
+
+msgid "Multiple AI Notes"
+msgstr "Beberapa Catatan AI"
+
+msgid "Narrative element in focus:"
+msgstr "Elemen naratif yang menjadi fokus:"
+
+msgid "New AI Note"
+msgstr "Catatan AI Baru"
+
+msgid "New AI Note..."
+msgstr "Catatan AI Baru..."
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "No AI Notes folder is set."
+msgstr "Folder Catatan AI belum ditetapkan."
+
+msgid "No AI notes yet"
+msgstr "Belum ada catatan AI"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Tidak ada penyedia aktif yang dikonfigurasi. Silakan tambahkan satu di Pengaturan."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Tidak ada folder dasar yang tersedia untuk Catatan AI."
+
+msgid "No book is open."
+msgstr "Tidak ada buku yang terbuka."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Tidak ada buku yang terbuka. Tekan lama sebuah buku di pengelola berkas lalu pilih Info Buku (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Tidak ada kartu yang tersisa. Tutup pratinjau ini."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Tidak ada parameter umum yang tersedia untuk handler %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Tidak ada folder yang tersedia untuk ekspor flashcard."
+
+msgid "No highlight to annotate"
+msgstr "Tidak ada sorotan untuk dianotasi"
+
+msgid "No models available."
+msgstr "Tidak ada model yang tersedia."
+
+msgid "No models matching \"%1\"."
+msgstr "Tidak ada model yang cocok dengan \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Tidak ada jalur yang tersedia untuk catatan AI bawaan."
+
+msgid "No response received."
+msgstr "Tidak ada respons yang diterima."
+
+msgid "No text left to annotate"
+msgstr "Tidak ada teks tersisa untuk dianotasi"
+
+msgid "No text selected"
+msgstr "Tidak ada teks yang dipilih"
+
+msgid "No text to annotate"
+msgstr "Tidak ada teks untuk dianotasi"
+
+msgid "No valid custom prompt found"
+msgstr "Tidak ditemukan prompt kustom yang valid."
+
+msgid "No word to add"
+msgstr "Tidak ada kata untuk ditambahkan"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "Not found."
+msgstr "Tidak ditemukan."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"PEMBARUAN OTA OK.\n"
+" Perlu memulai ulang."
+
+msgid "OTA Update"
+msgstr "Pembaruan OTA"
+
+msgid "OTA update canceled."
+msgstr "Pembaruan OTA dibatalkan."
+
+msgid "OTA update failed: %1"
+msgstr "Pembaruan OTA gagal: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Pembaruan OTA gagal: input %1 tidak valid. Gunakan branch, tag, user/repo, atau user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Hanya tindakan 'Translate' bawaan (yang digantikan oleh \"Use AI Assistant for 'Translate'\") yang mengikuti sakelar ini: hasilnya disimpan sebagai catatan dari sorotan baru untuk teks yang dipilih dan ditampilkan dalam overlay mengambang kecil di atasnya, bukan di jendela hasil. Tombol Translate milik Asisten selalu membuka jendela hasil. Jika penyimpanan gagal, jendela hasil akan terbuka seperti biasa."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Hanya digunakan oleh prompt yang mengaktifkan konteks buku (secara bawaan: Jelaskan, Konteks Historis, Ringkas, Poin Penting, dan ELI5). Saat diaktifkan, teks halaman yang disorot beserta halaman di sekitarnya dikirim ke AI sebagai referensi latar belakang. Memerlukan pemilihan teks dan menambah penggunaan token."
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Open conflict or mystery:"
+msgstr "Konflik atau misteri yang belum terpecahkan:"
+
+msgid "OpenAI Responses API"
+msgstr "API Respons OpenAI"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "API Chat Completions yang kompatibel dengan OpenAI"
+
+msgid "Other Settings"
+msgstr "Pengaturan Lain"
+
+msgid "Outstanding questions:"
+msgstr "Pertanyaan yang belum terjawab:"
+
+msgid "Page"
+msgstr "Halaman"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Kelas Kata & Tenses"
+
+msgid "Pick one via Browse Models"
+msgstr "Pilih salah satu melalui Jelajahi Model"
+
+msgid "Platform"
+msgstr "Platform"
+
+msgid "Please enter a note before saving."
+msgstr "Harap masukkan catatan sebelum menyimpan."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Buka buku ini dan mulailah membaca sebelum meminta rekap."
+
+msgid "Plot Summary"
+msgstr "Ringkasan Alur"
+
+msgid "Plugin is not configured."
+msgstr "Plugin belum dikonfigurasi."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Menambahkan metadata buku (judul, penulis, dan posisi baca saat ini termasuk bab) di awal prompt yang mengaktifkan konteks buku (secara bawaan: Jelaskan, Konteks Historis, Ringkas, Poin Penting, dan ELI5). Perilaku tiap prompt dapat ditimpa dengan use_book_context di berkas konfigurasi."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Daftar prasetel bagian Kamus AI."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Keadaan emosional/nada yang dominan:"
+
+msgid "Pronunciation"
+msgstr "Pengucapan"
+
+msgid "Protagonist's current objective:"
+msgstr "Tujuan protagonis saat ini:"
+
+msgid "Protocol: %1"
+msgstr "Protokol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Penyedia %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Penyedia %1 BELUM DIKONFIGURASI"
+
+msgid "Provider API"
+msgstr "API Penyedia"
+
+msgid "Provider Name"
+msgstr "Nama Penyedia"
+
+msgid "Provider data not initialized."
+msgstr "Data penyedia belum diinisialisasi."
+
+msgid "Provider name is required."
+msgstr "Nama penyedia wajib diisi."
+
+msgid "Provider not found."
+msgstr "Penyedia tidak ditemukan."
+
+msgid "Provider record must be a table."
+msgstr "Catatan penyedia harus berupa tabel."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Pengaturan penyedia tidak ditemukan untuk: %1. Silakan periksa file configuration.lua Anda."
+
+msgid "Providers and Models"
+msgstr "Penyedia dan Model"
+
+msgid "Publication Date"
+msgstr "Tanggal Terbit"
+
+msgid "Publisher"
+msgstr "Penerbit"
+
+msgid "Purge"
+msgstr "Bersihkan"
+
+msgid "Purge Settings"
+msgstr "Bersihkan Pengaturan"
+
+msgid "Question"
+msgstr "Pertanyaan"
+
+msgid "Quick Note"
+msgstr "Catatan Cepat"
+
+msgid "Quick note saved successfully"
+msgstr "Catatan singkat berhasil disimpan"
+
+msgid "Re-immersion"
+msgstr "Re-immersi"
+
+msgid "Reader settings are not available."
+msgstr "Pengaturan pembaca tidak tersedia."
+
+msgid "Reading progress"
+msgstr "Progres membaca"
+
+msgid "Reasoning Option"
+msgstr "Opsi Penalaran"
+
+msgid "Reasoning Options - %1"
+msgstr "Opsi Penalaran - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Rekap"
+
+msgid "Recap (AI)"
+msgstr "Rekap (AI)"
+
+msgid "Remove"
+msgstr "Hapus"
+
+msgid "Remove Card %1?"
+msgstr "Hapus Kartu %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Hapus [%s] dari Menu Sorotan?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Dihapus <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Permintaan dibatalkan oleh pengguna."
+
+msgid "Request cancelled by user."
+msgstr "Permintaan dibatalkan oleh pengguna."
+
+msgid "Request failed: %1"
+msgstr "Permintaan gagal: %1"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Reset Assistant Settings"
+msgstr "Setel Ulang Pengaturan Asisten"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Setel ulang semua pengaturan assistant.koplugin?\n"
+"\n"
+"Ini akan mengembalikan plugin ke pengaturan bawaan pabrik. Penyedia, kunci API, dan\n"
+"kredensial alat pencarian yang ditambahkan melalui UI Pengaturan akan dihapus.\n"
+"File configuration.lua akan dipertahankan."
+
+msgid "Response Font: %1"
+msgstr "Font Respons: %1"
+
+msgid "Response Settings"
+msgstr "Pengaturan Respons"
+
+msgid "Response Text Font Size"
+msgstr "Ukuran Font Teks Respons"
+
+msgid "Right to Left"
+msgstr "Kanan ke Kiri"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Peran & Fungsi"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Arahkan pilihan pendek ke Kamus AI alih-alih Penerjemah.\n"
+"\n"
+"- Dianggap pendek: hingga 5 kata; untuk teks CJK, yang tidak memiliki\n"
+"  pemisah kata, hingga 8 karakter.\n"
+"- Pilihan pendek membuka Kamus AI; pilihan yang lebih panjang\n"
+"  diterjemahkan seperti biasa."
+
+msgid "Runtime"
+msgstr "Runtime"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Save conversation to"
+msgstr "Simpan percakapan ke"
+
+msgid "Saved as Annotation"
+msgstr "Disimpan sebagai Anotasi"
+
+msgid "Saved to: %1"
+msgstr "Tersimpan ke: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Menyimpan percakapan ke Catatan AI"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Menyimpan kata ke pembuat kosakata"
+
+msgid "Scroll"
+msgstr "Gulir"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Search Models"
+msgstr "Cari Model"
+
+msgid "Search keywords are empty."
+msgstr "Kata kunci pencarian kosong."
+
+msgid "Search tool data not initialized."
+msgstr "Data alat pencarian belum diinisialisasi."
+
+msgid "Search tool not found."
+msgstr "Alat pencarian tidak ditemukan."
+
+msgid "Search tool record must be a table."
+msgstr "Rekaman alat pencarian harus berupa tabel."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Mencari dengan %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Pilih Catatan AI"
+
+msgid "Select a model:"
+msgstr "Pilih model:"
+
+msgid "Set"
+msgstr "Setel"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Setel metadata buku?\n"
+"Judul: %1\n"
+"Penulis: %2"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Show Follow-up Questions"
+msgstr "Tampilkan Pertanyaan Lanjutan"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Tampilkan Teks yang Disorot di Atas"
+
+msgid "Show Reasoning"
+msgstr "Tampilkan Penalaran"
+
+msgid "Show Reasoning Text"
+msgstr "Tampilkan Teks Penalaran"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Tampilkan proses berpikir mendalam (penalaran) dari respons AI jika ada."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Tampilkan pertanyaan lanjutan yang terkait dengan isi respons."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Menampilkan jawaban saja: tanpa judul Pengguna/Asisten, tanpa baris tombol pertama, tanpa penalaran, dan tanpa pertanyaan lanjutan. Hanya menyisakan tindakan pada jawaban itu sendiri (Anotasi, Pembuat Kosakata) di samping Tutup. Menonaktifkan Teks Penalaran dan Pertanyaan Lanjutan selama mode ini aktif."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Menampilkan teks yang dituju oleh prompt sebagai blok tersendiri di bagian atas giliran, di atas pertanyaan, sehingga teks aslinya dapat dibandingkan dengan jawabannya. Gelembung pertanyaan kemudian tidak lagi mengulanginya."
+
+msgid "Similar Books Recommendations"
+msgstr "Rekomendasi Buku Serupa"
+
+msgid "Simplify"
+msgstr "Sederhanakan"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Pencarian Kamus Pintar untuk 'Terjemahkan'"
+
+msgid "Standard - standard definitions"
+msgstr "Standar - definisi standar"
+
+msgid "Stop"
+msgstr "Berhenti"
+
+msgid "Stopped Reason: "
+msgstr "Alasan Berhenti: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Gulir Otomatis Teks Streaming"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Streaming berakhir tanpa konten dan tanpa panggilan alat."
+
+msgid "Stream failed with no error message."
+msgstr "Streaming gagal tanpa pesan kesalahan."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struktur & Klausa"
+
+msgid "Summarize"
+msgstr "Ringkas"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Ringkasan Menggunakan Sorotan & Catatan"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Ringkasan buku menggunakan sorotan dan catatan Anda."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Ringkasan buku, biografi penulis, konteks sejarah, dan daftar rekomendasi buku serupa beserta deskripsinya."
+
+msgid "Switch"
+msgstr "Ganti"
+
+msgid "Synonyms"
+msgstr "Sinonim"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Buat Catatan Singkat"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Buat catatan cepat yang akan disimpan ke Catatan AI Anda."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Ketuk kartu untuk mengedit atau menghapusnya."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Term X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Istilah & Konsep"
+
+msgid "Test"
+msgstr "Uji"
+
+msgid "Text Appearance"
+msgstr "Tampilan Teks"
+
+msgid "Text Direction: %1"
+msgstr "Arah Teks: %1"
+
+msgid "Text Size: %1"
+msgstr "Ukuran Teks: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Teks disalin ke papan klip"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Respons AI berisi JSON kartu hafalan yang tidak valid."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Respons AI berisi terlalu banyak kartu hafalan."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Respons AI tidak berisi kartu hafalan apa pun."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Respons AI tidak berisi data kartu hafalan yang valid."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "'Translate' bawaan akan menyimpan hasilnya sebagai anotasi dan menampilkannya dalam overlay kecil."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Handler untuk %1 tidak ditemukan. Pastikan handler tersebut ada di direktori api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Model tidak dapat mengidentifikasi buku ini."
+
+msgid "Thinking ..."
+msgstr "Sedang berpikir ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Teks buku ini tidak dapat dibaca dari pengelola berkas. Buka buku dan gunakan Identifikasi Buku Ini."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Tombol ini membuat catatan cepat dengan teks yang disorot."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Berkas ini adalah %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Yakin ingin membukanya?\n"
+"\n"
+"Membuka berkas besar mungkin butuh waktu."
+
+msgid "This is a custom prompt"
+msgstr "Ini adalah prompt kustom"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Prompt ini berfungsi sebagai kamus yang memahami buku untuk teks yang disorot, hingga satu kata atau frasa."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Prompt ini menganalisis tata bahasa dari teks yang disorot, memberikan penjelasan rinci tentang strukturnya dan setiap kesalahan tata bahasa."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Prompt ini menganalisis kosakata dari teks yang disorot, mengidentifikasi kata-kata sulit dan memberikan definisi, sinonim, serta contoh penggunaan."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Prompt ini membuat sistem terstruktur untuk menghasilkan definisi kata atau frasa yang peka konteks dari karya sastra dengan menganalisis istilah yang disorot dalam teks di sekitarnya untuk memberikan penjelasan bernuansa yang menangkap makna harfiah dan signifikansi kontekstual."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Prompt ini menjelaskan teks yang disorot seolah-olah kepada anak berusia lima tahun, menyederhanakan konsep yang rumit menjadi istilah yang mudah dipahami."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Prompt ini menjelaskan teks yang disorot secara rinci, memastikan kejelasan dan pemahaman."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Prompt ini mengekstrak dan mencantumkan poin-poin utama dari teks yang disorot, memastikan kejelasan dan keteraturan."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Prompt ini menghasilkan artikel bergaya Wikipedia yang komprehensif berdasarkan teks yang disorot, memastikan akurasi faktual dan netralitas."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Prompt ini memberikan konteks sejarah yang rinci untuk teks yang disorot, menjelaskan signifikansi dan latar belakangnya."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Prompt ini menyederhanakan teks yang disorot agar lebih mudah dipahami."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Prompt ini merangkum teks yang disorot, menangkap poin-poin utama dan detail pentingnya."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Prompt ini menerjemahkan teks yang disorot ke bahasa lain."
+
+msgid "Timeline"
+msgstr "Linimasa"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Tip: masukkan user/repo untuk fork (branch main) atau user/repo@branch untuk branch atau tag tertentu."
+
+msgid "Title"
+msgstr "Judul"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Metadata judul atau penulis tidak ada atau tidak lengkap, sehingga hasil AI mungkin tidak dapat diandalkan. Gunakan Identifikasi (AI) untuk menyetelnya terlebih dahulu."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Untuk mengimpor di AnkiDroid, pilih berkas TSV di:\n"
+"%1\n"
+"\n"
+"Atur pemisah ke Tab, pilih jenis catatan Basic, petakan kolom 1 ke Front dan kolom 2 ke Back, lalu pilih dek dan impor. Berkas ini tidak memiliki baris header; setiap baris adalah satu kartu."
+
+msgid "To-Do / Action Items"
+msgstr "Tugas / Rencana Aksi"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Terlalu banyak putaran pemanggilan alat; proses dibatalkan."
+
+msgid "Tool call did not include id."
+msgstr "Panggilan alat tidak menyertakan id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Panggilan alat tidak menyertakan kata kunci pencarian."
+
+msgid "Translate"
+msgstr "Terjemahkan"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Terjemahkan (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Menerjemahkan deskripsi buku dengan AI."
+
+msgid "Translation"
+msgstr "Terjemahan"
+
+msgid "Type your question here"
+msgstr "Ketik pertanyaan Anda di sini"
+
+msgid "Type your question here..."
+msgstr "Ketik pertanyaan Anda di sini..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Penulis Tidak Diketahui"
+
+msgid "Unknown Title"
+msgstr "Judul Tidak Diketahui"
+
+msgid "Unknown error"
+msgstr "Kesalahan tidak diketahui"
+
+msgid "Unknown search tool: %1"
+msgstr "Alat pencarian tidak dikenal: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Protokol API tidak didukung."
+
+msgid "Update"
+msgstr "Perbarui"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Tips Penggunaan\n"
+"\n"
+"Pilih:\n"
+"Sorot teks (atau kata) di buku, lalu tekan [Asisten AI] di menu yang muncul.\n"
+"\n"
+"Tekan Lama:\n"
+"- Pada Tombol Prompt: Tambahkan ke menu sorotan.\n"
+"- Pada tombol menu sorotan untuk menghapusnya.\n"
+"- Pada tombol Tutup untuk kembali ke buku dalam 1 langkah.\n"
+"\n"
+"Tekan Sangat Lama (lebih dari 3 detik):\n"
+"Pada satu kata di buku untuk menampilkan menu sorotan (bukan kamus).\n"
+"\n"
+"Gesek Ganda (misalnya, %1, %2, %3):\n"
+"Pada dialog hasil untuk menutup (karena tombol Tutup sulit dijangkau).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Gunakan Asisten AI untuk 'Terjemahan'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Gunakan Teks Buku untuk X-Ray dan Rekap"
+
+msgid "Use web search"
+msgstr "Gunakan pencarian web"
+
+msgid "User:"
+msgstr "Pengguna:"
+
+msgid "Version Info"
+msgstr "Info Versi"
+
+msgid "View"
+msgstr "Lihat"
+
+msgid "Vocabulary"
+msgstr "Kosakata"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Pembuat Kosakata"
+
+msgid "Waiting for the model ..."
+msgstr "Menunggu model ..."
+
+msgid "Web Search"
+msgstr "Pencarian Web"
+
+msgid "Web Search %1 %2"
+msgstr "Pencarian Web %1 %2"
+
+msgid "WebSearch API"
+msgstr "API WebSearch"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Apa Itu"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Saat diaktifkan, fitur Rekap dan X-Ray otomatis menyertakan teks buku hingga posisi baca Anda saat ini sebagai konteks. Ini hanya memengaruhi fitur tingkat buku, bukan prompt di menu sorotan, dan secara signifikan meningkatkan penggunaan token."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Di mana aksi berhenti:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Bentuk Kata & Lema"
+
+msgid "Word Origin"
+msgstr "Asal Kata"
+
+msgid "Write a question"
+msgstr "Tulis pertanyaan"
+
+msgid "Write an answer"
+msgstr "Tulis jawaban"
+
+msgid "Write quick notes here"
+msgstr "Tulis catatan singkat di sini"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Anda baru saja mulai membaca buku ini (kurang dari 3% selesai). Sebaiknya mulai membaca terlebih dahulu. Apakah Anda tetap ingin Recap AI?"
+
+msgid "Your API key"
+msgstr "Kunci API Anda"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Prompt Anda sendiri yang didefinisikan di file konfigurasi"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arsip bukan paket assistant.koplugin yang valid"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "branch, tag, user/repo, atau user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: penyedia model tidak valid."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "mis. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: gagal mengurai data yang dikembalikan"
+
+msgid "invalid repository or branch/tag"
+msgstr "repositori atau branch/tag tidak valid"

@@ -1,0 +1,1751 @@
+# Romanian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+
+msgid " - p. %1/%2"
+msgstr " - p. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Rezumat „X-Ray” pentru o carte, structurat în secțiuni specifice precum Personaje, Locații, Teme, Termeni și concepte, Cronologie și Re-imersare."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### S-ar putea să găsești interesante aceste subiecte:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - alege o acțiune"
+
+msgid "%1 handler does not support connection testing"
+msgstr "Handler-ul %1 nu acceptă testarea conexiunii"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Translate' ca adnotare"
+
+msgid "(No response)"
+msgstr "(Fără răspuns)"
+
+msgid "(empty response body)"
+msgstr "(corp de răspuns gol)"
+
+msgid "(none)"
+msgstr "(niciunul)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Adaug acest buton în meniul de evidențiere?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Fișier Note AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API ocupat</b>\n"
+"Încercări %1/%2 ... Reîncercare în (%d sec.)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Eroare API</b>\n"
+"%1\n"
+"\n"
+"<b>Furnizor:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Încercați alt furnizor în dialogul de setări."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API-ul a returnat o eroare</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API-ul nu a returnat niciun răspuns utilizabil</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Se analizează contextul cărții pentru Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Pune o întrebare despre această carte:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Nu se poate accesa folderul implicit pentru jurnale: %1</b>\n"
+"Se folosește locația originală."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detalii:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Se descarcă ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Ramură/Etichetă: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Eroare:</b> Nu s-au primit flashcarduri"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Eroare:</b> Nu s-a primit niciun răspuns"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Se încarcă modelele...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Se instalează %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Răspunsul modelului:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Niciun furnizor configurat încă.</b>\n"
+"Adăugați un furnizor în Setări sau în configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametri</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Raționament (fără răspuns final)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Raționament:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Cerere</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Răspuns</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Se testează conexiunea...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Tip de funcționalitate necunoscut:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "O nouă versiune a pluginului %1 (%2) este disponibilă. Te rugăm să actualizezi!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Un rezumat foarte scurt, fără spoilere, al cărții până la progresul curent de lectură."
+
+msgid "AI Assistant"
+msgstr "Asistent AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Asistent AI: Verificarea actualizărilor a eșuat: %1"
+
+msgid "AI Dictionary"
+msgstr "Dicționar AI"
+
+msgid "AI Language: "
+msgstr "Limba AI: "
+
+msgid "AI Note Name"
+msgstr "Nume notă AI"
+
+msgid "AI Notes"
+msgstr "Note AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Note AI (Jurnal de conversație AI)"
+
+msgid "AI Notes Folder"
+msgstr "Folder Note AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Folder Note AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Setări Note AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Calea folderului Note AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Note AI este jurnalul tău de conversație: răspunsurile AI și notele rapide sunt adăugate în el. Poți crea mai multe note AI pentru a-ți organiza jurnalele."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Calea Note AI nu este un director: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Salvarea Note AI a eșuat. Se continuă..."
+
+msgid "AI Notes: %1"
+msgstr "Note AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI Recap va fi activat data viitoare când este deschisă o carte necitită de mult timp."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Recapuri AI"
+
+msgid "AI Response Language"
+msgstr "Limba răspunsurilor AI"
+
+msgid "AI Response Language Setting"
+msgstr "Setarea limbii răspunsurilor AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "Termen X-Ray AI"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia AI"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI-ul răspunde"
+
+msgid "AI note name cannot be empty."
+msgstr "Numele notei AI nu poate fi gol."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Numele notei AI nu poate conține '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Numele notei AI nu poate conține separatori de cale."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Numele notei AI nu se poate termina cu un spațiu sau un punct."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Numele notei AI conține caractere care nu sunt acceptate de sistemul de fișiere."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Numele notei AI este rezervat de sistemul de fișiere."
+
+msgid "AI note name must be text."
+msgstr "Numele notei AI trebuie să fie text."
+
+msgid "AI note path is not a file: %1"
+msgstr "Calea notei AI nu este un fișier: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Calea notei AI este indisponibilă."
+
+msgid "API Key"
+msgstr "Cheie API"
+
+msgid "API error: %1"
+msgstr "Eroare API: %1"
+
+msgid "API key is required for %1."
+msgstr "Cheia API este necesară pentru %1."
+
+msgid "API key is required."
+msgstr "Cheia API este obligatorie."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Cheia API nu poate conține spații sau caractere de linie nouă pentru %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Cheia API nu poate conține spații sau caractere de linie nouă."
+
+msgid "About the Author"
+msgstr "Despre autor"
+
+msgid "Actionable Takeaways"
+msgstr "Concluzii acționabile"
+
+msgid "Active: %1"
+msgstr "Activ: %1"
+
+msgid "Add"
+msgstr "Adaugă"
+
+msgid "Add %1"
+msgstr "Adaugă %1"
+
+msgid "Add %1 Provider"
+msgstr "Adaugă furnizorul %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Adăugați metadatele cărții ca context"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Adăugați textul paginii învecinate ca context"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Adăugați furnizori din meniul principal:\n"
+"%1 -> Asistent AI -> Setări -> API furnizor"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Adăugat <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Adăugat în constructorul de vocabular"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Adaugă în Constructorul de vocabular fiecare cuvânt căutat în dicționar, imediat ce apare rezultatul."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Analiză a evidențierilor, notițelor și conținutului Notițelor AI din carte."
+
+msgid "Annotate"
+msgstr "Adnotează"
+
+msgid "Annotation added successfully"
+msgstr "Adnotarea a fost adăugată cu succes"
+
+msgid "Answer"
+msgstr "Răspuns"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Sigur dorești să ștergi setările pluginului asistent?\n"
+"Aceasta resetează pluginul asistent la starea de la prima instalare.\n"
+"\n"
+"configuration.lua este în siguranță, doar setările sunt șterse."
+
+msgid "Ask"
+msgstr "Întreabă"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Pune altă întrebare"
+
+msgid "Ask a Question"
+msgstr "Adresați o întrebare"
+
+msgid "Ask a general question"
+msgstr "Pune o întrebare generală"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Pune o întrebare despre textul evidențiat"
+
+msgid "Ask anything about this book..."
+msgstr "Întreabă orice despre această carte..."
+
+msgid "Ask anything..."
+msgstr "Întreabă orice..."
+
+msgid "Ask the AI a question"
+msgstr "Pune o întrebare AI-ului"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Cere AI-ului să identifice titlul și autorul cărții deschise din textul ei de început."
+
+msgid "Assistant settings are not available."
+msgstr "Setările asistentului nu sunt disponibile."
+
+msgid "Attach Prior Text"
+msgstr "Atașează textul anterior"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Atașează răspunsul ca notă de carte la evidențierea curentă, apoi închide această fereastră"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Auto"
+msgstr "Automat"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Adăugare automată a cuvântului în Constructorul de vocabular"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Recap automat la deschiderea cărților necitite de mult timp"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Salvează automat conversațiile în Notițe AI"
+
+msgid "Base URL"
+msgstr "URL de bază"
+
+msgid "Base URL is required for %1."
+msgstr "URL-ul de bază este necesar pentru %1."
+
+msgid "Base URL is required."
+msgstr "URL-ul de bază este obligatoriu."
+
+msgid "Base URL must not contain spaces."
+msgstr "URL-ul de bază nu poate conține spații."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "URL-ul de bază trebuie să înceapă cu http:// sau https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "URL de bază, ex. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Analiză carte"
+
+msgid "Book Info (AI)"
+msgstr "Informații carte (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Informații despre carte"
+
+msgid "Book Insights"
+msgstr "Perspective asupra cărții"
+
+msgid "Book Summary & Recs"
+msgstr "Rezumatul cărții și recomandări"
+
+msgid "Book metadata updated."
+msgstr "Metadatele cărții au fost actualizate."
+
+msgid "Both Question and Answer are required."
+msgstr "Sunt necesare atât întrebarea, cât și răspunsul."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Ramură/Etichetă \"%1\" nu a fost găsită."
+
+msgid "Browse Models"
+msgstr "Răsfoiește modelele"
+
+msgid "Browse available models from the current provider"
+msgstr "Răsfoiește modelele disponibile de la furnizorul curent"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Căutarea integrată folosește instrumentul de căutare nativ al furnizorului:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Anulare"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Cardul %1\n"
+"Întrebare: %2\n"
+"Răspuns: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Personaje"
+
+msgid "Checking for updates..."
+msgstr "Se verifică actualizările..."
+
+msgid "Choose Definition Sections"
+msgstr "Alege secțiunile de definiții"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Alege nota AI în care sunt salvate notițele tale."
+
+msgid "Clear"
+msgstr "Golește"
+
+msgid "Close"
+msgstr "Închide"
+
+msgid "Composing answer ..."
+msgstr "Se compune răspunsul ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Concis - răspunde în propoziții scurte"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Configurația nu a fost găsită. Vă rugăm să configurați mai întâi configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Configurați limba răspunsului AI LLM. Implicit este limba interfeței KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Folderul Notițe AI configurat nu este accesibil: %1"
+
+msgid "Connection test successful."
+msgstr "Testul de conexiune a reușit."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Limitări de context"
+
+msgid "Context Settings"
+msgstr "Setări context"
+
+msgid "Contextual Connections"
+msgstr "Conexiuni contextuale"
+
+msgid "Contextual Notes"
+msgstr "Note contextuale"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Note contextuale / Reflecții"
+
+msgid "Continue"
+msgstr "Continuă"
+
+msgid "Contradictions / Open Questions"
+msgstr "Contradicții / Întrebări deschise"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Conversația este salvată în Notițe AI"
+
+msgid "Copied to clipboard."
+msgstr "Copiat în clipboard."
+
+msgid "Copy"
+msgstr "Copiază"
+
+msgid "Copy to Clipboard"
+msgstr "Copiază în clipboard"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Argumente principale"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Ideea principală"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Nu s-a putut alege un nume de fișier unic pentru exportul flashcardurilor."
+
+msgid "Could not close AI note file."
+msgstr "Nu s-a putut închide fișierul notei AI."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Nu s-a putut crea folderul Notițe AI: %1"
+
+msgid "Could not create AI note."
+msgstr "Nu s-a putut crea nota AI."
+
+msgid "Could not create AI note: %1"
+msgstr "Nu s-a putut crea nota AI: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Nu s-a putut crea fișierul TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Nu s-a putut extrage textul din această carte."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Nu s-a putut finaliza scrierea fișierului TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Nu s-a putut lista folderul Notițe AI: %1"
+
+msgid "Could not open AI note file."
+msgstr "Nu s-a putut deschide fișierul notei AI."
+
+msgid "Could not parse the identification result."
+msgstr "Nu s-a putut analiza rezultatul identificării."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Nu s-a putut salva în nota AI selectată.\n"
+"Salvat în: %1"
+
+msgid "Could not select AI note."
+msgstr "Nu s-a putut selecta nota AI."
+
+msgid "Could not write AI note file."
+msgstr "Nu s-a putut scrie fișierul notei AI."
+
+msgid "Create"
+msgstr "Creează"
+
+msgid "Create an AI note."
+msgstr "Creează o notă AI."
+
+msgid "Cultural Significance"
+msgstr "Semnificație culturală"
+
+msgid "Current Chapter Only"
+msgstr "Doar capitolul curent"
+
+msgid "Current version:"
+msgstr "Versiunea curentă:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Personalizat"
+
+msgid "Custom Prompt"
+msgstr "Prompt personalizat"
+
+msgid "Custom Prompts"
+msgstr "Prompturi personalizate"
+
+msgid "Default"
+msgstr "Implicit"
+
+msgid "Delete"
+msgstr "Ștergere"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Ștergi fișierul?\n"
+"%1\n"
+"Această operațiune este ireversibilă."
+
+msgid "Delete provider %1?"
+msgstr "Ștergi furnizorul %1?"
+
+msgid "Description: %1"
+msgstr "Descriere: %1"
+
+msgid "Development branch:"
+msgstr "Ramura de dezvoltare:"
+
+msgid "Device"
+msgstr "Dispozitiv"
+
+msgid "Dictionary"
+msgstr "Dicționar"
+
+msgid "Dictionary Language"
+msgstr "Limba dicționarului"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Butoanele pop-up ale dicționarului"
+
+msgid "Dictionary Settings"
+msgstr "Setări dicționar"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Dicționar sau traducere?\n"
+"\n"
+"Această selecție pare a fi un cuvânt sau o expresie scurtă.\n"
+"\n"
+"Poți modifica acest lucru mai târziu în Setări > Alte setări > Căutare inteligentă în dicționar pentru „Traducere”."
+
+msgid "Display name"
+msgstr "Nume afișat"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Doriți un AI Recap?\n"
+"Pentru %1 de %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Editare"
+
+msgid "Edit %1"
+msgstr "Editează %1"
+
+msgid "Edit Card %1"
+msgstr "Editează cardul %1"
+
+msgid "Empty Error"
+msgstr "Eroare goală"
+
+msgid "Enable Stream Response"
+msgstr "Activează răspunsul în flux"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Îmbunătățiți-vă experiența KOReader cu AI"
+
+msgid "Enter Model ID"
+msgstr "Introdu ID-ul modelului"
+
+msgid "Enter a question before proceeding."
+msgstr "Introdu o întrebare înainte de a continua."
+
+msgid "Enter a question to ask the AI."
+msgstr "Introdu o întrebare pentru AI."
+
+msgid "Enter a word to look up..."
+msgstr "Introdu un cuvânt de căutat..."
+
+msgid "Enter text to search for"
+msgstr "Introduceți textul de căutat"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Epocă și fundal"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Corectarea erorilor (dacă este cazul)"
+
+msgid "Error Message"
+msgstr "Mesaj de eroare"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Fapte esențiale și concluzii"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Evoluție și conexiuni"
+
+msgid "Example"
+msgstr "Exemplu"
+
+msgid "Explain"
+msgstr "Explică"
+
+msgid "Export to AnkiDroid"
+msgstr "Exportă în AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Nu s-au putut încărca modelele"
+
+msgid "Failed to save provider."
+msgstr "Salvarea furnizorului a eșuat."
+
+msgid "Failed to save search tool."
+msgstr "Nu s-a putut salva instrumentul de căutare."
+
+msgid "Failed to start subprocess for request"
+msgstr "Nu s-a putut porni subprocesul pentru cerere"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Fișierul nu există.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filtru: \"%1\""
+
+msgid "Find"
+msgstr "Găsește"
+
+msgid "Find first"
+msgstr "Găsește primul"
+
+msgid "Find next"
+msgstr "Găsește următorul"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Flashcardului %1 îi lipsește întrebarea sau răspunsul."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Flashcardul %1 nu este un card valid de tip întrebare-răspuns."
+
+msgid "Flashcards"
+msgstr "Flashcarduri"
+
+msgid "Flashcards exported to %1"
+msgstr "Flashcarduri exportate în %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Pentru detalii, vizitează pagina wiki „Configuration” de pe GitHub."
+
+msgid "Full - full definitions"
+msgstr "Complet - definiții complete"
+
+msgid "Fun Analogy"
+msgstr "Analogia amuzantă"
+
+msgid "Gemini API"
+msgstr "API Gemini"
+
+msgid "General Conversation"
+msgstr "Conversație generală"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"În general, <b>NU</b> selectați mai mult de unul - alegeți un parametru care corespunde modelului și platformei dumneavoastră. Un parametru greșit poate cauza erori API. \n"
+"\n"
+"Valoarea selectată suprascrie additional_parameters din configurație. Dacă opțiunile selectate au aceeași cheie, se folosește doar ultima din listă."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Generează flashcarduri concise de tip întrebare-răspuns din textul furnizat."
+
+msgid "Genre"
+msgstr "Gen"
+
+msgid "Grammar"
+msgstr "Gramatică"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Handlerul %1 nu este disponibil pentru furnizorul: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Handlerul nu a fost găsit pentru: %1. Verificați fișierul configuration.lua."
+
+msgid "Highlight & Note Analysis"
+msgstr "Analiza evidențierilor și notelor"
+
+msgid "Highlight functionality not available"
+msgstr "Funcția de evidențiere nu este disponibilă"
+
+msgid "Highlighted text:"
+msgstr "Text evidențiat:"
+
+msgid "Historical Context"
+msgstr "Context istoric"
+
+msgid "Historical and Cultural Context"
+msgstr "Context istoric și cultural"
+
+msgid "Identify (AI)"
+msgstr "Identificare (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identifică această carte"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Îmbunătățește acuratețea răspunsurilor cu rezultate web în timp real. \n"
+"Notă: Se aplică un consum mai mare de tokenuri și costuri API suplimentare."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Deduce titlul și autorul cărții deschise din textul ei de început și salvează-le ca metadate personalizate."
+
+msgid "Integrated Summary"
+msgstr "Rezumat integrat"
+
+msgid "Invalid AI note entry."
+msgstr "Intrare de notă AI nevalidă."
+
+msgid "Invalid AI note filename."
+msgstr "Nume de fișier pentru nota AI nevalid."
+
+msgid "Justify"
+msgstr "Justificat"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Menține răspunsurile dicționarului scurte: cel mult una sau două propoziții per secțiune."
+
+msgid "Key Points"
+msgstr "Puncte cheie"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Concluzii cheie"
+
+msgid "Large Streaming Window"
+msgstr "Fereastră mare de streaming"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Citit ultima dată acum o oră."
+msgstr[1] "Citit ultima dată acum %1 ore."
+msgstr[2] "Citit ultima dată acum %1 de ore."
+
+msgid "Latest version:"
+msgstr "Ultima versiune:"
+
+msgid "Leave blank to use: %1"
+msgstr "Lasă gol pentru a folosi: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Lasă aceste câmpuri goale pentru a folosi limba interfeței: %1"
+
+msgid "Left to Right"
+msgstr "De la stânga la dreapta"
+
+msgid "Locations"
+msgstr "Locații"
+
+msgid "Look Up"
+msgstr "Caută"
+
+msgid "Main Themes"
+msgstr "Teme principale"
+
+msgid "Markdown Engine"
+msgstr "Motor Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Semnificație și utilizare"
+
+msgid "Metadata could not be saved."
+msgstr "Metadatele nu au putut fi salvate."
+
+msgid "Minimalist Mode"
+msgstr "Mod minimalist"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Model Built-In"
+msgstr "Model încorporat"
+
+msgid "Model reset: %1"
+msgstr "Model resetat: %1"
+
+msgid "Model: %1"
+msgstr "Model: %1"
+
+msgid "Models"
+msgstr "Modele"
+
+msgid "Models: %1"
+msgstr "Modele: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modele: %1 (potrivite)"
+
+msgid "Multiple AI Notes"
+msgstr "Note AI multiple"
+
+msgid "Narrative element in focus:"
+msgstr "Element narativ în centrul atenției:"
+
+msgid "New AI Note"
+msgstr "Notă AI nouă"
+
+msgid "New AI Note..."
+msgstr "Notă AI nouă..."
+
+msgid "No"
+msgstr "Nu"
+
+msgid "No AI Notes folder is set."
+msgstr "Nu este setat niciun folder pentru notele AI."
+
+msgid "No AI notes yet"
+msgstr "Încă nu există note AI"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Niciun furnizor activ configurat. Vă rugăm să adăugați unul în Setări."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Nu este disponibil niciun folder de bază pentru notele AI."
+
+msgid "No book is open."
+msgstr "Nu este deschisă nicio carte."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Nu este deschisă nicio carte. Țineți apăsat pe o carte în managerul de fișiere și alegeți Informații carte (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Nu au mai rămas carduri. Închide această previzualizare."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Nu sunt disponibili parametri comuni pentru handler-ul %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Nu este disponibil niciun folder pentru exportul flashcardurilor."
+
+msgid "No highlight to annotate"
+msgstr "Nicio evidențiere de adnotat"
+
+msgid "No models available."
+msgstr "Niciun model disponibil."
+
+msgid "No models matching \"%1\"."
+msgstr "Niciun model care să se potrivească cu \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Nu este disponibilă nicio cale pentru nota AI implicită."
+
+msgid "No response received."
+msgstr "Nu s-a primit niciun răspuns."
+
+msgid "No text left to annotate"
+msgstr "Nu mai există text de adnotat"
+
+msgid "No text selected"
+msgstr "Niciun text selectat"
+
+msgid "No text to annotate"
+msgstr "Nu există text de adnotat"
+
+msgid "No valid custom prompt found"
+msgstr "Nu s-a găsit niciun prompt personalizat valid."
+
+msgid "No word to add"
+msgstr "Niciun cuvânt de adăugat"
+
+msgid "None"
+msgstr "Niciunul"
+
+msgid "Not found."
+msgstr "Negăsit."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"ACTUALIZARE OTA REUȘITĂ.\n"
+" Este necesară repornirea."
+
+msgid "OTA Update"
+msgstr "Actualizare OTA"
+
+msgid "OTA update canceled."
+msgstr "Actualizarea OTA a fost anulată."
+
+msgid "OTA update failed: %1"
+msgstr "Actualizarea OTA a eșuat: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Actualizarea OTA a eșuat: intrare nevalidă %1. Folosiți un branch, un tag, user/repo sau user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Doar acțiunea încorporată 'Translate' (cea înlocuită de \"Use AI Assistant for 'Translate'\") urmează acest comutator: rezultatul său este salvat ca nota unei noi evidențieri pentru selecție și afișat într-o mică suprapunere flotantă deasupra acesteia, în locul ferestrei de rezultate. Butoanele proprii de Traducere ale Asistentului deschid întotdeauna fereastra de rezultate. Când salvarea eșuează, fereastra de rezultate se deschide ca de obicei."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Folosit doar de prompturile care optează pentru contextul cărții (implicit: Explică, Context istoric, Rezumă, Puncte cheie și ELI5). Când este activat, textul paginii evidențiate și al paginilor adiacente este trimis către AI ca referință de context. Necesită o selecție de text și crește consumul de tokenuri."
+
+msgid "Open"
+msgstr "Deschide"
+
+msgid "Open conflict or mystery:"
+msgstr "Conflict deschis sau mister:"
+
+msgid "OpenAI Responses API"
+msgstr "API OpenAI Responses"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "API Chat Completions compatibil cu OpenAI"
+
+msgid "Other Settings"
+msgstr "Alte setări"
+
+msgid "Outstanding questions:"
+msgstr "Întrebări deschise:"
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Părți de vorbire și timpuri verbale"
+
+msgid "Pick one via Browse Models"
+msgstr "Selectați unul prin Răsfoirea modelelor"
+
+msgid "Platform"
+msgstr "Platformă"
+
+msgid "Please enter a note before saving."
+msgstr "Vă rugăm să introduceți o notă înainte de salvare."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Deschideți această carte și începeți să citiți înainte de a solicita o recapitulare."
+
+msgid "Plot Summary"
+msgstr "Rezumatul acțiunii"
+
+msgid "Plugin is not configured."
+msgstr "Pluginul nu este configurat."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Adaugă metadatele cărții (titlu, autor și poziția curentă de lectură, inclusiv capitolul) la începutul prompturilor care optează pentru contextul cărții (implicit: Explică, Context istoric, Rezumă, Puncte cheie și ELI5). Comportamentul pentru fiecare prompt poate fi suprascris cu use_book_context în fișierul de configurare."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Listă prestabilită de secțiuni pentru dicționarul AI."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Starea emoțională/tonul predominant:"
+
+msgid "Pronunciation"
+msgstr "Pronunție"
+
+msgid "Protagonist's current objective:"
+msgstr "Obiectivul actual al protagonistului:"
+
+msgid "Protocol: %1"
+msgstr "Protocol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Furnizor %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Furnizorul %1 NU ESTE CONFIGURAT"
+
+msgid "Provider API"
+msgstr "API furnizor"
+
+msgid "Provider Name"
+msgstr "Numele furnizorului"
+
+msgid "Provider data not initialized."
+msgstr "Datele furnizorului nu au fost inițializate."
+
+msgid "Provider name is required."
+msgstr "Numele furnizorului este obligatoriu."
+
+msgid "Provider not found."
+msgstr "Furnizorul nu a fost găsit."
+
+msgid "Provider record must be a table."
+msgstr "Înregistrarea furnizorului trebuie să fie un tabel."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Setările furnizorului nu au fost găsite pentru: %1. Verificați fișierul configuration.lua."
+
+msgid "Providers and Models"
+msgstr "Furnizori și modele"
+
+msgid "Publication Date"
+msgstr "Data publicării"
+
+msgid "Publisher"
+msgstr "Editura"
+
+msgid "Purge"
+msgstr "Șterge"
+
+msgid "Purge Settings"
+msgstr "Ștergeți setările"
+
+msgid "Question"
+msgstr "Întrebare"
+
+msgid "Quick Note"
+msgstr "Notă rapidă"
+
+msgid "Quick note saved successfully"
+msgstr "Nota rapidă a fost salvată cu succes."
+
+msgid "Re-immersion"
+msgstr "Reimersiune"
+
+msgid "Reader settings are not available."
+msgstr "Setările cititorului nu sunt disponibile."
+
+msgid "Reading progress"
+msgstr "Progresul lecturii"
+
+msgid "Reasoning Option"
+msgstr "Opțiune de raționament"
+
+msgid "Reasoning Options - %1"
+msgstr "Opțiuni de raționament - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Recap"
+
+msgid "Recap (AI)"
+msgstr "Recapitulare (AI)"
+
+msgid "Remove"
+msgstr "Eliminați"
+
+msgid "Remove Card %1?"
+msgstr "Eliminați cardul %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Eliminați [%s] din meniul de evidențiere?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Eliminat <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Cerere anulată de utilizator."
+
+msgid "Request cancelled by user."
+msgstr "Cerere anulată de utilizator."
+
+msgid "Request failed: %1"
+msgstr "Cererea a eșuat: %1"
+
+msgid "Reset"
+msgstr "Resetare"
+
+msgid "Reset Assistant Settings"
+msgstr "Resetează setările asistentului"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Resetați toate setările assistant.koplugin?\n"
+"\n"
+"Aceasta readuce pluginul la setările implicite din fabrică. Furnizorii, cheile API și\n"
+"credențialele instrumentului de căutare adăugate prin interfața de setări vor fi eliminate.\n"
+"Fișierul configuration.lua va fi păstrat."
+
+msgid "Response Font: %1"
+msgstr "Font răspuns: %1"
+
+msgid "Response Settings"
+msgstr "Setări de răspuns"
+
+msgid "Response Text Font Size"
+msgstr "Dimensiunea fontului pentru textul de răspuns"
+
+msgid "Right to Left"
+msgstr "De la dreapta la stânga"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Rol și funcție"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Direcționează selecțiile scurte către dicționarul AI în locul traducătorului.\n"
+"\n"
+"- Se consideră scurt: până la 5 cuvinte; pentru textul CJK, care nu are\n"
+"  separatori de cuvinte, până la 8 caractere.\n"
+"- Selecțiile scurte deschid dicționarul AI; selecțiile mai lungi sunt\n"
+"  traduse ca de obicei."
+
+msgid "Runtime"
+msgstr "Runtime"
+
+msgid "Save"
+msgstr "Salvează"
+
+msgid "Save conversation to"
+msgstr "Salvează conversația în"
+
+msgid "Saved as Annotation"
+msgstr "Salvat ca adnotare"
+
+msgid "Saved to: %1"
+msgstr "Salvat în: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Salvează conversația în Note AI"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Salvează cuvântul în constructorul de vocabular"
+
+msgid "Scroll"
+msgstr "Derulare"
+
+msgid "Search"
+msgstr "Căutare"
+
+msgid "Search Models"
+msgstr "Caută modele"
+
+msgid "Search keywords are empty."
+msgstr "Cuvintele cheie de căutare sunt goale."
+
+msgid "Search tool data not initialized."
+msgstr "Datele instrumentului de căutare nu au fost inițializate."
+
+msgid "Search tool not found."
+msgstr "Instrumentul de căutare nu a fost găsit."
+
+msgid "Search tool record must be a table."
+msgstr "Înregistrarea instrumentului de căutare trebuie să fie un tabel."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Se caută cu %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Selectați nota AI"
+
+msgid "Select a model:"
+msgstr "Selectează un model:"
+
+msgid "Set"
+msgstr "Setează"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Setezi metadatele cărții?\n"
+"Titlu: %1\n"
+"Autor: %2"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Show Follow-up Questions"
+msgstr "Afișează întrebările de follow-up"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Afișează textul evidențiat în partea de sus"
+
+msgid "Show Reasoning"
+msgstr "Afișează raționamentul"
+
+msgid "Show Reasoning Text"
+msgstr "Afișează textul de raționament"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Afișează procesul de gândire profundă (raționamentul) din răspunsul AI, dacă există."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Afișează întrebările de follow-up legate de conținutul răspunsului."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Afișează doar răspunsul: fără titluri Utilizator/Asistent, fără primul rând de butoane, fără raționament și fără întrebări de continuare. Păstrează doar acțiunile asupra răspunsului în sine (Adnotează, Constructor de vocabular) lângă Închide. Dezactivează Textul raționamentului și Întrebările de continuare cât timp este activ."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Afișează textul către care a fost îndrumat un prompt ca bloc separat în partea de sus a schimbului, deasupra întrebării, astfel încât originalul să poată fi comparat cu răspunsul. Bula întrebării nu îl mai repetă."
+
+msgid "Similar Books Recommendations"
+msgstr "Recomandări de cărți similare"
+
+msgid "Simplify"
+msgstr "Simplifică"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Căutare inteligentă în dicționar pentru „Traducere”"
+
+msgid "Standard - standard definitions"
+msgstr "Standard - definiții standard"
+
+msgid "Stop"
+msgstr "Oprește"
+
+msgid "Stopped Reason: "
+msgstr "Motivul opririi: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Derulare automată a textului în flux"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Fluxul s-a încheiat fără conținut și fără apeluri de instrumente."
+
+msgid "Stream failed with no error message."
+msgstr "Fluxul a eșuat fără un mesaj de eroare."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Structură și propoziții"
+
+msgid "Summarize"
+msgstr "Rezumă"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Rezumat folosind evidențierile și notele"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Rezumatul cărții folosind evidențierile și notele tale."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Rezumatul cărții, biografia autorului, contextul istoric și o listă de recomandări de cărți similare cu descrieri."
+
+msgid "Switch"
+msgstr "Comută"
+
+msgid "Synonyms"
+msgstr "Sinonime"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Pe scurt"
+
+msgid "Take Quick Notes"
+msgstr "Note rapide"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Luați note rapide care vor fi salvate în notele dvs. AI."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Atingeți un card pentru a-l edita sau elimina."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Termen X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Termeni și concepte"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Text Appearance"
+msgstr "Aspectul textului"
+
+msgid "Text Direction: %1"
+msgstr "Direcția textului: %1"
+
+msgid "Text Size: %1"
+msgstr "Dimensiune text: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Textul a fost copiat în clipboard"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Răspunsul AI a conținut un JSON de carduri nevalid."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Răspunsul AI a conținut prea multe carduri."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Răspunsul AI nu a conținut niciun card."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Răspunsul AI nu a conținut date valide pentru carduri."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Funcția încorporată 'Translate' își va salva rezultatul ca adnotare și îl va afișa într-o mică suprapunere."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Handlerul pentru %1 nu a fost găsit. Asigurați-vă că handlerul există în directorul api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Modelul nu a putut identifica această carte."
+
+msgid "Thinking ..."
+msgstr "Se procesează ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Textul acestei cărți nu poate fi citit din managerul de fișiere. Deschideți cartea și folosiți Identifică această carte."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Acest buton creează o notă rapidă cu textul evidențiat."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Acest fișier este %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Sigur doriți să îl deschideți?\n"
+"\n"
+"Deschiderea fișierelor mari poate dura ceva timp."
+
+msgid "This is a custom prompt"
+msgstr "Acesta este un prompt personalizat"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Acest prompt acționează ca un dicționar conștient de carte pentru textul evidențiat, pentru un cuvânt sau o expresie."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Acest prompt analizează gramatica textului evidențiat, oferind o explicație detaliată a structurii sale și a eventualelor erori gramaticale."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Acest prompt analizează vocabularul textului evidențiat, identificând cuvintele complexe și oferind definiții, sinonime și exemple de utilizare."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Acest prompt creează un sistem structurat pentru generarea de definiții sensibile la context ale cuvintelor sau expresiilor din literatură, analizând termenul evidențiat în textul înconjurător pentru a oferi explicații nuanțate care surprind atât sensul literal, cât și semnificația contextuală."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Acest prompt explică textul evidențiat ca unui copil de cinci ani, simplificând conceptele complexe în termeni ușor de înțeles."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Acest prompt explică textul evidențiat în detaliu, asigurând claritate și înțelegere."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Acest prompt extrage și listează punctele cheie din textul evidențiat, asigurând claritate și organizare."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Acest prompt generează un articol cuprinzător în stil Wikipedia pe baza textului evidențiat, asigurând acuratețea factuală și neutralitatea."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Acest prompt oferă un context istoric detaliat pentru textul evidențiat, explicând semnificația și fundalul acestuia."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Acest prompt simplifică textul evidențiat pentru a fi mai ușor de înțeles."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Acest prompt rezumă textul evidențiat, surprinzând punctele principale și detaliile esențiale."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Acest prompt traduce textul evidențiat în altă limbă."
+
+msgid "Timeline"
+msgstr "Cronologie"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Sugestie: introduceți user/repo pentru un fork (branch main) sau user/repo@branch pentru un anumit branch sau tag."
+
+msgid "Title"
+msgstr "Titlu"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Metadatele pentru titlu sau autor lipsesc ori sunt incomplete, așa că rezultatul AI poate fi nesigur. Folosește Identificare (AI) pentru a le seta mai întâi."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Pentru a importa în AnkiDroid, selectați fișierul TSV din:\n"
+"%1\n"
+"\n"
+"Setați separatorul la Tab, alegeți tipul de notă Basic, mapați câmpul 1 la Front și câmpul 2 la Back, apoi alegeți un pachet și importați. Fișierul nu are rând de antet; fiecare rând este un card."
+
+msgid "To-Do / Action Items"
+msgstr "De făcut / Acțiuni"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Prea multe runde de apeluri de instrumente; se întrerupe."
+
+msgid "Tool call did not include id."
+msgstr "Apelul de instrument nu a inclus id-ul."
+
+msgid "Tool call did not include search keywords."
+msgstr "Apelul de instrument nu a inclus cuvintele cheie de căutare."
+
+msgid "Translate"
+msgstr "Tradu"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Tradu (IA)"
+
+msgid "Translates the book description with AI."
+msgstr "Traduce descrierea cărții cu ajutorul IA."
+
+msgid "Translation"
+msgstr "Traducere"
+
+msgid "Type your question here"
+msgstr "Scrie întrebarea ta aici"
+
+msgid "Type your question here..."
+msgstr "Scrie întrebarea ta aici..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Autor necunoscut"
+
+msgid "Unknown Title"
+msgstr "Titlu necunoscut"
+
+msgid "Unknown error"
+msgstr "Eroare necunoscută"
+
+msgid "Unknown search tool: %1"
+msgstr "Instrument de căutare necunoscut: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Protocol API neacceptat."
+
+msgid "Update"
+msgstr "Actualizează"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Sfaturi de utilizare\n"
+"\n"
+"Selectare:\n"
+"Evidențiați text (sau un cuvânt) în carte, apoi apăsați [Asistent AI] în meniul apărut.\n"
+"\n"
+"Apăsare lungă:\n"
+"- Pe un buton de prompt: Adaugă în meniul de evidențiere.\n"
+"- Pe un buton din meniul de evidențiere pentru a-l elimina.\n"
+"- Pe butonul Închide pentru a reveni la carte într-un singur pas.\n"
+"\n"
+"Apăsare foarte lungă (peste 3 secunde):\n"
+"Pe un singur cuvânt din carte pentru a afișa meniul de evidențiere (în loc de dicționar).\n"
+"\n"
+"Glisare multiplă (ex. %1, %2, %3):\n"
+"Pe dialogul cu rezultate pentru a închide (deoarece butonul Închide este greu de atins).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Folosește Asistentul AI pentru „Traducere”"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Folosește textul cărții pentru X-Ray și Recap"
+
+msgid "Use web search"
+msgstr "Utilizează căutarea web"
+
+msgid "User:"
+msgstr "Utilizator:"
+
+msgid "Version Info"
+msgstr "Informații versiune"
+
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "Vocabulary"
+msgstr "Vocabular"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Constructor de vocabular"
+
+msgid "Waiting for the model ..."
+msgstr "Se așteaptă modelul ..."
+
+msgid "Web Search"
+msgstr "Căutare web"
+
+msgid "Web Search %1 %2"
+msgstr "Căutare web %1 %2"
+
+msgid "WebSearch API"
+msgstr "API WebSearch"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Ce este"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Când este activat, funcțiile Recap și X-Ray includ automat ca context textul cărții până la poziția dvs. curentă de lectură. Acest lucru afectează doar funcțiile la nivel de carte, nu prompturile din meniul de evidențieri, și crește semnificativ consumul de tokenuri."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Unde s-a oprit acțiunea:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Formă cuvânt & Lemă"
+
+msgid "Word Origin"
+msgstr "Originea cuvântului"
+
+msgid "Write a question"
+msgstr "Scrieți o întrebare"
+
+msgid "Write an answer"
+msgstr "Scrieți un răspuns"
+
+msgid "Write quick notes here"
+msgstr "Scrie note rapide aici"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Da"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Tocmai ați început această carte (mai puțin de 3% citit). Ar fi mai bine să începeți mai întâi lectura. Doriți totuși o recapitulare AI?"
+
+msgid "Your API key"
+msgstr "Cheia ta API"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Prompturile tale proprii definite în fișierul de configurare."
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arhiva nu este un pachet assistant.koplugin valid"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "branch, tag, user/repo sau user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: furnizorii de modele sunt invalizi."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "de ex. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: eșec la parsarea datelor returnate"
+
+msgid "invalid repository or branch/tag"
+msgstr "repository sau branch/tag nevalid"

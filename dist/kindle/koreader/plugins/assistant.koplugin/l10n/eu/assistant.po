@@ -1,0 +1,1748 @@
+# Basque translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 03:15+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: Euskara (AI translation)\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid " - p. %1/%2"
+msgstr " - or. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Liburu baterako \"X-Ray\" laburpena, atal zehatzetan egituratua: Pertsonaiak, Kokapenak, Gaiak, Terminoak eta Kontzeptuak, Kronologia eta Berriro murgiltzea."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Baliteke gai hauek interesgarriak iruditzea:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - aukeratu ekintza bat"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 kudeatzaileak ez du konexio-proba onartzen"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Itzuli' oharpen gisa"
+
+msgid "(No response)"
+msgstr "(Erantzunik ez)"
+
+msgid "(empty response body)"
+msgstr "(erantzun-gorputz hutsa)"
+
+msgid "(none)"
+msgstr "(bat ere ez)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Gehitu botoi hau Nabarmenduen Menuari?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI oharren fitxategia:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>APIa lanpetuta</b>\n"
+"Saiakerak %1/%2 ... Berriro saiatu (%d segundotan)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API errorea</b>\n"
+"%1\n"
+"\n"
+"<b>Hornitzailea:</b> %2\n"
+"<b>Eredua:</b> %3\n"
+"\n"
+"Saiatu beste hornitzaile batekin ezarpenen elkarrizketan."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>APIak errore bat itzuli du</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>APIak ez du erantzun erabilgarririk itzuli</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Liburuaren testuingurua aztertzen Term X-Ray-rako...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Egin galdera bat liburu honi buruz:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Ezin da sartu erregistroetarako karpeta lehenetsian: %1</b>\n"
+"Jatorrizko kokapena erabiltzen."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Xehetasuna:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Deskargatzen ...</b>\n"
+"<b>URLa: </b>%1\n"
+"<b>Adarra/Etiketa: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Errorea:</b> Ez da flashtxartelik jaso"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Errorea:</b> Ez da erantzunik jaso"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Modeloak eskuratzen...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Instalatzen %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Modeloaren erantzuna:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Oraindik ez da hornitzailerik konfiguratu.</b>\n"
+"Mesedez, gehitu hornitzaile bat Ezarpenetan edo configuration.lua fitxategian."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametroak</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Arrazoiketa (azken erantzunik gabe)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Arrazoibidea:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Eskaera</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Erantzuna</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Konexioa probatzen...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Funtzio mota ezezaguna:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "%1 pluginaren bertsio berri bat (%2) eskuragarri dago. Mesedez, eguneratu!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Liburuaren laburpen oso laburra, spoilerrik gabea, oraingo irakurketa-aurrerapenera arte."
+
+msgid "AI Assistant"
+msgstr "AI Laguntzailea"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI Laguntzailea: Ezin izan dira eguneraketak egiaztatu: %1"
+
+msgid "AI Dictionary"
+msgstr "AI Hiztegia"
+
+msgid "AI Language: "
+msgstr "AI hizkuntza: "
+
+msgid "AI Note Name"
+msgstr "AI oharraren izena"
+
+msgid "AI Notes"
+msgstr "AI oharrak"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI oharrak (AI elkarrizketa-erregistroa)"
+
+msgid "AI Notes Folder"
+msgstr "AI oharren karpeta"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI oharren karpeta: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI oharren ezarpenak"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI oharren karpetaren bidea:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI oharrak zure elkarrizketa-erregistroa dira: AIaren erantzunak eta ohar azkarrak bertara gehitzen dira. Hainbat AI ohar sor ditzakezu zure erregistroak antolatzeko."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI oharren bidea ez da direktorio bat: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI oharrak ezin izan dira gorde. Jarraitzen..."
+
+msgid "AI Notes: %1"
+msgstr "AI oharrak: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI Laburpena aspalditik irakurri gabeko liburu bat hurrengoan irekitzean gaituko da."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI Laburpenak"
+
+msgid "AI Response Language"
+msgstr "AI erantzunaren hizkuntza"
+
+msgid "AI Response Language Setting"
+msgstr "AI erantzunaren hizkuntza-ezarpena"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Term X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI erantzuten ari da"
+
+msgid "AI note name cannot be empty."
+msgstr "AI oharraren izena ezin da hutsik egon."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI oharraren izenak ezin du '..' eduki."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI oharraren izenak ezin du bide-banatzailerik eduki."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI oharraren izena ezin da zuriune batekin edo puntu batekin amaitu."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI oharraren izenak fitxategi-sistemak onartzen ez dituen karaktereak ditu."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI oharraren izena fitxategi-sistemak erreserbatuta dauka."
+
+msgid "AI note name must be text."
+msgstr "AI oharraren izenak testua izan behar du."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI oharraren bidea ez da fitxategi bat: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI oharraren bidea ez dago erabilgarri."
+
+msgid "API Key"
+msgstr "API gakoa"
+
+msgid "API error: %1"
+msgstr "API errorea: %1"
+
+msgid "API key is required for %1."
+msgstr "API gakoa beharrezkoa da %1rentzat."
+
+msgid "API key is required."
+msgstr "API gakoa beharrezkoa da."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "%1: API gakoak ez du zuriunerik edo lerro-jauzirik eduki behar."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API gakoak ez du zuriunerik edo lerro-jauzirik eduki behar."
+
+msgid "About the Author"
+msgstr "Egileari buruz"
+
+msgid "Actionable Takeaways"
+msgstr "Ekintza-ondorioak"
+
+msgid "Active: %1"
+msgstr "Aktiboa: %1"
+
+msgid "Add"
+msgstr "Gehitu"
+
+msgid "Add %1"
+msgstr "Gehitu %1"
+
+msgid "Add %1 Provider"
+msgstr "Gehitu %1 hornitzailea"
+
+msgid "Add Book Metadata as Context"
+msgstr "Gehitu liburuaren metadatuak testuinguru gisa"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Gehitu inguruko orriaren testua testuinguru gisa"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Gehitu hornitzaileak menu nagusitik:\n"
+"%1 -> AI Laguntzailea -> Ezarpenak -> Hornitzailearen APIa"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Gehitua <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Hiztegi-eraikitzailean gehituta"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Hiztegian kontsultatzen duzun hitz bakoitza Hiztegi Eraikitzailean gehitzen du emaitza agertzen den bezain laster."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Liburuko zure nabarmendutakoen, oharren eta AI oharren edukiaren analisia."
+
+msgid "Annotate"
+msgstr "Anotatu"
+
+msgid "Annotation added successfully"
+msgstr "Anotazioa behar bezala gehitu da"
+
+msgid "Answer"
+msgstr "Erantzuna"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Ziur zaude laguntzaile-pluginaren ezarpenak garbitu nahi dituzula?\n"
+"Horrek laguntzaile-plugina lehen aldiz instalatu zenueneko egoerara berrezartzen du.\n"
+"\n"
+"configuration.lua seguru dago, ezarpenak bakarrik garbituko dira."
+
+msgid "Ask"
+msgstr "Galdetu"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Egin beste galdera bat"
+
+msgid "Ask a Question"
+msgstr "Egin galdera bat"
+
+msgid "Ask a general question"
+msgstr "Egin galdera orokor bat"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Galdetu nabarmendutako testuari buruz"
+
+msgid "Ask anything about this book..."
+msgstr "Galdetu edozer liburu honi buruz..."
+
+msgid "Ask anything..."
+msgstr "Galdetu edozer..."
+
+msgid "Ask the AI a question"
+msgstr "Galdetu AIari"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Eskatu AIari irekitako liburuaren izenburua eta egilea hasierako testutik identifikatzeko."
+
+msgid "Assistant settings are not available."
+msgstr "Laguntzailearen ezarpenak ez daude eskuragarri."
+
+msgid "Attach Prior Text"
+msgstr "Erantsi aurreko testua"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Erantzuna uneko nabarmenari eransten dio liburuko ohar gisa, eta ondoren leiho hau ixten du"
+
+msgid "Author"
+msgstr "Egilea"
+
+msgid "Auto"
+msgstr "Automatikoa"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Gehitu hitza automatikoki Hiztegi Eraikitzailean"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Laburpen automatikoa aspalditik irakurri gabeko liburuak irekitzean"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Elkarrizketak automatikoki AI oharretan gorde"
+
+msgid "Base URL"
+msgstr "Oinarrizko URLa"
+
+msgid "Base URL is required for %1."
+msgstr "Oinarrizko URLa beharrezkoa da %1rentzat."
+
+msgid "Base URL is required."
+msgstr "Oinarrizko URLa beharrezkoa da."
+
+msgid "Base URL must not contain spaces."
+msgstr "Oinarrizko URLak ez du zuriunerik eduki behar."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Oinarrizko URLak http:// edo https:// hasiera izan behar du."
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Oinarrizko URLa, adibidez https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Liburuaren analisia"
+
+msgid "Book Info (AI)"
+msgstr "Liburuaren informazioa (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Liburuaren informazioa"
+
+msgid "Book Insights"
+msgstr "Liburuaren ikuspegiak"
+
+msgid "Book Summary & Recs"
+msgstr "Liburuaren laburpena eta gomendioak"
+
+msgid "Book metadata updated."
+msgstr "Liburuaren metadatuak eguneratu dira."
+
+msgid "Both Question and Answer are required."
+msgstr "Galdera eta erantzuna beharrezkoak dira."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Ez da \"%1\" adarra/etiketa aurkitu."
+
+msgid "Browse Models"
+msgstr "Arakatu modeloak"
+
+msgid "Browse available models from the current provider"
+msgstr "Arakatu uneko hornitzailearen modelo erabilgarriak"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Bilaketa integratuak hornitzailearen jatorrizko bilaketa-tresna erabiltzen du:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Ezeztatu"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"%1. txartela\n"
+"Galdera: %2\n"
+"Erantzuna: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Pertsonaiak"
+
+msgid "Checking for updates..."
+msgstr "Eguneraketak egiaztatzen..."
+
+msgid "Choose Definition Sections"
+msgstr "Aukeratu definizio-atalak"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Aukeratu zure oharrak zein AI oharretan gordetzen diren."
+
+msgid "Clear"
+msgstr "Garbitu"
+
+msgid "Close"
+msgstr "Itxi"
+
+msgid "Composing answer ..."
+msgstr "Erantzuna osatzen ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Laburra - erantzun esaldi laburretan"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfigurazioa ez da aurkitu. Mesedez, konfiguratu configuration.lua lehenik."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Konfiguratu AI LLMaren erantzun-hizkuntza. Lehenetsita, KOReader interfazearen hizkuntza erabiltzen da."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Konfiguratutako AI oharren karpeta ez dago eskuragarri: %1"
+
+msgid "Connection test successful."
+msgstr "Konexio-proba arrakastatsua izan da."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Testuinguruaren mugak"
+
+msgid "Context Settings"
+msgstr "Testuinguruaren ezarpenak"
+
+msgid "Contextual Connections"
+msgstr "Testuinguru-loturak"
+
+msgid "Contextual Notes"
+msgstr "Testuinguru-oharrak"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Testuinguru-oharrak / Gogoetak"
+
+msgid "Continue"
+msgstr "Jarraitu"
+
+msgid "Contradictions / Open Questions"
+msgstr "Kontraesanak / Erantzun gabeko galderak"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Elkarrizketa AI oharretan gorde da"
+
+msgid "Copied to clipboard."
+msgstr "Arbelera kopiatuta."
+
+msgid "Copy"
+msgstr "Kopiatu"
+
+msgid "Copy to Clipboard"
+msgstr "Kopiatu arbelera"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Argudio nagusiak"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Ideia nagusia"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Ezin izan da fitxategi-izen bakarra hautatu flashtxartelak esportatzeko."
+
+msgid "Could not close AI note file."
+msgstr "Ezin izan da AI ohar fitxategia itxi."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Ezin izan da AI oharren karpeta sortu: %1"
+
+msgid "Could not create AI note."
+msgstr "Ezin izan da AI oharra sortu."
+
+msgid "Could not create AI note: %1"
+msgstr "Ezin izan da AI oharra sortu: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Ezin izan da TSV fitxategia sortu: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Ezin izan da testurik atera liburu honetatik."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Ezin izan da TSV fitxategia idazten amaitu: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Ezin izan da AI oharren karpeta zerrendatu: %1"
+
+msgid "Could not open AI note file."
+msgstr "Ezin izan da AI ohar fitxategia ireki."
+
+msgid "Could not parse the identification result."
+msgstr "Ezin izan da identifikazioaren emaitza interpretatu."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Ezin izan da aukeratutako AI oharrean gorde.\n"
+"Hemen gorde da: %1"
+
+msgid "Could not select AI note."
+msgstr "Ezin izan da AI oharra aukeratu."
+
+msgid "Could not write AI note file."
+msgstr "Ezin izan da AI ohar fitxategia idatzi."
+
+msgid "Create"
+msgstr "Sortu"
+
+msgid "Create an AI note."
+msgstr "Sortu AI ohar bat."
+
+msgid "Cultural Significance"
+msgstr "Garrantzi kulturala"
+
+msgid "Current Chapter Only"
+msgstr "Uneko kapitulua soilik"
+
+msgid "Current version:"
+msgstr "Uneko bertsioa:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Pertsonalizatua"
+
+msgid "Custom Prompt"
+msgstr "Prompt pertsonalizatua"
+
+msgid "Custom Prompts"
+msgstr "Prompt pertsonalizatuak"
+
+msgid "Default"
+msgstr "Lehenetsia"
+
+msgid "Delete"
+msgstr "Ezabatu"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Fitxategia ezabatu?\n"
+"%1\n"
+"Eragiketa hau ezin da desegin."
+
+msgid "Delete provider %1?"
+msgstr "%1 hornitzailea ezabatu?"
+
+msgid "Description: %1"
+msgstr "Deskribapena: %1"
+
+msgid "Development branch:"
+msgstr "Garapen-adarra:"
+
+msgid "Device"
+msgstr "Gailua"
+
+msgid "Dictionary"
+msgstr "Hiztegia"
+
+msgid "Dictionary Language"
+msgstr "Hiztegiaren hizkuntza"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Hiztegi-popuparen botoiak"
+
+msgid "Dictionary Settings"
+msgstr "Hiztegiaren ezarpenak"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Hiztegia edo itzulpena?\n"
+"\n"
+"Hautapen honek hitz bat edo esaldi labur bat dirudi.\n"
+"\n"
+"Hau geroago alda dezakezu: Ezarpenak > Beste ezarpenak > Hiztegi-kontsulta adimenduna 'Itzuli' funtziorako."
+
+msgid "Display name"
+msgstr "Bistaratze-izena"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"AI Laburpen bat nahi duzu?\n"
+"%1 (%2) liburuarentzat.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Editatu"
+
+msgid "Edit %1"
+msgstr "Editatu %1"
+
+msgid "Edit Card %1"
+msgstr "Editatu %1. txartela"
+
+msgid "Empty Error"
+msgstr "Errore hutsa"
+
+msgid "Enable Stream Response"
+msgstr "Gaitu erantzun-jarioa"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Hobetu zure KOReader esperientzia AIrekin"
+
+msgid "Enter Model ID"
+msgstr "Sartu ereduaren IDa"
+
+msgid "Enter a question before proceeding."
+msgstr "Idatzi galdera bat jarraitu aurretik."
+
+msgid "Enter a question to ask the AI."
+msgstr "Sartu AIari egiteko galdera bat."
+
+msgid "Enter a word to look up..."
+msgstr "Idatzi hitz bat bilatzeko..."
+
+msgid "Enter text to search for"
+msgstr "Idatzi bilatzeko testua"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Aroa eta atzealdea"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Akatsen zuzenketa (aplikagarria bada)"
+
+msgid "Error Message"
+msgstr "Errore-mezua"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Funtsezko egitateak eta ondorioak"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Bilakaera eta loturak"
+
+msgid "Example"
+msgstr "Adibidea"
+
+msgid "Explain"
+msgstr "Azaldu"
+
+msgid "Export to AnkiDroid"
+msgstr "Esportatu AnkiDroid-era"
+
+msgid "Failed to fetch models"
+msgstr "Ezin izan dira modeloak eskuratu"
+
+msgid "Failed to save provider."
+msgstr "Huts egin du hornitzailea gordetzean."
+
+msgid "Failed to save search tool."
+msgstr "Ezin izan da bilaketa-tresna gorde."
+
+msgid "Failed to start subprocess for request"
+msgstr "Ezin izan da azpiprozesua abiarazi eskaerarako"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Fitxategia ez da existitzen.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Iragazkia: \"%1\""
+
+msgid "Find"
+msgstr "Bilatu"
+
+msgid "Find first"
+msgstr "Bilatu lehenengoa"
+
+msgid "Find next"
+msgstr "Bilatu hurrengoa"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "%1. flashtxartelean galdera edo erantzuna falta da."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "%1. flashtxartela ez da baliozkoa galdera-erantzun txartel gisa."
+
+msgid "Flashcards"
+msgstr "Flashtxartelak"
+
+msgid "Flashcards exported to %1"
+msgstr "Flashtxartelak hona esportatu dira: %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Xehetasunetarako, bisitatu github-eko 'Configuration' wiki orria."
+
+msgid "Full - full definitions"
+msgstr "Osoa - definizio osoak"
+
+msgid "Fun Analogy"
+msgstr "Analogia dibertigarria"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Elkarrizketa orokorra"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Oro har, <b>EZ</b> aukeratu bat baino gehiago - zure modelora eta plataformara egokitzen den parametro bat aukeratu. Parametro oker batek API erroreak eragin ditzake. \n"
+"\n"
+"Aukeratutako balioak konfigurazioaren additional_parameters gainidazten du. Aukeratutako aukerek gako bera badute, zerrendako azkena baino ez da erabiltzen."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Sortu galdera-erantzun flashtxartel laburrak emandako testutik."
+
+msgid "Genre"
+msgstr "Generoa"
+
+msgid "Grammar"
+msgstr "Gramatika"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "%1 handlerra ez dago erabilgarri %2 hornitzailearentzat."
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Ez da aurkitu %1-rentzako handlerra. Egiaztatu zure configuration.lua fitxategia."
+
+msgid "Highlight & Note Analysis"
+msgstr "Nabarmenduen eta Oharren Azterketa"
+
+msgid "Highlight functionality not available"
+msgstr "Nabarmenketa-funtzioa ez dago erabilgarri"
+
+msgid "Highlighted text:"
+msgstr "Nabarmendutako testua:"
+
+msgid "Historical Context"
+msgstr "Testuinguru historikoa"
+
+msgid "Historical and Cultural Context"
+msgstr "Testuinguru historikoa eta kulturala"
+
+msgid "Identify (AI)"
+msgstr "Identifikatu (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identifikatu liburu hau"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Erantzunen zehaztasuna hobetzen du denbora errealeko web emaitzekin. \n"
+"Oharra: Token erabilera handiagoa eta API karga gehigarriak aplikatzen dira."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Ondorioztatu irekitako liburuaren izenburua eta egilea hasierako testutik, eta gorde metadatu pertsonalizatu gisa."
+
+msgid "Integrated Summary"
+msgstr "Laburpen integratua"
+
+msgid "Invalid AI note entry."
+msgstr "AI ohar sarrera baliogabea."
+
+msgid "Invalid AI note filename."
+msgstr "AI oharraren fitxategi-izen baliogabea."
+
+msgid "Justify"
+msgstr "Justifikatu"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Eduki hiztegiaren erantzunak labur: gehienez esaldi bat edo bi atal bakoitzeko."
+
+msgid "Key Points"
+msgstr "Puntu nagusiak"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Funtsezko ondorioak"
+
+msgid "Large Streaming Window"
+msgstr "Jario-leiho handia"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Azken irakurketa: duela ordubete."
+msgstr[1] "Azken irakurketa: duela %1 ordu."
+
+msgid "Latest version:"
+msgstr "Azken bertsioa:"
+
+msgid "Leave blank to use: %1"
+msgstr "Utzi hutsik hau erabiltzeko: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Utzi eremu hauek hutsik interfazearen hizkuntza erabiltzeko: %1"
+
+msgid "Left to Right"
+msgstr "Ezkerretik eskuinera"
+
+msgid "Locations"
+msgstr "Lekuak"
+
+msgid "Look Up"
+msgstr "Bilatu"
+
+msgid "Main Themes"
+msgstr "Gai nagusiak"
+
+msgid "Markdown Engine"
+msgstr "Markdown motorra"
+
+msgid "Meaning & Usage"
+msgstr "Esanahia eta erabilera"
+
+msgid "Metadata could not be saved."
+msgstr "Ezin izan dira metadatuak gorde."
+
+msgid "Minimalist Mode"
+msgstr "Modu minimalista"
+
+msgid "Model"
+msgstr "Eredua"
+
+msgid "Model Built-In"
+msgstr "Modelo Integratua"
+
+msgid "Model reset: %1"
+msgstr "Eredua berrezarri da: %1"
+
+msgid "Model: %1"
+msgstr "Eredua: %1"
+
+msgid "Models"
+msgstr "Modeloak"
+
+msgid "Models: %1"
+msgstr "Modeloak: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modeloak: %1 (lotuta)"
+
+msgid "Multiple AI Notes"
+msgstr "AI ohar anitzak"
+
+msgid "Narrative element in focus:"
+msgstr "Fokuan dagoen narrazio-elementua:"
+
+msgid "New AI Note"
+msgstr "AI ohar berria"
+
+msgid "New AI Note..."
+msgstr "AI ohar berria..."
+
+msgid "No"
+msgstr "Ez"
+
+msgid "No AI Notes folder is set."
+msgstr "Ez da AI oharren karpetarik ezarri."
+
+msgid "No AI notes yet"
+msgstr "Oraindik ez dago AI oharrik"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Ez dago hornitzaile aktiborik konfiguratuta. Mesedez, gehitu bat Ezarpenetan."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Ez dago oinarrizko karpetarik AI oharretarako."
+
+msgid "No book is open."
+msgstr "Ez dago libururik irekita."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Ez dago libururik irekita. Sakatu luze fitxategi-kudeatzailean liburu batean eta aukeratu Liburuaren informazioa (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Ez da txartelik geratzen. Itxi aurrebista hau."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Ez dago parametro komun erabilgarririk %1 kudeatzailearentzat."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Ez dago karpetarik erabilgarri flashtxartelak esportatzeko."
+
+msgid "No highlight to annotate"
+msgstr "Ez dago oharpena egiteko nabarmendutako testurik"
+
+msgid "No models available."
+msgstr "Ez dago eredu erabilgarririk."
+
+msgid "No models matching \"%1\"."
+msgstr "Ez dago \"%1\"(r)en pareko eredurik."
+
+msgid "No path is available for the default AI note."
+msgstr "Ez dago biderik lehenetsitako AI oharrarentzat."
+
+msgid "No response received."
+msgstr "Ez da erantzunik jaso."
+
+msgid "No text left to annotate"
+msgstr "Ez da anotatzeko testurik geratzen"
+
+msgid "No text selected"
+msgstr "Ez da testurik hautatu"
+
+msgid "No text to annotate"
+msgstr "Ez dago anotatzeko testurik"
+
+msgid "No valid custom prompt found"
+msgstr "Ez da baliozko prompt pertsonalizaturik aurkitu"
+
+msgid "No word to add"
+msgstr "Ez dago hitzik gehitzeko"
+
+msgid "None"
+msgstr "Bat ere ez"
+
+msgid "Not found."
+msgstr "Ez da aurkitu."
+
+msgid "OK"
+msgstr "Ados"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA EGUNERATZEA ONGI.\n"
+" Berrabiaraztea beharrezkoa da."
+
+msgid "OTA Update"
+msgstr "OTA eguneratzea"
+
+msgid "OTA update canceled."
+msgstr "OTA eguneratzea bertan behera utzi da."
+
+msgid "OTA update failed: %1"
+msgstr "OTA eguneratzeak huts egin du: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA eguneratzeak huts egin du: %1 sarrera baliogabea. Erabili adar bat, etiketa bat, user/repo edo user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Etengailu honi integratutako 'Itzuli' ekintzak bakarrik jarraitzen dio (\"Erabili AI laguntzailea 'Itzuli'-rako\" aukerak ordezkatzen duenak): haren emaitza hautapenaren nabarmen berri baten ohar gisa gordetzen da eta haren gainean flotatzen duen gainjartze txiki batean erakusten da, emaitzen leihoaren ordez. Laguntzailearen Itzuli botoiek beti irekitzen dute emaitzen leihoa. Gordetzeak huts egiten duenean, emaitzen leihoa ohi bezala irekitzen da."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Liburu-testuingurua gaituta duten promptek baino ez dute erabiltzen (lehenespenez: Azaldu, Testuinguru historikoa, Laburtu, Gako-puntuak eta ELI5). Gaituz gero, nabarmendutako orrialdearen eta alboko orrialdeen testua AIari bidaltzen zaio atzeko erreferentzia gisa. Testu-hautaketa bat behar du eta tokenen erabilera handitzen du."
+
+msgid "Open"
+msgstr "Ireki"
+
+msgid "Open conflict or mystery:"
+msgstr "Konpondu gabeko gatazka edo misterioa:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAIrekin bateragarria den Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Beste ezarpenak"
+
+msgid "Outstanding questions:"
+msgstr "Erantzun gabeko galderak:"
+
+msgid "Page"
+msgstr "Orria"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Hitz motak eta denborak"
+
+msgid "Pick one via Browse Models"
+msgstr "Aukeratu bat modeloak arakatuz"
+
+msgid "Platform"
+msgstr "Plataforma"
+
+msgid "Please enter a note before saving."
+msgstr "Mesedez, idatzi ohar bat gorde aurretik."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Mesedez, ireki liburu hau eta hasi irakurtzen laburpena eskatu aurretik."
+
+msgid "Plot Summary"
+msgstr "Argumentuaren laburpena"
+
+msgid "Plugin is not configured."
+msgstr "Plugina ez dago konfiguratuta."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Liburuaren metadatuak (izenburua, egilea eta uneko irakurketa-posizioa, kapitulua barne) gehitzen dizkie liburu-testuingurua gaituta duten promptei (lehenespenez: Azaldu, Testuinguru historikoa, Laburtu, Gako-puntuak eta ELI5). Prompt bakoitzaren portaera gainidatzi daiteke konfigurazio-fitxategiko use_book_context ezarpenarekin."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI hiztegiaren atalen zerrenda aurrez ezarria."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Emozio-egoera/tonu nagusia:"
+
+msgid "Pronunciation"
+msgstr "Ahoskera"
+
+msgid "Protagonist's current objective:"
+msgstr "Protagonistaren egungo helburua:"
+
+msgid "Protocol: %1"
+msgstr "Protokoloa: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Hornitzailea %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Hornitzailea %1 KONFIGURATU GABE"
+
+msgid "Provider API"
+msgstr "Hornitzailearen APIa"
+
+msgid "Provider Name"
+msgstr "Hornitzailearen izena"
+
+msgid "Provider data not initialized."
+msgstr "Hornitzailearen datuak ez dira hasieratu."
+
+msgid "Provider name is required."
+msgstr "Hornitzailearen izena beharrezkoa da."
+
+msgid "Provider not found."
+msgstr "Ez da hornitzailerik aurkitu."
+
+msgid "Provider record must be a table."
+msgstr "Hornitzailearen erregistroa taula bat izan behar da."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Ez dira aurkitu %1 hornitzailearen ezarpenak. Egiaztatu zure configuration.lua fitxategia."
+
+msgid "Providers and Models"
+msgstr "Hornitzaileak eta modeloak"
+
+msgid "Publication Date"
+msgstr "Argitalpen-data"
+
+msgid "Publisher"
+msgstr "Argitaletxea"
+
+msgid "Purge"
+msgstr "Garbitu"
+
+msgid "Purge Settings"
+msgstr "Ezarpenak garbitu"
+
+msgid "Question"
+msgstr "Galdera"
+
+msgid "Quick Note"
+msgstr "Ohar azkarra"
+
+msgid "Quick note saved successfully"
+msgstr "Ohar azkarra behar bezala gorde da"
+
+msgid "Re-immersion"
+msgstr "Berriro murgiltzea"
+
+msgid "Reader settings are not available."
+msgstr "Irakurlearen ezarpenak ez daude erabilgarri."
+
+msgid "Reading progress"
+msgstr "Irakurketa aurrerapena"
+
+msgid "Reasoning Option"
+msgstr "Arrazoiketa aukera"
+
+msgid "Reasoning Options - %1"
+msgstr "Arrazoiketa aukerak - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Laburpena"
+
+msgid "Recap (AI)"
+msgstr "Laburpena (AI)"
+
+msgid "Remove"
+msgstr "Kendu"
+
+msgid "Remove Card %1?"
+msgstr "Kendu %1 txartela?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Kendu [%s] azpimarra-menutik?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Kendua <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Erabiltzaileak eskaera ezeztatu du."
+
+msgid "Request cancelled by user."
+msgstr "Erabiltzaileak eskaera ezeztatu du."
+
+msgid "Request failed: %1"
+msgstr "Eskaerak huts egin du: %1"
+
+msgid "Reset"
+msgstr "Berrezarri"
+
+msgid "Reset Assistant Settings"
+msgstr "Berrezarri Laguntzailearen Ezarpenak"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Berrezarri assistant.koplugin ezarpen guztiak?\n"
+"\n"
+"Honek plugin-a fabrikako lehenetsietara itzultzen du. Ezarpenen UI bidez gehitutako hornitzaileak, API gakoak eta bilaketa-tresnen kredentzialak kenduko dira. configuration.lua fitxategia gordeko da."
+
+msgid "Response Font: %1"
+msgstr "Erantzunaren letra-tipoa: %1"
+
+msgid "Response Settings"
+msgstr "Erantzunaren ezarpenak"
+
+msgid "Response Text Font Size"
+msgstr "Erantzun Testuaren Letra-tamaina"
+
+msgid "Right to Left"
+msgstr "Eskuinetik ezkerrera"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Eginkizuna eta funtzioa"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Bideratu hautapen laburrak AI hiztegira, itzultzailearen ordez.\n"
+"\n"
+"- Laburtzat jotzen da: 5 hitz arte; CJK testuak, hitz\n"
+"  bereizlerik ez baitu, 8 karaktere arte.\n"
+"- Hautapen laburrek AI hiztegia irekitzen dute; hautapen luzeagoak\n"
+"  ohi bezala itzultzen dira."
+
+msgid "Runtime"
+msgstr "Exekuzio-ingurunea"
+
+msgid "Save"
+msgstr "Gorde"
+
+msgid "Save conversation to"
+msgstr "Gorde elkarrizketa hemen"
+
+msgid "Saved as Annotation"
+msgstr "Oharpen gisa gordea"
+
+msgid "Saved to: %1"
+msgstr "Gordeta: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Elkarrizketa AI Notes-era gordetzen du"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Hitza hiztegi-eraikitzailean gordetzen du"
+
+msgid "Scroll"
+msgstr "Korritu"
+
+msgid "Search"
+msgstr "Bilatu"
+
+msgid "Search Models"
+msgstr "Bilatu ereduak"
+
+msgid "Search keywords are empty."
+msgstr "Bilaketa-hitzak hutsik daude."
+
+msgid "Search tool data not initialized."
+msgstr "Bilaketa-tresnaren datuak ez dira hasieratu."
+
+msgid "Search tool not found."
+msgstr "Ez da bilaketa-tresna aurkitu."
+
+msgid "Search tool record must be a table."
+msgstr "Bilaketa-tresnaren erregistroa taula bat izan behar da."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Bilatzen %1-rekin ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Hautatu AI oharra"
+
+msgid "Select a model:"
+msgstr "Hautatu eredu bat:"
+
+msgid "Set"
+msgstr "Ezarri"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Liburuaren metadatuak ezarri?\n"
+"Izenburua: %1\n"
+"Egilea: %2"
+
+msgid "Settings"
+msgstr "Ezarpenak"
+
+msgid "Show Follow-up Questions"
+msgstr "Erakutsi jarraipen-galderak"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Erakutsi nabarmendutako testua goialdean"
+
+msgid "Show Reasoning"
+msgstr "Erakutsi arrazoiketa"
+
+msgid "Show Reasoning Text"
+msgstr "Erakutsi arrazoiketa-testua"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Erakutsi AIaren erantzunaren pentsamendu-prozesu sakona (arrazoiketa), baldin badago."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Erakutsi erantzunaren edukiarekin lotutako jarraipen-galderak."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Erantzuna bakarrik erakusten du: ez erabiltzaile/laguntzaile izenbururik, ez lehen botoi-ilararik, ez arrazoiketarik eta ez jarraipen-galderarik. Erantzunaren gaineko ekintzak soilik mantentzen ditu (Oharpena, Hiztegi-eraikitzailea) Itxi botoiaren ondoan. Arrazoiketa-testua eta Jarraipen-galderak desaktibatzen ditu aktibo dagoen bitartean."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Prompt bat seinalatu zaion testua bere bloke propio gisa erakusten du txandaren goialdean, galderaren gainean, jatorrizkoa erantzunarekin alderatu ahal izateko. Orduan, galderaren burbuilak ez du testu hori berriz errepikatzen."
+
+msgid "Similar Books Recommendations"
+msgstr "Antzeko liburuen gomendioak"
+
+msgid "Simplify"
+msgstr "Sinplifikatu"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Hiztegi-kontsulta adimenduna 'Itzuli' funtziorako"
+
+msgid "Standard - standard definitions"
+msgstr "Estandarra - definizio estandarrak"
+
+msgid "Stop"
+msgstr "Gelditu"
+
+msgid "Stopped Reason: "
+msgstr "Gelditzeko arrazoia: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Jarioko testuaren korritze automatikoa"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Stream-a edukirik eta tresna-deialdirik gabe amaitu da."
+
+msgid "Stream failed with no error message."
+msgstr "Stream-ak huts egin du errorerik gabe."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Egitura eta perpausak"
+
+msgid "Summarize"
+msgstr "Laburbildu"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Nabarmenduak eta oharrak erabiliz egindako laburpena"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Liburuaren laburpena zure nabarmendutakoak eta oharrak erabiliz."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Liburuaren laburpena, egilearen biografia, testuinguru historikoa eta antzeko liburuen gomendio-zerrenda deskribapenekin."
+
+msgid "Switch"
+msgstr "Aldatu"
+
+msgid "Synonyms"
+msgstr "Sinonimoak"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Laburpena"
+
+msgid "Take Quick Notes"
+msgstr "Hartu ohar azkarrak"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Hartu zure AI oharretan gordeko diren ohar azkarrak."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Sakatu txartel bat editatzeko edo kentzeko."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Term X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Terminoak eta kontzeptuak"
+
+msgid "Test"
+msgstr "Proba"
+
+msgid "Text Appearance"
+msgstr "Testuaren itxura"
+
+msgid "Text Direction: %1"
+msgstr "Testuaren norabidea: %1"
+
+msgid "Text Size: %1"
+msgstr "Testu-tamaina: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Testua arbelean kopiatu da"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AIaren erantzunak baliogabeko txartel-JSONa zeukan."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AIaren erantzunak txartel gehiegi zeuzkan."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AIaren erantzunak ez zeukan txartelik."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AIaren erantzunak ez zeukan txartel-datu baliagaberik."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "'Itzuli' integratuak bere emaitza oharpen gisa gordeko du eta gainjartze txiki batean erakutsiko du."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "%1-rentzako handlerra ez da aurkitu. Ziurtatu handlerra api_handlers direktorioan dagoela."
+
+msgid "The model could not identify this book."
+msgstr "Ereduak ezin izan du liburu hau identifikatu."
+
+msgid "Thinking ..."
+msgstr "Pentsatzen ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Liburu honen testua ezin da fitxategi-kudeatzailetik irakurri. Ireki liburua eta erabili Identifikatu Liburu Hau."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Botoi honek ohar azkar bat sortzen du nabarmendutako testuarekin."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Fitxategi hau %2 da:\n"
+"\n"
+"%1\n"
+"\n"
+"Ziur zaude ireki nahi duzula?\n"
+"\n"
+"Fitxategi handiak irekitzeak denbora har dezake."
+
+msgid "This is a custom prompt"
+msgstr "Prompt pertsonalizatu bat da."
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Prompt honek liburuaren testuingurua ezagutzen duen hiztegi gisa jokatzen du nabarmendutako testuarentzat, hitz edo esaldi batera arte."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Prompt honek nabarmendutako testuaren gramatika aztertzen du, haren egituraren eta egon daitezkeen akats gramatikalen azalpen zehatza emanez."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Prompt honek nabarmendutako testuaren hiztegia aztertzen du, hitz konplexuak identifikatuz eta definizioak, sinonimoak eta erabilera-adibideak emanez."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Prompt honek egitura sistematiko bat sortzen du literaturako hitz edo esaldien testuinguruaren araberako definizioak sortzeko, nabarmendutako terminoa inguruko testuan aztertuz, esanahi literala eta testuinguruaren garrantzia harrapatzen dituzten azalpen ñabarduak emateko."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Prompt honek nabarmendutako testua bost urteko ume bati bezala azaltzen du, kontzeptu konplexuak erraz ulertzeko moduko terminoetan sinplifikatuz."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Prompt honek nabarmendutako testua zehatz-mehatz azaltzen du, argitasuna eta ulermena bermatuz."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Prompt honek nabarmendutako testuko puntu nagusiak atera eta zerrendatzen ditu, argitasuna eta antolaketa bermatuz."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Prompt honek Wikipedia estiloko artikulu zabal bat sortzen du nabarmendutako testuan oinarrituta, egitateen zehaztasuna eta neutraltasuna bermatuz."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Prompt honek nabarmendutako testuaren testuinguru historiko zehatza ematen du, haren garrantzia eta atzealdea azalduz."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Prompt honek nabarmendutako testua sinplifikatzen du ulertzeko errazagoa izan dadin."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Prompt honek nabarmendutako testua laburbiltzen du, haren puntu nagusiak eta funtsezko xehetasunak jasoz."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Prompt honek nabarmendutako testua beste hizkuntza batera itzultzen du."
+
+msgid "Timeline"
+msgstr "Denbora-lerroa"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Aholkua: idatzi user/repo fork baterako (main adarra) edo user/repo@branch adar edo etiketa zehatz baterako."
+
+msgid "Title"
+msgstr "Izenburua"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Izenburuaren edo egilearen metadatuak falta dira edo osatugabeak daude, eta beraz AIaren emaitza ez da fidagarria izango. Erabili Identifikatu (AI) horiek lehenago ezartzeko."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid-en inportatzeko, hautatu TSV fitxategia hemen:\n"
+"%1\n"
+"\n"
+"Ezarri bereizlea Tab gisa, aukeratu Basic noten mota, esleitu 1. eremua Front-i eta 2. eremua Back-i, eta gero aukeratu sorta bat eta inportatu. Fitxategiak ez du goiburuko errenkadarik; errenkada bakoitza txartel bat da."
+
+msgid "To-Do / Action Items"
+msgstr "Egitekoak / Ekintza-zerrenda"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Tresna-deialdi gehiegi izan dira; prozesua eten da."
+
+msgid "Tool call did not include id."
+msgstr "Tresna-deiak ez du id barne hartzen."
+
+msgid "Tool call did not include search keywords."
+msgstr "Tresna-deiak ez du bilaketa-hitzik barne hartzen."
+
+msgid "Translate"
+msgstr "Itzuli"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Itzuli (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Liburuaren deskribapena AIaren bidez itzultzen du."
+
+msgid "Translation"
+msgstr "Itzulpena"
+
+msgid "Type your question here"
+msgstr "Idatzi zure galdera hemen"
+
+msgid "Type your question here..."
+msgstr "Idatzi zure galdera hemen..."
+
+msgid "URL: %1"
+msgstr "URLa: %1"
+
+msgid "Unknown Author"
+msgstr "Egile ezezaguna"
+
+msgid "Unknown Title"
+msgstr "Izenburu ezezaguna"
+
+msgid "Unknown error"
+msgstr "Errore ezezaguna"
+
+msgid "Unknown search tool: %1"
+msgstr "Bilaketa-tresna ezezaguna: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Onartzen ez den API protokoloa."
+
+msgid "Update"
+msgstr "Eguneratu"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Erabilera-aholkuak\n"
+"\n"
+"Hautatu:\n"
+"Nabarmendu testua (edo hitz bat) liburuan, eta sakatu [AI laguntzailea] agertzen den menuan.\n"
+"\n"
+"Luze sakatu:\n"
+"- Prompt-botoi batean: nabarmendu-menuan gehitu.\n"
+"- Nabarmendu-menuko botoi batean: kendu.\n"
+"- Itxi botoian: urrats batean liburura itzuli.\n"
+"\n"
+"Oso luze sakatu (3 segundo baino gehiago):\n"
+"Liburuko hitz bakar batean, nabarmendu-menua erakusteko (hiztegiaren ordez).\n"
+"\n"
+"Multi-swipe (adibidez, %1, %2, %3):\n"
+"Emaitza-elkarrizketa ixteko (Itxi botoia urrun dagoelako).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Erabili AI laguntzailea 'Itzuli'rako"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Erabili liburuaren testua X-Ray eta Laburpenerako"
+
+msgid "Use web search"
+msgstr "Erabili web bilaketa"
+
+msgid "User:"
+msgstr "Erabiltzailea:"
+
+msgid "Version Info"
+msgstr "Bertsioaren informazioa"
+
+msgid "View"
+msgstr "Ikusi"
+
+msgid "Vocabulary"
+msgstr "Hiztegia"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Hiztegi-eraikitzailea"
+
+msgid "Waiting for the model ..."
+msgstr "Modeloaren zain ..."
+
+msgid "Web Search"
+msgstr "Web bilaketa"
+
+msgid "Web Search %1 %2"
+msgstr "Web bilaketa %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Zer den"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Gaituta dagoenean, Laburpen eta X-Ray funtzioek automatikoki gehitzen dute zure uneko irakurketa-posiziorainoko liburuaren testua testuinguru gisa. Honek liburu-mailako funtzioei bakarrik eragiten die, ez nabarmentze-menuko promptei, eta token-kontsumoa nabarmen handitzen du."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Non gelditu zen ekintza:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Hitz forma eta lema"
+
+msgid "Word Origin"
+msgstr "Hitzaren jatorria"
+
+msgid "Write a question"
+msgstr "Idatzi galdera bat"
+
+msgid "Write an answer"
+msgstr "Idatzi erantzun bat"
+
+msgid "Write quick notes here"
+msgstr "Idatzi ohar azkarrak hemen"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Bai"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Liburu hau hasi berri duzu (% 3 baino gutxiago irakurrita). Baliteke hobea izatea lehenengo irakurtzen hastea. Oraindik ere nahi duzu AIaren Recap bat?"
+
+msgid "Your API key"
+msgstr "Zure API gakoa"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Konfigurazio-fitxategian definitutako zure prompt propioak"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "artxiboa ez da assistant.koplugin pakete baliogabea"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "adar, etiketa, user/repo edo user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: eredu-hornitzaileak baliogabeak dira."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "adibidez, google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: ezin izan da itzulitako datua analizatu"
+
+msgid "invalid repository or branch/tag"
+msgstr "biltegi edo adar/etiketa baliogabea"

@@ -1,0 +1,1750 @@
+# Latvian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid " - p. %1/%2"
+msgstr " - lpp. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" kopsavilkums grāmatai, strukturēts konkrētās sadaļās, piemēram, Tēli, Vietas, Tēmas, Termini un jēdzieni, Laika līnija un Atkārtota iegremdēšanās."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Iespējams, šīs tēmas jums šķitīs interesantas:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - izvēlieties darbību"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 apstrādātājs neatbalsta savienojuma pārbaudi"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Tulkot' kā anotācija"
+
+msgid "(No response)"
+msgstr "(Nav atbildes)"
+
+msgid "(empty response body)"
+msgstr "(tukša atbildes pamatteksts)"
+
+msgid "(none)"
+msgstr "(nav)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Pievienot šo pogu iezīmju izvēlnei?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI piezīmju fails:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API aizņemts</b>\n"
+"Mēģinājumi %1/%2 ... Atkārtot pēc (%d s)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API kļūda</b>\n"
+"%1\n"
+"\n"
+"<b>Pakalpojumu sniedzējs:</b> %2\n"
+"<b>Modelis:</b> %3\n"
+"\n"
+"Mēģiniet izvēlēties citu pakalpojumu sniedzēju iestatījumu dialogā."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API atgrieza kļūdu</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API neatgrieza derīgu atbildi</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Notiek grāmatas konteksta analīze Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Uzdodiet jautājumu par šo grāmatu:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Nevar piekļūt noklusējuma žurnālu mapei: %1</b>\n"
+"Tiek izmantota sākotnējā atrašanās vieta."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Detaļas:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Lejupielāde ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Atzars/Iezīme: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Kļūda:</b> Nav saņemta neviena kartīte"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Kļūda:</b> Atbilde nav saņemta"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Notiek modeļu ielāde...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Notiek %1 instalēšana...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Modeļa atbilde:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Vēl nav iestatīts neviens pakalpojumu sniedzējs.</b>\n"
+"Lūdzu, pievienojiet pakalpojumu sniedzēju sadaļā Iestatījumi vai configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametri</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Spriešana (nav galīgās atbildes)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Spriešana:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Pieprasījums</b> — POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Atbilde</b> — HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Notiek savienojuma pārbaude...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Nezināms funkcijas veids:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Ir pieejama jauna %1 spraudņa versija (%2). Lūdzu, atjauniniet!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Ļoti īss, bez spoileriem, grāmatas kopsavilkums līdz pašreizējam lasīšanas progresam."
+
+msgid "AI Assistant"
+msgstr "AI palīgs"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI palīgs: Neizdevās pārbaudīt atjauninājumus: %1"
+
+msgid "AI Dictionary"
+msgstr "AI vārdnīca"
+
+msgid "AI Language: "
+msgstr "AI valoda: "
+
+msgid "AI Note Name"
+msgstr "AI piezīmes nosaukums"
+
+msgid "AI Notes"
+msgstr "AI piezīmes"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI piezīmes (AI sarunas žurnāls)"
+
+msgid "AI Notes Folder"
+msgstr "AI piezīmju mape"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI piezīmju mape: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI piezīmju iestatījumi"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI piezīmju mapes ceļš:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI piezīmes ir tavs sarunas žurnāls: tam tiek pievienotas AI atbildes un ātrās piezīmes. Vari veidot vairākas AI piezīmes, lai sakārtotu savus žurnālus."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI piezīmju ceļš nav direktorija: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI piezīmju saglabāšana neizdevās. Turpina..."
+
+msgid "AI Notes: %1"
+msgstr "AI piezīmes: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI kopsavilkums tiks iespējots nākamajā reizē, kad tiks atvērta ilgi nelasīta grāmata."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI kopsavilkumi"
+
+msgid "AI Response Language"
+msgstr "AI atbildes valoda"
+
+msgid "AI Response Language Setting"
+msgstr "AI atbildes valodas iestatījums"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI termina X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI atbild"
+
+msgid "AI note name cannot be empty."
+msgstr "AI piezīmes nosaukums nevar būt tukšs."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI piezīmes nosaukums nedrīkst saturēt '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI piezīmes nosaukums nedrīkst saturēt ceļa atdalītājus."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI piezīmes nosaukums nedrīkst beigties ar atstarpi vai punktu."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI piezīmes nosaukums satur rakstzīmes, ko failsistēma neatbalsta."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI piezīmes nosaukums ir rezervēts failu sistēmā."
+
+msgid "AI note name must be text."
+msgstr "AI piezīmes nosaukumam ir jābūt tekstam."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI piezīmes ceļš nav fails: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI piezīmes ceļš nav pieejams."
+
+msgid "API Key"
+msgstr "API atslēga"
+
+msgid "API error: %1"
+msgstr "API kļūda: %1"
+
+msgid "API key is required for %1."
+msgstr "API atslēga ir nepieciešama %1."
+
+msgid "API key is required."
+msgstr "API atslēga ir obligāta."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API atslēga %1 nedrīkst saturēt atstarpes vai rindu pārtraukumus."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API atslēga nedrīkst saturēt atstarpes vai rindu pārtraukumus."
+
+msgid "About the Author"
+msgstr "Par autoru"
+
+msgid "Actionable Takeaways"
+msgstr "Praktiskās atziņas"
+
+msgid "Active: %1"
+msgstr "Aktīvā: %1"
+
+msgid "Add"
+msgstr "Pievienot"
+
+msgid "Add %1"
+msgstr "Pievienot %1"
+
+msgid "Add %1 Provider"
+msgstr "Pievienot %1 pakalpojumu sniedzēju"
+
+msgid "Add Book Metadata as Context"
+msgstr "Pievienot grāmatas metadatus kā kontekstu"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Pievienot blakus esošās lapas tekstu kā kontekstu"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Pievienojiet pakalpojumu sniedzējus no galvenās izvēlnes:\n"
+"%1 -> AI palīgs -> Iestatījumi -> Pakalpojumu sniedzēja API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Pievienots <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Pievienots vārdu krājuma veidotājam"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Pievieno katru vārdnīcā meklēto vārdu vārdu krājuma veidotājam, tiklīdz parādās rezultāts."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Jūsu grāmatas izcēlumu, piezīmju un AI piezīmju satura analīze."
+
+msgid "Annotate"
+msgstr "Anotēt"
+
+msgid "Annotation added successfully"
+msgstr "Anotācija veiksmīgi pievienota"
+
+msgid "Answer"
+msgstr "Atbilde"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Vai tiešām notīrīt asistenta spraudņa iestatījumus?\n"
+"Tas atiestatīs asistenta spraudni uz stāvokli, kāds tas bija pēc pirmās instalēšanas.\n"
+"\n"
+"configuration.lua ir drošībā, tiek notīrīti tikai iestatījumi."
+
+msgid "Ask"
+msgstr "Jautāt"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Uzdot citu jautājumu"
+
+msgid "Ask a Question"
+msgstr "Uzdot jautājumu"
+
+msgid "Ask a general question"
+msgstr "Uzdot vispārīgu jautājumu"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Uzdot jautājumu par iezīmēto tekstu"
+
+msgid "Ask anything about this book..."
+msgstr "Jautājiet jebko par šo grāmatu..."
+
+msgid "Ask anything..."
+msgstr "Jautājiet jebko..."
+
+msgid "Ask the AI a question"
+msgstr "Uzdodiet AI jautājumu"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Lūgt AI noteikt atvērtās grāmatas nosaukumu un autoru pēc tās sākuma teksta."
+
+msgid "Assistant settings are not available."
+msgstr "Asistenta iestatījumi nav pieejami."
+
+msgid "Attach Prior Text"
+msgstr "Pievienot iepriekšējo tekstu"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Pievieno atbildi kā grāmatas piezīmi pašreizējam iezīmējumam, pēc tam aizver šo logu"
+
+msgid "Author"
+msgstr "Autors"
+
+msgid "Auto"
+msgstr "Automātiski"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Automātiski pievienot vārdu vārdu krājuma veidotājam"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Automātisks kopsavilkums, atverot ilgi nelasītas grāmatas"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Automātiski saglabāt sarunas AI piezīmēs"
+
+msgid "Base URL"
+msgstr "Bāzes URL"
+
+msgid "Base URL is required for %1."
+msgstr "Bāzes URL ir nepieciešams %1."
+
+msgid "Base URL is required."
+msgstr "Bāzes URL ir obligāts."
+
+msgid "Base URL must not contain spaces."
+msgstr "Pamata URL nedrīkst saturēt atstarpes."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Bāzes URL jāsākas ar http:// vai https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Pamata URL, piem., https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Grāmatas analīze"
+
+msgid "Book Info (AI)"
+msgstr "Grāmatas informācija (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Grāmatas informācija"
+
+msgid "Book Insights"
+msgstr "Grāmatas ieskati"
+
+msgid "Book Summary & Recs"
+msgstr "Grāmatas kopsavilkums un ieteikumi"
+
+msgid "Book metadata updated."
+msgstr "Grāmatas metadati atjaunināti."
+
+msgid "Both Question and Answer are required."
+msgstr "Ir nepieciešams gan jautājums, gan atbilde."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Zars/birka \"%1\" netika atrasts."
+
+msgid "Browse Models"
+msgstr "Pārlūkot modeļus"
+
+msgid "Browse available models from the current provider"
+msgstr "Pārlūkot pieejamos modeļus no pašreizējā pakalpojumu sniedzēja"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Iebūvētā meklēšana izmanto pakalpojumu sniedzēja vietējo meklēšanas rīku:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kartīte %1\n"
+"Jautājums: %2\n"
+"Atbilde: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Tēli"
+
+msgid "Checking for updates..."
+msgstr "Notiek atjauninājumu pārbaude..."
+
+msgid "Choose Definition Sections"
+msgstr "Izvēlēties definīcijas sadaļas"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Izvēlieties AI piezīmi, kurā saglabāt jūsu piezīmes."
+
+msgid "Clear"
+msgstr "Notīrīt"
+
+msgid "Close"
+msgstr "Aizvērt"
+
+msgid "Composing answer ..."
+msgstr "Notiek atbildes veidošana ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Īsi - atbilde īsos teikumos"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfigurācija nav atrasta. Lūdzu, vispirms iestatiet configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Konfigurējiet AI LLM atbildes valodu. Pēc noklusējuma tiek izmantota KOReader saskarnes valoda."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Konfigurētā AI piezīmju mape nav pieejama: %1"
+
+msgid "Connection test successful."
+msgstr "Savienojuma pārbaude veiksmīga."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Konteksta ierobežojumi"
+
+msgid "Context Settings"
+msgstr "Konteksta iestatījumi"
+
+msgid "Contextual Connections"
+msgstr "Kontekstuālās saiknes"
+
+msgid "Contextual Notes"
+msgstr "Konteksta piezīmes"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Konteksta piezīmes / pārdomas"
+
+msgid "Continue"
+msgstr "Turpināt"
+
+msgid "Contradictions / Open Questions"
+msgstr "Pretrunas / atklātie jautājumi"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Saruna saglabāta AI piezīmēs"
+
+msgid "Copied to clipboard."
+msgstr "Nokopēts starpliktuvē."
+
+msgid "Copy"
+msgstr "Kopēt"
+
+msgid "Copy to Clipboard"
+msgstr "Kopēt starpliktuvē"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Pamatargumenti"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Pamatideja"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Neizdevās izvēlēties unikālu faila nosaukumu kartīšu eksportam."
+
+msgid "Could not close AI note file."
+msgstr "Nevarēja aizvērt AI piezīmes failu."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Nevarēja izveidot AI piezīmju mapi: %1"
+
+msgid "Could not create AI note."
+msgstr "Nevarēja izveidot AI piezīmi."
+
+msgid "Could not create AI note: %1"
+msgstr "Nevarēja izveidot AI piezīmi: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Neizdevās izveidot TSV failu: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Neizdevās izgūt tekstu no šīs grāmatas."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Neizdevās pabeigt TSV faila rakstīšanu: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Nevarēja nolasīt AI piezīmju mapes saturu: %1"
+
+msgid "Could not open AI note file."
+msgstr "Nevarēja atvērt AI piezīmes failu."
+
+msgid "Could not parse the identification result."
+msgstr "Neizdevās apstrādāt identificēšanas rezultātu."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Nevarēja saglabāt izvēlētajā AI piezīmē.\n"
+"Saglabāts: %1"
+
+msgid "Could not select AI note."
+msgstr "Nevarēja atlasīt AI piezīmi."
+
+msgid "Could not write AI note file."
+msgstr "Nevarēja ierakstīt AI piezīmes failā."
+
+msgid "Create"
+msgstr "Izveidot"
+
+msgid "Create an AI note."
+msgstr "Izveidot AI piezīmi."
+
+msgid "Cultural Significance"
+msgstr "Kultūras nozīme"
+
+msgid "Current Chapter Only"
+msgstr "Tikai pašreizējā nodaļa"
+
+msgid "Current version:"
+msgstr "Pašreizējā versija:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Pielāgots"
+
+msgid "Custom Prompt"
+msgstr "Pielāgota uzvedne"
+
+msgid "Custom Prompts"
+msgstr "Pielāgoti prompti"
+
+msgid "Default"
+msgstr "Noklusējums"
+
+msgid "Delete"
+msgstr "Dzēst"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Dzēst failu?\n"
+"%1\n"
+"Šo darbību nevar atsaukt."
+
+msgid "Delete provider %1?"
+msgstr "Dzēst pakalpojumu sniedzēju %1?"
+
+msgid "Description: %1"
+msgstr "Apraksts: %1"
+
+msgid "Development branch:"
+msgstr "Izstrādes atzars:"
+
+msgid "Device"
+msgstr "Ierīce"
+
+msgid "Dictionary"
+msgstr "Vārdnīca"
+
+msgid "Dictionary Language"
+msgstr "Vārdnīcas valoda"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Vārdnīcas uznirstošā loga pogas"
+
+msgid "Dictionary Settings"
+msgstr "Vārdnīcas iestatījumi"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Vārdnīca vai tulkošana?\n"
+"\n"
+"Šī atlase izskatās pēc vārda vai īsas frāzes.\n"
+"\n"
+"To varēsiet mainīt vēlāk: Iestatījumi > Citi iestatījumi > Viedā vārdnīcas meklēšana opcijai 'Tulkot'."
+
+msgid "Display name"
+msgstr "Parādāmais nosaukums"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Vai vēlaties AI kopsavilkumu?\n"
+"Par %1, autors %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Rediģēt"
+
+msgid "Edit %1"
+msgstr "Rediģēt %1"
+
+msgid "Edit Card %1"
+msgstr "Rediģēt kartīti %1"
+
+msgid "Empty Error"
+msgstr "Tukša kļūda"
+
+msgid "Enable Stream Response"
+msgstr "Iespējot straumēto atbildi"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Uzlabojiet savu KOReader pieredzi ar AI"
+
+msgid "Enter Model ID"
+msgstr "Ievadiet modeļa ID"
+
+msgid "Enter a question before proceeding."
+msgstr "Pirms turpināšanas ievadiet jautājumu."
+
+msgid "Enter a question to ask the AI."
+msgstr "Ievadiet jautājumu, ko uzdot AI."
+
+msgid "Enter a word to look up..."
+msgstr "Ievadiet vārdu, ko uzmeklēt..."
+
+msgid "Enter text to search for"
+msgstr "Ievadiet meklējamo tekstu"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Laikmets un fons"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Kļūdu labošana (ja piemērojams)"
+
+msgid "Error Message"
+msgstr "Kļūdas ziņojums"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Būtiskie fakti un secinājumi"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Attīstība un saiknes"
+
+msgid "Example"
+msgstr "Piemērs"
+
+msgid "Explain"
+msgstr "Izskaidrot"
+
+msgid "Export to AnkiDroid"
+msgstr "Eksportēt uz AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Neizdevās iegūt modeļus"
+
+msgid "Failed to save provider."
+msgstr "Neizdevās saglabāt pakalpojumu sniedzēju."
+
+msgid "Failed to save search tool."
+msgstr "Neizdevās saglabāt meklēšanas rīku."
+
+msgid "Failed to start subprocess for request"
+msgstr "Neizdevās palaist apakšprocesu pieprasījumam"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Fails neeksistē.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filtrs: \"%1\""
+
+msgid "Find"
+msgstr "Meklēt"
+
+msgid "Find first"
+msgstr "Meklēt pirmo"
+
+msgid "Find next"
+msgstr "Meklēt nākamo"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Kartītei %1 trūkst jautājuma vai atbildes."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Kartīte %1 nav derīga jautājumu un atbilžu kartīte."
+
+msgid "Flashcards"
+msgstr "Kartītes"
+
+msgid "Flashcards exported to %1"
+msgstr "Kartītes eksportētas uz %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Detalizētai informācijai apmeklējiet 'Configuration' wiki lapu vietnē GitHub."
+
+msgid "Full - full definitions"
+msgstr "Pilna - pilnas definīcijas"
+
+msgid "Fun Analogy"
+msgstr "Jautra analoģija"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Vispārīga saruna"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Parasti <b>NEIZVĒLIETIES</b> vairāk nekā vienu — izvēlieties parametru, kas atbilst jūsu modelim un platformai. Nepareizs parametrs var izraisīt API kļūdas. \n"
+"\n"
+"Izvēlētā vērtība aizstāj konfigurācijas additional_parameters. Ja izvēlētajām opcijām ir viena un tā pati atslēga, tiek izmantota tikai pēdējā sarakstā esošā."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Ģenerējiet kodolīgas jautājumu un atbilžu kartītes no sniegtā teksta."
+
+msgid "Genre"
+msgstr "Žanrs"
+
+msgid "Grammar"
+msgstr "Gramatika"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Apstrādātājs %1 nav pieejams pakalpojumu sniedzējam: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Apstrādātājs nav atrasts: %1. Lūdzu, pārbaudiet savu configuration.lua failu."
+
+msgid "Highlight & Note Analysis"
+msgstr "Iezīmju un piezīmju analīze"
+
+msgid "Highlight functionality not available"
+msgstr "Izcelšanas funkcionalitāte nav pieejama"
+
+msgid "Highlighted text:"
+msgstr "Iezīmētais teksts:"
+
+msgid "Historical Context"
+msgstr "Vēsturiskais konteksts"
+
+msgid "Historical and Cultural Context"
+msgstr "Vēsturiskais un kultūras konteksts"
+
+msgid "Identify (AI)"
+msgstr "Identificēt (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Identificēt šo grāmatu"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Uzlabo atbilžu precizitāti, izmantojot reāllaika tīmekļa rezultātus. \n"
+"Piezīme: tiek piemērots lielāks tokenu patēriņš un papildu API maksas."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Noteikt atvērtās grāmatas nosaukumu un autoru pēc tās sākuma teksta un saglabāt tos kā pielāgotus metadatus."
+
+msgid "Integrated Summary"
+msgstr "Integrēts kopsavilkums"
+
+msgid "Invalid AI note entry."
+msgstr "Nederīgs AI piezīmes ieraksts."
+
+msgid "Invalid AI note filename."
+msgstr "Nederīgs AI piezīmes faila nosaukums."
+
+msgid "Justify"
+msgstr "Aizlīdzināt"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Vārdnīcas atbildēm jābūt īsām: ne vairāk kā viens vai divi teikumi katrā sadaļā."
+
+msgid "Key Points"
+msgstr "Galvenie punkti"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Galvenās atziņas"
+
+msgid "Large Streaming Window"
+msgstr "Liels straumēšanas logs"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Pēdējo reizi lasīts pirms stundas."
+msgstr[1] "Pēdējo reizi lasīts pirms %1 stundām."
+msgstr[2] "Pēdējo reizi lasīts pirms %1 stundām."
+
+msgid "Latest version:"
+msgstr "Jaunākā versija:"
+
+msgid "Leave blank to use: %1"
+msgstr "Atstājiet tukšu, lai izmantotu: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Atstājiet šos laukus tukšus, lai izmantotu saskarnes valodu: %1"
+
+msgid "Left to Right"
+msgstr "No kreisās uz labo"
+
+msgid "Locations"
+msgstr "Vietas"
+
+msgid "Look Up"
+msgstr "Uzmeklēt"
+
+msgid "Main Themes"
+msgstr "Galvenās tēmas"
+
+msgid "Markdown Engine"
+msgstr "Markdown dzinis"
+
+msgid "Meaning & Usage"
+msgstr "Nozīme un lietojums"
+
+msgid "Metadata could not be saved."
+msgstr "Neizdevās saglabāt metadatus."
+
+msgid "Minimalist Mode"
+msgstr "Minimālisma režīms"
+
+msgid "Model"
+msgstr "Modelis"
+
+msgid "Model Built-In"
+msgstr "Modeļa iebūvētais"
+
+msgid "Model reset: %1"
+msgstr "Modelis atiestatīts: %1"
+
+msgid "Model: %1"
+msgstr "Modelis: %1"
+
+msgid "Models"
+msgstr "Modeļi"
+
+msgid "Models: %1"
+msgstr "Modeļi: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modeļi: %1 (atbilstoši)"
+
+msgid "Multiple AI Notes"
+msgstr "Vairākas AI piezīmes"
+
+msgid "Narrative element in focus:"
+msgstr "Stāstījuma elements uzmanības centrā:"
+
+msgid "New AI Note"
+msgstr "Jauna AI piezīme"
+
+msgid "New AI Note..."
+msgstr "Jauna AI piezīme..."
+
+msgid "No"
+msgstr "Nē"
+
+msgid "No AI Notes folder is set."
+msgstr "Nav iestatīta AI piezīmju mape."
+
+msgid "No AI notes yet"
+msgstr "Vēl nav AI piezīmju"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Nav konfigurēts neviens aktīvs pakalpojumu sniedzējs. Lūdzu, pievienojiet to iestatījumos."
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI piezīmēm nav pieejama bāzes mape."
+
+msgid "No book is open."
+msgstr "Nav atvērta neviena grāmata."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Nav atvērta neviena grāmata. Failu pārvaldniekā ilgi piespiediet grāmatu un izvēlieties Grāmatas informācija (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Vairs nav palikusi neviena kartīte. Aizveriet šo priekšskatījumu."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Nav pieejami kopīgi parametri apstrādātājam %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Kartīšu eksportam nav pieejama neviena mape."
+
+msgid "No highlight to annotate"
+msgstr "Nav izcēluma, ko anotēt"
+
+msgid "No models available."
+msgstr "Nav pieejamu modeļu."
+
+msgid "No models matching \"%1\"."
+msgstr "Nav modeļu, kas atbilst \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Noklusējuma AI piezīmei nav pieejams ceļš."
+
+msgid "No response received."
+msgstr "Nav saņemta atbilde."
+
+msgid "No text left to annotate"
+msgstr "Vairs nav teksta, ko anotēt"
+
+msgid "No text selected"
+msgstr "Nav atlasīts teksts"
+
+msgid "No text to annotate"
+msgstr "Nav teksta, ko anotēt"
+
+msgid "No valid custom prompt found"
+msgstr "Nav atrasts derīgs pielāgots prompts."
+
+msgid "No word to add"
+msgstr "Nav vārda, ko pievienot"
+
+msgid "None"
+msgstr "Nav"
+
+msgid "Not found."
+msgstr "Nav atrasts."
+
+msgid "OK"
+msgstr "Labi"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA ATJAUNINĀJUMS OK.\n"
+" Nepieciešama restartēšana."
+
+msgid "OTA Update"
+msgstr "OTA atjauninājums"
+
+msgid "OTA update canceled."
+msgstr "OTA atjauninājums atcelts."
+
+msgid "OTA update failed: %1"
+msgstr "OTA atjaunināšana neizdevās: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA atjauninājums neizdevās: nederīga ievade %1. Izmantojiet zaru, tagu, lietotājs/repo vai lietotājs/repo@zars."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Tikai iebūvētā darbība 'Tulkot' (tā, ko aizstāj iestatījums \"Lietot MI asistentu darbībai 'Tulkot'\") ievēro šo slēdzi: tās rezultāts tiek saglabāts kā piezīme jaunam atlases iezīmējumam un rādīts mazā peldošā pārklājumā virs tā, nevis rezultātu logā. Asistenta paša tulkošanas pogas vienmēr atver rezultātu logu. Ja saglabāšana neizdodas, rezultātu logs tiek atvērts kā parasti."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "To izmanto tikai tās uzvednes, kas izvēlējušās izmantot grāmatas kontekstu (pēc noklusējuma: Paskaidrot, Vēsturiskais konteksts, Apkopot, Galvenie punkti un ELI5). Kad tas ir iespējots, iezīmētās lapas un blakus esošo lappušu teksts tiek nosūtīts AI kā fona informācija. Nepieciešama teksta atlase, un tas palielina tokenu patēriņu."
+
+msgid "Open"
+msgstr "Atvērt"
+
+msgid "Open conflict or mystery:"
+msgstr "Atklāts konflikts vai noslēpums:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI saderīgs Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Citi iestatījumi"
+
+msgid "Outstanding questions:"
+msgstr "Neatbildētie jautājumi:"
+
+msgid "Page"
+msgstr "Lapa"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Vārdšķiras un laiki"
+
+msgid "Pick one via Browse Models"
+msgstr "Izvēlieties vienu, izmantojot modeļu pārlūkošanu"
+
+msgid "Platform"
+msgstr "Platforma"
+
+msgid "Please enter a note before saving."
+msgstr "Lūdzu, ievadiet pierakstu pirms saglabāšanas."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Lūdzu, atveriet šo grāmatu un sāciet lasīt, pirms pieprasāt kopsavilkumu."
+
+msgid "Plot Summary"
+msgstr "Sižeta kopsavilkums"
+
+msgid "Plugin is not configured."
+msgstr "Spraudnis nav konfigurēts."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Pievieno grāmatas metadatus (nosaukumu, autoru un pašreizējo lasīšanas pozīciju, ieskaitot nodaļu) to uzvedņu sākumā, kas izvēlējušās izmantot grāmatas kontekstu (pēc noklusējuma: Paskaidrot, Vēsturiskais konteksts, Apkopot, Galvenie punkti un ELI5). Uzvednes uzvedību var pārrakstīt, izmantojot use_book_context konfigurācijas failā."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Priekšiestatīts AI vārdnīcas sadaļu saraksts."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Valdošais emocionālais stāvoklis/tonis:"
+
+msgid "Pronunciation"
+msgstr "Izruna"
+
+msgid "Protagonist's current objective:"
+msgstr "Galvenā varoņa pašreizējais mērķis:"
+
+msgid "Protocol: %1"
+msgstr "Protokols: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Nodrošinātājs %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Nodrošinātājs %1 NAV KONFIGURĒTS"
+
+msgid "Provider API"
+msgstr "Pakalpojumu sniedzēja API"
+
+msgid "Provider Name"
+msgstr "Pakalpojuma sniedzēja nosaukums"
+
+msgid "Provider data not initialized."
+msgstr "Pakalpojumu sniedzēja dati nav inicializēti."
+
+msgid "Provider name is required."
+msgstr "Pakalpojumu sniedzēja nosaukums ir obligāts."
+
+msgid "Provider not found."
+msgstr "Pakalpojumu sniedzējs nav atrasts."
+
+msgid "Provider record must be a table."
+msgstr "Pakalpojumu sniedzēja ierakstam jābūt tabulai."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Pakalpojumu sniedzēja iestatījumi nav atrasti: %1. Lūdzu, pārbaudiet savu configuration.lua failu."
+
+msgid "Providers and Models"
+msgstr "Pakalpojumu sniedzēji un modeļi"
+
+msgid "Publication Date"
+msgstr "Izdošanas datums"
+
+msgid "Publisher"
+msgstr "Izdevējs"
+
+msgid "Purge"
+msgstr "Iztīrīt"
+
+msgid "Purge Settings"
+msgstr "Notīrīt iestatījumus"
+
+msgid "Question"
+msgstr "Jautājums"
+
+msgid "Quick Note"
+msgstr "Ātrā piezīme"
+
+msgid "Quick note saved successfully"
+msgstr "Ātrais pieraksts veiksmīgi saglabāts"
+
+msgid "Re-immersion"
+msgstr "Atgriešanās stāstā"
+
+msgid "Reader settings are not available."
+msgstr "Lasītāja iestatījumi nav pieejami."
+
+msgid "Reading progress"
+msgstr "Lasīšanas progress"
+
+msgid "Reasoning Option"
+msgstr "Spriešanas opcija"
+
+msgid "Reasoning Options - %1"
+msgstr "Spriešanas opcijas - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Kopsavilkums"
+
+msgid "Recap (AI)"
+msgstr "Kopsavilkums (AI)"
+
+msgid "Remove"
+msgstr "Noņemt"
+
+msgid "Remove Card %1?"
+msgstr "Noņemt kartīti %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Noņemt [%s] no iezīmēšanas izvēlnes?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Noņemts <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Lietotājs atcēla pieprasījumu."
+
+msgid "Request cancelled by user."
+msgstr "Lietotājs atcēla pieprasījumu."
+
+msgid "Request failed: %1"
+msgstr "Pieprasījums neizdevās: %1"
+
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgid "Reset Assistant Settings"
+msgstr "Atiestatīt asistenta iestatījumus"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Atiestatīt visus assistant.koplugin iestatījumus?\n"
+"\n"
+"Tas atjaunos spraudņa rūpnīcas noklusējuma iestatījumus. Pakalpojumu sniedzēji, API atslēgas un meklēšanas rīka akreditācijas dati, kas pievienoti, izmantojot iestatījumu saskarni, tiks noņemti.\n"
+"Fails configuration.lua tiks saglabāts."
+
+msgid "Response Font: %1"
+msgstr "Atbildes fonts: %1"
+
+msgid "Response Settings"
+msgstr "Atbildes iestatījumi"
+
+msgid "Response Text Font Size"
+msgstr "Atbildes teksta fonta lielums"
+
+msgid "Right to Left"
+msgstr "No labās uz kreiso"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Loma un funkcija"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Novirzīt īsas atlases uz AI vārdnīcu, nevis tulkotāju.\n"
+"\n"
+"- Par īsu uzskata: līdz 5 vārdiem; CJK tekstam, kurā nav vārdu\n"
+"  atdalītāju, līdz 8 rakstzīmēm.\n"
+"- Īsas atlases atver AI vārdnīcu; garākas atlases tiek\n"
+"  tulkotas kā parasti."
+
+msgid "Runtime"
+msgstr "Izpildlaiks"
+
+msgid "Save"
+msgstr "Saglabāt"
+
+msgid "Save conversation to"
+msgstr "Saglabāt sarunu"
+
+msgid "Saved as Annotation"
+msgstr "Saglabāts kā anotācija"
+
+msgid "Saved to: %1"
+msgstr "Saglabāts: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Saglabā sarunu AI piezīmēs"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Saglabā vārdu vārdu krājuma veidotājā"
+
+msgid "Scroll"
+msgstr "Ritināt"
+
+msgid "Search"
+msgstr "Meklēt"
+
+msgid "Search Models"
+msgstr "Meklēt modeļus"
+
+msgid "Search keywords are empty."
+msgstr "Meklēšanas atslēgvārdi ir tukši."
+
+msgid "Search tool data not initialized."
+msgstr "Meklēšanas rīka dati nav inicializēti."
+
+msgid "Search tool not found."
+msgstr "Meklēšanas rīks nav atrasts."
+
+msgid "Search tool record must be a table."
+msgstr "Meklēšanas rīka ierakstam jābūt tabulai."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Notiek meklēšana ar %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Izvēlēties AI piezīmi"
+
+msgid "Select a model:"
+msgstr "Izvēlieties modeli:"
+
+msgid "Set"
+msgstr "Iestatīt"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Iestatīt grāmatas metadatus?\n"
+"Nosaukums: %1\n"
+"Autors: %2"
+
+msgid "Settings"
+msgstr "Iestatījumi"
+
+msgid "Show Follow-up Questions"
+msgstr "Rādīt papildu jautājumus"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Rādīt iezīmēto tekstu augšpusē"
+
+msgid "Show Reasoning"
+msgstr "Rādīt spriešanu"
+
+msgid "Show Reasoning Text"
+msgstr "Rādīt spriešanas tekstu"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Rādīt AI atbildes dziļās domāšanas procesu (spriešanu), ja tāds ir."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Rādīt papildu jautājumus, kas saistīti ar atbildes saturu."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Rāda tikai atbildi: bez Lietotāja/Asistenta virsrakstiem, bez pirmās pogu rindas, bez spriešanas un bez papildu jautājumiem. Saglabā tikai darbības ar pašu atbildi (Anotēt, Vārdu krājums) blakus Aizvērt. Kamēr aktīvs, izslēdz Spriešanas tekstu un Papildu jautājumus."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Rāda tekstu, uz kuru norādīja uzvedne, kā atsevišķu bloku gājiena augšpusē, virs jautājuma, lai oriģinālu varētu salīdzināt ar atbildi. Jautājuma burbulis tad to vairs neatkārto."
+
+msgid "Similar Books Recommendations"
+msgstr "Līdzīgu grāmatu ieteikumi"
+
+msgid "Simplify"
+msgstr "Vienkāršot"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Viedā vārdnīcas meklēšana opcijai 'Tulkot'"
+
+msgid "Standard - standard definitions"
+msgstr "Standarta - standarta definīcijas"
+
+msgid "Stop"
+msgstr "Apturēt"
+
+msgid "Stopped Reason: "
+msgstr "Apturēšanas iemesls: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Straumētā teksta automātiskā ritināšana"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Straume beidzās bez satura un bez rīku izsaukumiem."
+
+msgid "Stream failed with no error message."
+msgstr "Straume neizdevās bez kļūdas ziņojuma."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struktūra un teikumi"
+
+msgid "Summarize"
+msgstr "Apkopot"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Kopsavilkums, izmantojot iezīmes un piezīmes"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Grāmatas kopsavilkums, izmantojot jūsu iezīmējumus un piezīmes."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Grāmatas kopsavilkums, autora biogrāfija, vēsturiskais konteksts un līdzīgu grāmatu ieteikumu saraksts ar aprakstiem."
+
+msgid "Switch"
+msgstr "Pārslēgt"
+
+msgid "Synonyms"
+msgstr "Sinonīmi"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Veikt ātros pierakstus"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Veiciet ātrās piezīmes, kas tiks saglabātas jūsu AI piezīmēs."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Pieskarieties kartītei, lai to rediģētu vai noņemtu."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Termina X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Termini un jēdzieni"
+
+msgid "Test"
+msgstr "Pārbaudīt"
+
+msgid "Text Appearance"
+msgstr "Teksta izskats"
+
+msgid "Text Direction: %1"
+msgstr "Teksta virziens: %1"
+
+msgid "Text Size: %1"
+msgstr "Fonta lielums: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Teksts kopēts starpliktuvē"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI atbildē bija nederīgs kartīšu JSON."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI atbildē bija pārāk daudz kartīšu."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI atbildē nebija nevienas kartītes."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI atbildē nebija derīgu kartīšu datu."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Iebūvētā funkcija 'Tulkot' saglabās savu rezultātu kā anotāciju un rādīs to mazā pārklājumā."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Apstrādātājs %1 netika atrasts. Lūdzu, pārliecinieties, ka apstrādātājs atrodas api_handlers direktorijā."
+
+msgid "The model could not identify this book."
+msgstr "Modelis nevarēja identificēt šo grāmatu."
+
+msgid "Thinking ..."
+msgstr "Domā ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Šīs grāmatas tekstu failu pārvaldniekā nolasīt nevar. Atveriet grāmatu un izmantojiet “Identificēt šo grāmatu”."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Šī poga izveido ātro piezīmi ar iezīmēto tekstu."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Šis fails ir %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Vai tiešām vēlaties to atvērt?\n"
+"\n"
+"Lielu failu atvēršana var aizņemt kādu laiku."
+
+msgid "This is a custom prompt"
+msgstr "Šis ir pielāgots prompts"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Šī uzvedne darbojas kā uz grāmatu orientēta vārdnīca atzīmētajam tekstam — vārdam vai frāzei."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Šī uzvedne analizē iezīmētā teksta gramatiku, sniedzot detalizētu tā struktūras un visu gramatikas kļūdu skaidrojumu."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Šī uzvedne analizē iezīmētā teksta vārdu krājumu, identificē sarežģītus vārdus un sniedz definīcijas, sinonīmus un lietojuma piemērus."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Šī uzvedne izveido strukturētu sistēmu, lai ģenerētu kontekstjutīgas vārdu vai frāžu definīcijas no literatūras, analizējot iezīmēto terminu tā apkārtējā tekstā, lai sniegtu niansētus skaidrojumus, kas ietver gan tiešo nozīmi, gan kontekstuālo nozīmi."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Šī uzvedne izskaidro iezīmēto tekstu tā, it kā tas būtu piecgadīgam bērnam, vienkāršojot sarežģītus jēdzienus viegli saprotamos terminos."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Šī uzvedne detalizēti izskaidro iezīmēto tekstu, nodrošinot skaidrību un sapratni."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Šī uzvedne izceļ un uzskaita galvenos punktus no iezīmētā teksta, nodrošinot skaidrību un organizētību."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Šī uzvedne ģenerē visaptverošu Wikipedia stila rakstu, pamatojoties uz iezīmēto tekstu, nodrošinot faktu precizitāti un neitralitāti."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Šī uzvedne sniedz detalizētu vēsturisko kontekstu iezīmētajam tekstam, izskaidrojot tā nozīmi un fonu."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Šī uzvedne vienkāršo iezīmēto tekstu, lai to būtu vieglāk saprast."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Šī uzvedne apkopo iezīmēto tekstu, ietverot tā galvenos punktus un būtiskās detaļas."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Šī uzvedne tulko iezīmēto tekstu uz citu valodu."
+
+msgid "Timeline"
+msgstr "Laika līnija"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Padoms: ievadiet lietotājs/repo atzaram (galvenajam zaram) vai lietotājs/repo@zars konkrētam zaram vai tagam."
+
+msgid "Title"
+msgstr "Virsraksts"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Nosaukuma vai autora metadati trūkst vai ir nepilnīgi, tāpēc AI rezultāts var būt neuzticams. Vispirms izmantojiet \"Identificēt (AI)\", lai tos iestatītu."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Lai importētu AnkiDroid, atlasiet TSV failu:\n"
+"%1\n"
+"\n"
+"Iestatiet atdalītāju uz Tab, izvēlieties Basic piezīmes tipu, piešķiriet 1. lauku laukam Front un 2. lauku laukam Back, pēc tam izvēlieties kavu un importējiet. Failā nav galvenes rindas; katra rinda ir viena kartīte."
+
+msgid "To-Do / Action Items"
+msgstr "Uzdevumi / rīcības punkti"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Pārāk daudz rīku izsaukumu kārtu; pārtraucu."
+
+msgid "Tool call did not include id."
+msgstr "Rīka izsaukumā nebija iekļauts id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Rīka izsaukumā nebija iekļauti meklēšanas atslēgvārdi."
+
+msgid "Translate"
+msgstr "Tulkot"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Tulkot (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Tulko grāmatas aprakstu ar AI."
+
+msgid "Translation"
+msgstr "Tulkojums"
+
+msgid "Type your question here"
+msgstr "Ierakstiet savu jautājumu šeit"
+
+msgid "Type your question here..."
+msgstr "Ierakstiet savu jautājumu šeit..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Nezināms autors"
+
+msgid "Unknown Title"
+msgstr "Nezināms nosaukums"
+
+msgid "Unknown error"
+msgstr "Nezināma kļūda"
+
+msgid "Unknown search tool: %1"
+msgstr "Nezināms meklēšanas rīks: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Neatbalstīts API protokols."
+
+msgid "Update"
+msgstr "Atjaunināt"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Lietošanas padomi\n"
+"\n"
+"Atlasiet:\n"
+"Iezīmējiet tekstu (vai vārdu) grāmatā, pēc tam nospiediet [AI palīgs] uznirstošajā izvēlnē.\n"
+"\n"
+"Ilga nospiešana:\n"
+"- Uz Prompt pogas: pievienot iezīmēšanas izvēlnei.\n"
+"- Uz iezīmēšanas izvēlnes pogas, lai to noņemtu.\n"
+"- Uz aizvēršanas pogas, lai atgrieztos grāmatā vienā solī.\n"
+"\n"
+"Ļoti ilga nospiešana (vairāk nekā 3 sekundes):\n"
+"Uz viena vārda grāmatā, lai parādītu iezīmēšanas izvēlni (nevis vārdnīcu).\n"
+"\n"
+"Vairāku pirkstu vilkšana (piem., %1, %2, %3):\n"
+"Uz rezultāta dialoga, lai aizvērtu (jo aizvēršanas poga ir tālu).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Izmantot AI asistentu 'Tulkot' funkcijai"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Izmantot grāmatas tekstu X-Ray un kopsavilkumam"
+
+msgid "Use web search"
+msgstr "Izmantot tīmekļa meklēšanu"
+
+msgid "User:"
+msgstr "Lietotājs:"
+
+msgid "Version Info"
+msgstr "Versijas informācija"
+
+msgid "View"
+msgstr "Skatīt"
+
+msgid "Vocabulary"
+msgstr "Vārdu krājums"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Vārdu krājums"
+
+msgid "Waiting for the model ..."
+msgstr "Gaida modeli ..."
+
+msgid "Web Search"
+msgstr "Tīmekļa meklēšana"
+
+msgid "Web Search %1 %2"
+msgstr "Tīmekļa meklēšana %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Kas tas ir"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Ja šī opcija ir iespējota, kopsavilkuma un X-Ray funkcijas automātiski kā kontekstu iekļauj grāmatas tekstu līdz jūsu pašreizējai lasīšanas vietai. Tas ietekmē tikai grāmatas līmeņa funkcijas, nevis izcelšanas izvēlnes uzvednes, un ievērojami palielina tokenu patēriņu."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Kur darbība apstājās:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Vārda forma un lema"
+
+msgid "Word Origin"
+msgstr "Vārda izcelsme"
+
+msgid "Write a question"
+msgstr "Ierakstiet jautājumu"
+
+msgid "Write an answer"
+msgstr "Ierakstiet atbildi"
+
+msgid "Write quick notes here"
+msgstr "Rakstiet ātros pierakstus šeit"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Jā"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Jūs tikko sākāt šo grāmatu (izlasīti mazāk nekā 3%). Iespējams, labāk vispirms sākt lasīt. Vai joprojām vēlaties AI kopsavilkumu?"
+
+msgid "Your API key"
+msgstr "Jūsu API atslēga"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Jūsu pašu prompti, kas definēti konfigurācijas failā"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arhīvs nav derīga assistant.koplugin pakotne"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "zars, tags, lietotājs/repo vai lietotājs/repo@zars"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: modeļu pakalpojumu sniedzēji nav derīgi."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "piem., google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: neizdevās parsēt atgrieztos datus"
+
+msgid "invalid repository or branch/tag"
+msgstr "nederīgs repozitorijs vai zars/tags"

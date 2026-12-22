@@ -1,0 +1,1749 @@
+# Greek translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - σ. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Περίληψη «X-Ray» για ένα βιβλίο, δομημένη σε συγκεκριμένες ενότητες όπως Χαρακτήρες, Τοποθεσίες, Θέματα, Όροι & Έννοιες, Χρονοδιάγραμμα και Επαναβύθιση."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Μπορεί να βρείτε αυτά τα θέματα ενδιαφέροντα:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - επιλέξτε μια ενέργεια"
+
+msgid "%1 handler does not support connection testing"
+msgstr "Ο χειριστής %1 δεν υποστηρίζει δοκιμή σύνδεσης"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Μετάφραση' ως Σχολιασμός"
+
+msgid "(No response)"
+msgstr "(Καμία απάντηση)"
+
+msgid "(empty response body)"
+msgstr "(κενό σώμα απόκρισης)"
+
+msgid "(none)"
+msgstr "(κανένα)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Να προστεθεί αυτό το κουμπί στο Μενού Επισήμανσης;"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Αρχείο σημειώσεων AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>Το API είναι απασχολημένο</b>\n"
+"Προσπάθειες %1/%2 ... Νέα προσπάθεια σε (%d δευτ.)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Σφάλμα API</b>\n"
+"%1\n"
+"\n"
+"<b>Πάροχος:</b> %2\n"
+"<b>Μοντέλο:</b> %3\n"
+"\n"
+"Δοκιμάστε άλλο πάροχο στον διάλογο ρυθμίσεων."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>Το API επέστρεψε σφάλμα</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>Το API δεν επέστρεψε αξιοποιήσιμη απάντηση</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Ανάλυση του πλαισίου του βιβλίου για Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Κάντε μια ερώτηση για αυτό το βιβλίο:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Δεν είναι δυνατή η πρόσβαση στον προεπιλεγμένο φάκελο για τα αρχεία καταγραφής: %1</b>\n"
+"Χρησιμοποιείται η αρχική τοποθεσία."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Λεπτομέρεια:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Λήψη ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Διακλάδωση/Ετικέτα: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Σφάλμα:</b> Δεν ελήφθησαν κάρτες"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Σφάλμα:</b> Δεν λήφθηκε απάντηση"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Φόρτωση μοντέλων...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Εγκατάσταση %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Απάντηση μοντέλου:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Δεν έχει ρυθμιστεί ακόμα κάποιος πάροχος.</b>\n"
+"Προσθέστε έναν πάροχο στις Ρυθμίσεις ή στο configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Παράμετροι</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Συλλογισμός (χωρίς τελική απάντηση)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Συλλογισμός:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Αίτημα</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Απόκριση</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Δοκιμή σύνδεσης...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Άγνωστος τύπος δυνατότητας:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Μια νέα έκδοση του πρόσθετου %1 (%2) είναι διαθέσιμη. Παρακαλώ ενημερώστε!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Μια πολύ σύντομη περίληψη του βιβλίου χωρίς spoilers, μέχρι την τρέχουσα πρόοδο ανάγνωσης."
+
+msgid "AI Assistant"
+msgstr "Βοηθός AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI Βοηθός: Αποτυχία ελέγχου ενημερώσεων: %1"
+
+msgid "AI Dictionary"
+msgstr "Λεξικό AI"
+
+msgid "AI Language: "
+msgstr "Γλώσσα AI: "
+
+msgid "AI Note Name"
+msgstr "Όνομα σημείωσης AI"
+
+msgid "AI Notes"
+msgstr "Σημειώσεις AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Σημειώσεις AI (Αρχείο καταγραφής συνομιλίας AI)"
+
+msgid "AI Notes Folder"
+msgstr "Φάκελος σημειώσεων AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Φάκελος σημειώσεων AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Ρυθμίσεις σημειώσεων AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Διαδρομή φακέλου σημειώσεων AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Οι Σημειώσεις AI είναι το αρχείο καταγραφής της συνομιλίας σας: οι απαντήσεις AI και οι γρήγορες σημειώσεις προσαρτώνται σε αυτό. Μπορείτε να δημιουργήσετε πολλαπλές σημειώσεις AI για να οργανώσετε τα αρχεία καταγραφής σας."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Η διαδρομή των Σημειώσεων AI δεν είναι φάκελος: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Η αποθήκευση των Σημειώσεων AI απέτυχε. Συνέχεια..."
+
+msgid "AI Notes: %1"
+msgstr "Σημειώσεις AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Το AI Recap θα ενεργοποιηθεί την επόμενη φορά που θα ανοίξει ένα βιβλίο που έχει μείνει καιρό αδιάβαστο."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "Ανακεφαλαιώσεις AI"
+
+msgid "AI Response Language"
+msgstr "Γλώσσα απόκρισης AI"
+
+msgid "AI Response Language Setting"
+msgstr "Ρύθμιση γλώσσας απόκρισης AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "X-Ray Όρου AI"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "Το AI απαντά"
+
+msgid "AI note name cannot be empty."
+msgstr "Το όνομα της σημείωσης AI δεν μπορεί να είναι κενό."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Το όνομα της σημείωσης AI δεν μπορεί να περιέχει '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Το όνομα της σημείωσης AI δεν μπορεί να περιέχει διαχωριστικά διαδρομής."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Το όνομα της σημείωσης AI δεν μπορεί να τελειώνει με κενό ή τελεία."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Το όνομα της σημείωσης AI περιέχει χαρακτήρες που δεν υποστηρίζονται από το σύστημα αρχείων."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Το όνομα της σημείωσης AI είναι δεσμευμένο από το σύστημα αρχείων."
+
+msgid "AI note name must be text."
+msgstr "Το όνομα της σημείωσης AI πρέπει να είναι κείμενο."
+
+msgid "AI note path is not a file: %1"
+msgstr "Η διαδρομή της σημείωσης AI δεν είναι αρχείο: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Η διαδρομή της σημείωσης AI δεν είναι διαθέσιμη."
+
+msgid "API Key"
+msgstr "Κλειδί API"
+
+msgid "API error: %1"
+msgstr "Σφάλμα API: %1"
+
+msgid "API key is required for %1."
+msgstr "Το κλειδί API απαιτείται για %1."
+
+msgid "API key is required."
+msgstr "Το κλειδί API είναι υποχρεωτικό."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Το κλειδί API δεν πρέπει να περιέχει κενά ή αλλαγές γραμμής για %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Το κλειδί API δεν πρέπει να περιέχει κενά ή αλλαγές γραμμής."
+
+msgid "About the Author"
+msgstr "Σχετικά με τον Συγγραφέα"
+
+msgid "Actionable Takeaways"
+msgstr "Εφαρμόσιμα Συμπεράσματα"
+
+msgid "Active: %1"
+msgstr "Ενεργό: %1"
+
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgid "Add %1"
+msgstr "Προσθήκη %1"
+
+msgid "Add %1 Provider"
+msgstr "Προσθήκη παρόχου %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Προσθήκη Μεταδεδομένων Βιβλίου ως Πλαίσιο"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Προσθήκη κειμένου διπλανής σελίδας ως πλαίσιο"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Προσθέστε παρόχους από το κύριο μενού:\n"
+"%1 -> AI Assistant -> Ρυθμίσεις -> API Παρόχου"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Προστέθηκε <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Προστέθηκε στο εργαλείο λεξιλογίου"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Προσθέτει κάθε λέξη που αναζητάτε στο λεξικό στη Δόμηση Λεξιλογίου μόλις εμφανιστεί το αποτέλεσμα."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Ανάλυση του περιεχομένου των επισημάνσεων, των σημειώσεων και των Σημειώσεων AI σας από το βιβλίο."
+
+msgid "Annotate"
+msgstr "Σχολιασμός"
+
+msgid "Annotation added successfully"
+msgstr "Ο σχολιασμός προστέθηκε με επιτυχία"
+
+msgid "Answer"
+msgstr "Απάντηση"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Είστε βέβαιοι ότι θέλετε να εκκαθαρίσετε τις ρυθμίσεις του πρόσθετου βοηθού;\n"
+"Αυτό επαναφέρει το πρόσθετο βοηθού στην κατάσταση της πρώτης εγκατάστασής του.\n"
+"\n"
+"Το configuration.lua είναι ασφαλές, εκκαθαρίζονται μόνο οι ρυθμίσεις."
+
+msgid "Ask"
+msgstr "Ρωτήστε"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Κάντε άλλη ερώτηση"
+
+msgid "Ask a Question"
+msgstr "Κάντε μια Ερώτηση"
+
+msgid "Ask a general question"
+msgstr "Κάντε μια γενική ερώτηση"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Κάντε μια ερώτηση σχετικά με το επισημασμένο κείμενο"
+
+msgid "Ask anything about this book..."
+msgstr "Ρωτήστε οτιδήποτε για αυτό το βιβλίο..."
+
+msgid "Ask anything..."
+msgstr "Ρωτήστε οτιδήποτε..."
+
+msgid "Ask the AI a question"
+msgstr "Κάντε μια ερώτηση στο AI"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Ζητήστε από την AI να αναγνωρίσει τον τίτλο και τον συγγραφέα του ανοιχτού βιβλίου από το αρχικό του κείμενο."
+
+msgid "Assistant settings are not available."
+msgstr "Οι ρυθμίσεις του βοηθού δεν είναι διαθέσιμες."
+
+msgid "Attach Prior Text"
+msgstr "Επισύναψη προηγούμενου κειμένου"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Επισυνάπτει την απάντηση ως σημείωση βιβλίου στην τρέχουσα επισήμανση και στη συνέχεια κλείνει αυτό το παράθυρο"
+
+msgid "Author"
+msgstr "Συγγραφέας"
+
+msgid "Auto"
+msgstr "Αυτόματα"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Αυτόματη προσθήκη λέξης στη Δόμηση Λεξιλογίου"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Αυτόματη ανακεφαλαίωση κατά το άνοιγμα βιβλίων που έχουν μείνει καιρό αδιάβαστα"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Αυτόματη αποθήκευση συνομιλιών στις Σημειώσεις AI"
+
+msgid "Base URL"
+msgstr "Βασικό URL"
+
+msgid "Base URL is required for %1."
+msgstr "Το βασικό URL απαιτείται για %1."
+
+msgid "Base URL is required."
+msgstr "Το βασικό URL είναι υποχρεωτικό."
+
+msgid "Base URL must not contain spaces."
+msgstr "Το βασικό URL δεν πρέπει να περιέχει κενά."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Το βασικό URL πρέπει να ξεκινά με http:// ή https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Δοκιμή σύνδεσης…"
+
+msgid "Book Analysis"
+msgstr "Ανάλυση Βιβλίου"
+
+msgid "Book Info (AI)"
+msgstr "Πληροφορίες βιβλίου (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Πληροφορίες Βιβλίου"
+
+msgid "Book Insights"
+msgstr "Πληροφορίες Βιβλίου"
+
+msgid "Book Summary & Recs"
+msgstr "Περίληψη Βιβλίου & Προτάσεις"
+
+msgid "Book metadata updated."
+msgstr "Τα μεταδεδομένα του βιβλίου ενημερώθηκαν."
+
+msgid "Both Question and Answer are required."
+msgstr "Απαιτούνται και η ερώτηση και η απάντηση."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Ο κλάδος/η ετικέτα \"%1\" δεν βρέθηκε."
+
+msgid "Browse Models"
+msgstr "Περιήγηση στα μοντέλα"
+
+msgid "Browse available models from the current provider"
+msgstr "Περιήγηση στα διαθέσιμα μοντέλα από τον τρέχοντα πάροχο"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Η ενσωματωμένη αναζήτηση χρησιμοποιεί το εγγενές εργαλείο αναζήτησης του παρόχου:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Κάρτα %1\n"
+"Ερώτηση: %2\n"
+"Απάντηση: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Χαρακτήρες"
+
+msgid "Checking for updates..."
+msgstr "Έλεγχος για ενημερώσεις..."
+
+msgid "Choose Definition Sections"
+msgstr "Επιλογή ενοτήτων ορισμών"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Επιλέξτε σε ποια σημείωση AI αποθηκεύονται οι σημειώσεις σας."
+
+msgid "Clear"
+msgstr "Εκκαθάριση"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Composing answer ..."
+msgstr "Σύνταξη απάντησης ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Συνοπτικό - απάντηση με σύντομες προτάσεις"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Δεν βρέθηκε διαμόρφωση. Παρακαλώ ρυθμίστε πρώτα το configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Διαμόρφωση της γλώσσας απόκρισης του AI LLM. Από προεπιλογή ορίζεται η γλώσσα διεπαφής του KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Ο ρυθμισμένος φάκελος Σημειώσεων AI δεν είναι προσβάσιμος: %1"
+
+msgid "Connection test successful."
+msgstr "Η δοκιμή σύνδεσης ήταν επιτυχής."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Περιορισμοί πλαισίου"
+
+msgid "Context Settings"
+msgstr "Ρυθμίσεις πλαισίου"
+
+msgid "Contextual Connections"
+msgstr "Συνδέσεις συμφραζομένων"
+
+msgid "Contextual Notes"
+msgstr "Σημειώσεις Πλαισίου"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Σημειώσεις Πλαισίου / Σκέψεις"
+
+msgid "Continue"
+msgstr "Συνέχεια"
+
+msgid "Contradictions / Open Questions"
+msgstr "Αντιφάσεις / Ανοιχτά Ερωτήματα"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Η συνομιλία αποθηκεύεται στις Σημειώσεις AI"
+
+msgid "Copied to clipboard."
+msgstr "Αντιγράφηκε στο πρόχειρο."
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Copy to Clipboard"
+msgstr "Αντιγραφή στο πρόχειρο"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Βασικά επιχειρήματα"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Βασική ιδέα"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Δεν ήταν δυνατή η επιλογή μοναδικού ονόματος αρχείου για την εξαγωγή καρτών."
+
+msgid "Could not close AI note file."
+msgstr "Δεν ήταν δυνατό το κλείσιμο του αρχείου σημείωσης AI."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Δεν ήταν δυνατή η δημιουργία του φακέλου Σημειώσεων AI: %1"
+
+msgid "Could not create AI note."
+msgstr "Δεν ήταν δυνατή η δημιουργία σημείωσης AI."
+
+msgid "Could not create AI note: %1"
+msgstr "Δεν ήταν δυνατή η δημιουργία σημείωσης AI: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Δεν ήταν δυνατή η δημιουργία του αρχείου TSV: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Δεν ήταν δυνατή η εξαγωγή κειμένου από αυτό το βιβλίο."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Δεν ήταν δυνατή η ολοκλήρωση της εγγραφής του αρχείου TSV: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Δεν ήταν δυνατή η καταγραφή του φακέλου Σημειώσεων AI: %1"
+
+msgid "Could not open AI note file."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του αρχείου σημείωσης AI."
+
+msgid "Could not parse the identification result."
+msgstr "Δεν ήταν δυνατή η ανάλυση του αποτελέσματος αναγνώρισης."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Δεν ήταν δυνατή η αποθήκευση στην επιλεγμένη σημείωση AI.\n"
+"Αποθηκεύτηκε σε: %1"
+
+msgid "Could not select AI note."
+msgstr "Δεν ήταν δυνατή η επιλογή σημείωσης AI."
+
+msgid "Could not write AI note file."
+msgstr "Δεν ήταν δυνατή η εγγραφή του αρχείου σημείωσης AI."
+
+msgid "Create"
+msgstr "Δημιουργία"
+
+msgid "Create an AI note."
+msgstr "Δημιουργία σημείωσης AI."
+
+msgid "Cultural Significance"
+msgstr "Πολιτιστική σημασία"
+
+msgid "Current Chapter Only"
+msgstr "Μόνο το τρέχον κεφάλαιο"
+
+msgid "Current version:"
+msgstr "Τρέχουσα έκδοση:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Custom Prompt"
+msgstr "Προσαρμοσμένη Προτροπή"
+
+msgid "Custom Prompts"
+msgstr "Προσαρμοσμένα Prompts"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Διαγραφή αρχείου;\n"
+"%1\n"
+"Αυτή η ενέργεια δεν είναι αναστρέψιμη."
+
+msgid "Delete provider %1?"
+msgstr "Διαγραφή παρόχου %1;"
+
+msgid "Description: %1"
+msgstr "Περιγραφή: %1"
+
+msgid "Development branch:"
+msgstr "Διακλάδωση ανάπτυξης:"
+
+msgid "Device"
+msgstr "Συσκευή"
+
+msgid "Dictionary"
+msgstr "Λεξικό"
+
+msgid "Dictionary Language"
+msgstr "Γλώσσα λεξικού"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Κουμπιά αναδυόμενου παραθύρου λεξικού"
+
+msgid "Dictionary Settings"
+msgstr "Ρυθμίσεις λεξικού"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Λεξικό ή Μετάφραση;\n"
+"\n"
+"Αυτή η επιλογή μοιάζει με λέξη ή σύντομη φράση.\n"
+"\n"
+"Μπορείτε να το αλλάξετε αργότερα στις Ρυθμίσεις > Άλλες ρυθμίσεις > Έξυπνη αναζήτηση λεξικού για 'Μετάφραση'."
+
+msgid "Display name"
+msgstr "Εμφανιζόμενο όνομα"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Θέλετε ανακεφαλαίωση AI;\n"
+"Για το %1 του %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Edit %1"
+msgstr "Επεξεργασία %1"
+
+msgid "Edit Card %1"
+msgstr "Επεξεργασία κάρτας %1"
+
+msgid "Empty Error"
+msgstr "Κενό σφάλμα"
+
+msgid "Enable Stream Response"
+msgstr "Ενεργοποίηση απόκρισης σε ροή"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Βελτιώστε την εμπειρία σας στο KOReader με AI"
+
+msgid "Enter Model ID"
+msgstr "Εισαγωγή αναγνωριστικού μοντέλου"
+
+msgid "Enter a question before proceeding."
+msgstr "Εισαγάγετε μια ερώτηση πριν συνεχίσετε."
+
+msgid "Enter a question to ask the AI."
+msgstr "Πληκτρολογήστε μια ερώτηση για να ρωτήσετε το AI."
+
+msgid "Enter a word to look up..."
+msgstr "Εισαγάγετε μια λέξη για αναζήτηση..."
+
+msgid "Enter text to search for"
+msgstr "Εισαγάγετε το κείμενο προς αναζήτηση"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Εποχή & Υπόβαθρο"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Διόρθωση λαθών (εάν υπάρχουν)"
+
+msgid "Error Message"
+msgstr "Μήνυμα σφάλματος"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Ουσιώδη γεγονότα & Συμπεράσματα"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Εξέλιξη & Συνδέσεις"
+
+msgid "Example"
+msgstr "Παράδειγμα"
+
+msgid "Explain"
+msgstr "Εξήγηση"
+
+msgid "Export to AnkiDroid"
+msgstr "Εξαγωγή στο AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Απέτυχε η φόρτωση μοντέλων"
+
+msgid "Failed to save provider."
+msgstr "Αποτυχία αποθήκευσης παρόχου."
+
+msgid "Failed to save search tool."
+msgstr "Αποτυχία αποθήκευσης εργαλείου αναζήτησης."
+
+msgid "Failed to start subprocess for request"
+msgstr "Αποτυχία εκκίνησης υποδιεργασίας για την αίτηση"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Το αρχείο δεν υπάρχει.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Φίλτρο: \"%1\""
+
+msgid "Find"
+msgstr "Εύρεση"
+
+msgid "Find first"
+msgstr "Εύρεση πρώτου"
+
+msgid "Find next"
+msgstr "Εύρεση επόμενου"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Η κάρτα %1 δεν έχει ερώτηση ή απάντηση."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Η κάρτα %1 δεν είναι έγκυρη κάρτα ερώτησης-απάντησης."
+
+msgid "Flashcards"
+msgstr "Κάρτες"
+
+msgid "Flashcards exported to %1"
+msgstr "Οι κάρτες εξήχθησαν στο %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Για λεπτομέρειες, επισκεφθείτε τη σελίδα wiki «Configuration» στο github."
+
+msgid "Full - full definitions"
+msgstr "Πλήρες - πλήρεις ορισμοί"
+
+msgid "Fun Analogy"
+msgstr "Διασκεδαστική αναλογία"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Γενική Συνομιλία"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Γενικά <b>ΜΗΝ</b> επιλέγετε περισσότερα από ένα - επιλέξτε μια παράμετρο που ταιριάζει με το μοντέλο και την πλατφόρμα σας. Μια λανθασμένη παράμετρος μπορεί να προκαλέσει σφάλματα API. \n"
+"\n"
+"Η επιλεγμένη τιμή υπερισχύει του additional_parameters της διαμόρφωσης. Αν οι επιλεγμένες επιλογές μοιράζονται το ίδιο κλειδί, χρησιμοποιείται μόνο η τελευταία στη λίστα."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Δημιουργήστε συνοπτικές κάρτες ερώτησης-απάντησης από το παρεχόμενο κείμενο."
+
+msgid "Genre"
+msgstr "Είδος"
+
+msgid "Grammar"
+msgstr "Γραμματική"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Ο χειριστής %1 δεν είναι διαθέσιμος για τον πάροχο: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Δεν βρέθηκε χειριστής για: %1. Ελέγξτε το αρχείο configuration.lua."
+
+msgid "Highlight & Note Analysis"
+msgstr "Ανάλυση Επισημάνσεων & Σημειώσεων"
+
+msgid "Highlight functionality not available"
+msgstr "Η λειτουργία επισήμανσης δεν είναι διαθέσιμη"
+
+msgid "Highlighted text:"
+msgstr "Επισημασμένο κείμενο:"
+
+msgid "Historical Context"
+msgstr "Ιστορικό πλαίσιο"
+
+msgid "Historical and Cultural Context"
+msgstr "Ιστορικό και Πολιτισμικό Πλαίσιο"
+
+msgid "Identify (AI)"
+msgstr "Αναγνώριση (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Αναγνώριση αυτού του βιβλίου"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Βελτιώνει την ακρίβεια των απαντήσεων με αποτελέσματα ιστού σε πραγματικό χρόνο. \n"
+"Σημείωση: Ισχύει μεγαλύτερη χρήση token και επιπλέον χρεώσεις API."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Συμπεράνετε τον τίτλο και τον συγγραφέα του ανοιχτού βιβλίου από το αρχικό του κείμενο και αποθηκεύστε τα ως προσαρμοσμένα μεταδεδομένα."
+
+msgid "Integrated Summary"
+msgstr "Ενοποιημένη Περίληψη"
+
+msgid "Invalid AI note entry."
+msgstr "Μη έγκυρη καταχώριση σημείωσης AI."
+
+msgid "Invalid AI note filename."
+msgstr "Μη έγκυρο όνομα αρχείου σημείωσης AI."
+
+msgid "Justify"
+msgstr "Πλήρης στοίχιση"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Διατηρήστε τις απαντήσεις του λεξικού σύντομες: το πολύ μία ή δύο προτάσεις ανά ενότητα."
+
+msgid "Key Points"
+msgstr "Κύρια σημεία"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Βασικά Συμπεράσματα"
+
+msgid "Large Streaming Window"
+msgstr "Μεγάλο παράθυρο ροής"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Τελευταία ανάγνωση πριν από μία ώρα."
+msgstr[1] "Τελευταία ανάγνωση πριν από %1 ώρες."
+
+msgid "Latest version:"
+msgstr "Τελευταία έκδοση:"
+
+msgid "Leave blank to use: %1"
+msgstr "Αφήστε κενό για χρήση: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Αφήστε αυτά τα πεδία κενά για να χρησιμοποιηθεί η γλώσσα διεπαφής: %1"
+
+msgid "Left to Right"
+msgstr "Αριστερά προς δεξιά"
+
+msgid "Locations"
+msgstr "Τοποθεσίες"
+
+msgid "Look Up"
+msgstr "Αναζήτηση"
+
+msgid "Main Themes"
+msgstr "Κύρια Θέματα"
+
+msgid "Markdown Engine"
+msgstr "Μηχανή Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Σημασία & Χρήση"
+
+msgid "Metadata could not be saved."
+msgstr "Δεν ήταν δυνατή η αποθήκευση των μεταδεδομένων."
+
+msgid "Minimalist Mode"
+msgstr "Μινιμαλιστική λειτουργία"
+
+msgid "Model"
+msgstr "Μοντέλο"
+
+msgid "Model Built-In"
+msgstr "Ενσωματωμένο Μοντέλο"
+
+msgid "Model reset: %1"
+msgstr "Επαναφορά μοντέλου: %1"
+
+msgid "Model: %1"
+msgstr "Μοντέλο: %1"
+
+msgid "Models"
+msgstr "Μοντέλα"
+
+msgid "Models: %1"
+msgstr "Μοντέλα: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Μοντέλα: %1 (ταίριαζοντα)"
+
+msgid "Multiple AI Notes"
+msgstr "Πολλαπλές σημειώσεις AI"
+
+msgid "Narrative element in focus:"
+msgstr "Αφηγηματικό στοιχείο στο επίκεντρο:"
+
+msgid "New AI Note"
+msgstr "Νέα σημείωση AI"
+
+msgid "New AI Note..."
+msgstr "Νέα σημείωση AI..."
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "No AI Notes folder is set."
+msgstr "Δεν έχει οριστεί φάκελος για τις σημειώσεις AI."
+
+msgid "No AI notes yet"
+msgstr "Δεν υπάρχουν ακόμη σημειώσεις AI"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Δεν έχει ρυθμιστεί ενεργός πάροχος. Προσθέστε έναν στις Ρυθμίσεις."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Δεν υπάρχει διαθέσιμος βασικός φάκελος για τις σημειώσεις AI."
+
+msgid "No book is open."
+msgstr "Δεν υπάρχει ανοιχτό βιβλίο."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Δεν υπάρχει ανοιχτό βιβλίο. Κρατήστε πατημένο ένα βιβλίο στη διαχείριση αρχείων και επιλέξτε Πληροφορίες βιβλίου (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Δεν απομένουν κάρτες. Κλείστε αυτή την προεπισκόπηση."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Δεν υπάρχουν διαθέσιμες κοινές παράμετροι για τον χειριστή %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Δεν υπάρχει διαθέσιμος φάκελος για την εξαγωγή καρτών."
+
+msgid "No highlight to annotate"
+msgstr "Δεν υπάρχει επισήμανση για σχολιασμό"
+
+msgid "No models available."
+msgstr "Δεν υπάρχουν διαθέσιμα μοντέλα."
+
+msgid "No models matching \"%1\"."
+msgstr "Δεν βρέθηκαν μοντέλα που να ταιριάζουν με \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Δεν υπάρχει διαθέσιμη διαδρομή για την προεπιλεγμένη σημείωση AI."
+
+msgid "No response received."
+msgstr "Δεν λήφθηκε καμία απόκριση."
+
+msgid "No text left to annotate"
+msgstr "Δεν απομένει κείμενο για σχολιασμό"
+
+msgid "No text selected"
+msgstr "Δεν έχει επιλεγεί κείμενο"
+
+msgid "No text to annotate"
+msgstr "Δεν υπάρχει κείμενο για σχολιασμό"
+
+msgid "No valid custom prompt found"
+msgstr "Δεν βρέθηκε έγκυρο προσαρμοσμένο prompt"
+
+msgid "No word to add"
+msgstr "Δεν υπάρχει λέξη προς προσθήκη"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "Not found."
+msgstr "Δεν βρέθηκε."
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"Η ΕΝΗΜΕΡΩΣΗ OTA ΟΛΟΚΛΗΡΩΘΗΚΕ ΕΠΙΤΥΧΩΣ.\n"
+" Απαιτείται επανεκκίνηση."
+
+msgid "OTA Update"
+msgstr "Ενημέρωση OTA"
+
+msgid "OTA update canceled."
+msgstr "Η ενημέρωση OTA ακυρώθηκε."
+
+msgid "OTA update failed: %1"
+msgstr "Η ενημέρωση OTA απέτυχε: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Η ενημέρωση OTA απέτυχε: μη έγκυρη είσοδος %1. Χρησιμοποιήστε κλάδο, tag, user/repo ή user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Μόνο η ενσωματωμένη ενέργεια 'Μετάφραση' (αυτή που αντικαθίσταται από την επιλογή \"Χρήση Βοηθού AI για το 'Μετάφραση'\") ακολουθεί αυτόν τον διακόπτη: το αποτέλεσμά της αποθηκεύεται ως σημείωση μιας νέας επισήμανσης για την επιλογή και εμφανίζεται σε μια μικρή αιωρούμενη επικάλυψη πάνω από αυτήν, αντί για το παράθυρο αποτελεσμάτων. Τα κουμπιά Μετάφραση του ίδιου του Βοηθού ανοίγουν πάντα το παράθυρο αποτελεσμάτων. Όταν η αποθήκευση αποτύχει, το παράθυρο αποτελεσμάτων ανοίγει ως συνήθως."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Χρησιμοποιείται μόνο από τις προτροπές που έχουν ενεργοποιήσει το πλαίσιο βιβλίου (από προεπιλογή: Εξήγηση, Ιστορικό Πλαίσιο, Σύνοψη, Βασικά Σημεία και ELI5). Όταν είναι ενεργό, το κείμενο της επισημασμένης σελίδας και των γειτονικών σελίδων αποστέλλεται στο AI ως υλικό αναφοράς. Απαιτεί επιλογή κειμένου και αυξάνει τη χρήση tokens."
+
+msgid "Open"
+msgstr "Άνοιγμα"
+
+msgid "Open conflict or mystery:"
+msgstr "Ανοιχτή σύγκρουση ή μυστήριο:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "Chat Completions API συμβατό με OpenAI"
+
+msgid "Other Settings"
+msgstr "Άλλες ρυθμίσεις"
+
+msgid "Outstanding questions:"
+msgstr "Εκκρεμή ερωτήματα:"
+
+msgid "Page"
+msgstr "Σελίδα"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Μέρη του λόγου & Χρόνοι"
+
+msgid "Pick one via Browse Models"
+msgstr "Επιλέξτε ένα μέσω της περιήγησης μοντέλων"
+
+msgid "Platform"
+msgstr "Πλατφόρμα"
+
+msgid "Please enter a note before saving."
+msgstr "Παρακαλώ εισάγετε μια σημείωση πριν την αποθήκευση."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Ανοίξτε αυτό το βιβλίο και ξεκινήστε να το διαβάζετε πριν ζητήσετε σύνοψη."
+
+msgid "Plot Summary"
+msgstr "Περίληψη Πλοκής"
+
+msgid "Plugin is not configured."
+msgstr "Το πρόσθετο δεν έχει ρυθμιστεί."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Προσθέτει στην αρχή των προτροπών που έχουν ενεργοποιήσει το πλαίσιο βιβλίου τα μεταδεδομένα του βιβλίου (τίτλο, συγγραφέα και τρέχουσα θέση ανάγνωσης, συμπεριλαμβανομένου του κεφαλαίου) (από προεπιλογή: Εξήγηση, Ιστορικό Πλαίσιο, Σύνοψη, Βασικά Σημεία και ELI5). Η συμπεριφορά κάθε προτροπής μπορεί να παρακαμφθεί με το use_book_context στο αρχείο ρυθμίσεων."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Προκαθορισμένη λίστα ενοτήτων του Λεξικού AI."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Επικρατούσα συναισθηματική κατάσταση/τόνος:"
+
+msgid "Pronunciation"
+msgstr "Προφορά"
+
+msgid "Protagonist's current objective:"
+msgstr "Τρέχων στόχος του πρωταγωνιστή:"
+
+msgid "Protocol: %1"
+msgstr "Πρωτόκολλο: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Πάροχος %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Πάροχος %1 ΔΕΝ ΕΧΕΙ ΡΥΘΜΙΣΤΕΙ"
+
+msgid "Provider API"
+msgstr "API Παρόχου"
+
+msgid "Provider Name"
+msgstr "Όνομα παρόχου"
+
+msgid "Provider data not initialized."
+msgstr "Τα δεδομένα παρόχου δεν έχουν αρχικοποιηθεί."
+
+msgid "Provider name is required."
+msgstr "Το όνομα παρόχου είναι υποχρεωτικό."
+
+msgid "Provider not found."
+msgstr "Ο πάροχος δεν βρέθηκε."
+
+msgid "Provider record must be a table."
+msgstr "Η εγγραφή παρόχου πρέπει να είναι πίνακας."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Δεν βρέθηκαν ρυθμίσεις παρόχου για: %1. Ελέγξτε το αρχείο configuration.lua."
+
+msgid "Providers and Models"
+msgstr "Πάροχοι και Μοντέλα"
+
+msgid "Publication Date"
+msgstr "Ημερομηνία Έκδοσης"
+
+msgid "Publisher"
+msgstr "Εκδότης"
+
+msgid "Purge"
+msgstr "Εκκαθάριση"
+
+msgid "Purge Settings"
+msgstr "Εκκαθάριση Ρυθμίσεων"
+
+msgid "Question"
+msgstr "Ερώτηση"
+
+msgid "Quick Note"
+msgstr "Γρήγορη σημείωση"
+
+msgid "Quick note saved successfully"
+msgstr "Η γρήγορη σημείωση αποθηκεύτηκε επιτυχώς"
+
+msgid "Re-immersion"
+msgstr "Επαναβύθιση"
+
+msgid "Reader settings are not available."
+msgstr "Οι ρυθμίσεις αναγνώστη δεν είναι διαθέσιμες."
+
+msgid "Reading progress"
+msgstr "Πρόοδος ανάγνωσης"
+
+msgid "Reasoning Option"
+msgstr "Επιλογή Συλλογισμού"
+
+msgid "Reasoning Options - %1"
+msgstr "Επιλογές Συλλογισμού - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Ανακεφαλαίωση"
+
+msgid "Recap (AI)"
+msgstr "Σύνοψη (AI)"
+
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+msgid "Remove Card %1?"
+msgstr "Αφαίρεση κάρτας %1;"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Να αφαιρεθεί το [%s] από το Μενού Επισήμανσης;"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Αφαιρέθηκε <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Η αίτηση ακυρώθηκε από τον χρήστη."
+
+msgid "Request cancelled by user."
+msgstr "Η αίτηση ακυρώθηκε από τον χρήστη."
+
+msgid "Request failed: %1"
+msgstr "Η αίτηση απέτυχε: %1"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Reset Assistant Settings"
+msgstr "Επαναφορά ρυθμίσεων βοηθού"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Επαναφορά όλων των ρυθμίσεων του assistant.koplugin;\n"
+"\n"
+"Αυτό επαναφέρει το πρόσθετο στις προεπιλογές εργοστασίου. Οι πάροχοι, τα κλειδιά API και τα διαπιστευτήρια εργαλείου αναζήτησης που προστέθηκαν μέσω της διεπαφής ρυθμίσεων θα καταργηθούν.\n"
+"Το αρχείο configuration.lua θα διατηρηθεί."
+
+msgid "Response Font: %1"
+msgstr "Γραμματοσειρά απάντησης: %1"
+
+msgid "Response Settings"
+msgstr "Ρυθμίσεις απόκρισης"
+
+msgid "Response Text Font Size"
+msgstr "Μέγεθος γραμματοσειράς κειμένου απόκρισης"
+
+msgid "Right to Left"
+msgstr "Δεξιά προς αριστερά"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Ρόλος & Λειτουργία"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Δρομολόγηση των σύντομων επιλογών στο Λεξικό AI αντί για τον Μεταφραστή.\n"
+"\n"
+"- Θεωρούνται σύντομες: έως 5 λέξεις· για κείμενο CJK, το οποίο δεν έχει\n"
+"  διαχωριστικά λέξεων, έως 8 χαρακτήρες.\n"
+"- Οι σύντομες επιλογές ανοίγουν το Λεξικό AI· οι μεγαλύτερες επιλογές\n"
+"  μεταφράζονται ως συνήθως."
+
+msgid "Runtime"
+msgstr "Περιβάλλον εκτέλεσης"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Save conversation to"
+msgstr "Αποθήκευση συνομιλίας σε"
+
+msgid "Saved as Annotation"
+msgstr "Αποθηκεύτηκε ως Σχολιασμός"
+
+msgid "Saved to: %1"
+msgstr "Αποθηκεύτηκε σε: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Αποθηκεύει τη συνομιλία στις Σημειώσεις AI"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Αποθηκεύει τη λέξη στο εργαλείο λεξιλογίου"
+
+msgid "Scroll"
+msgstr "Κύλιση"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Search Models"
+msgstr "Αναζήτηση μοντέλων"
+
+msgid "Search keywords are empty."
+msgstr "Οι λέξεις-κλειδιά αναζήτησης είναι κενές."
+
+msgid "Search tool data not initialized."
+msgstr "Τα δεδομένα του εργαλείου αναζήτησης δεν έχουν αρχικοποιηθεί."
+
+msgid "Search tool not found."
+msgstr "Το εργαλείο αναζήτησης δεν βρέθηκε."
+
+msgid "Search tool record must be a table."
+msgstr "Η εγγραφή του εργαλείου αναζήτησης πρέπει να είναι πίνακας."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Αναζήτηση με %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Επιλογή σημείωσης AI"
+
+msgid "Select a model:"
+msgstr "Επιλέξτε ένα μοντέλο:"
+
+msgid "Set"
+msgstr "Ορισμός"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Ορισμός μεταδεδομένων βιβλίου;\n"
+"Τίτλος: %1\n"
+"Συγγραφέας: %2"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Show Follow-up Questions"
+msgstr "Εμφάνιση επακόλουθων ερωτήσεων"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Εμφάνιση επισημασμένου κειμένου στην κορυφή"
+
+msgid "Show Reasoning"
+msgstr "Εμφάνιση συλλογισμού"
+
+msgid "Show Reasoning Text"
+msgstr "Εμφάνιση κειμένου συλλογισμού"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Εμφάνιση της διαδικασίας βαθιάς σκέψης (συλλογισμού) από την απόκριση του AI, εάν υπάρχει."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Εμφάνιση επακόλουθων ερωτήσεων που σχετίζονται με το περιεχόμενο της απόκρισης."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Εμφανίζει μόνο την απάντηση: χωρίς τίτλους Χρήστη/Βοηθού, χωρίς την πρώτη σειρά κουμπιών, χωρίς συλλογισμό και χωρίς επακόλουθες ερωτήσεις. Διατηρεί μόνο τις ενέργειες πάνω στην ίδια την απάντηση (Σχολιασμός, Εμπλουτισμός Λεξιλογίου) δίπλα στο Κλείσιμο. Απενεργοποιεί το Κείμενο Συλλογισμού και τις Επακόλουθες Ερωτήσεις όσο είναι ενεργή."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Εμφανίζει το κείμενο στο οποίο στόχευε μια προτροπή ως ξεχωριστό μπλοκ στην κορυφή του γύρου, πάνω από την ερώτηση, ώστε το πρωτότυπο να μπορεί να συγκριθεί με την απάντηση. Έτσι, η φούσκα της ερώτησης σταματά να το επαναλαμβάνει."
+
+msgid "Similar Books Recommendations"
+msgstr "Προτάσεις Παρόμοιων Βιβλίων"
+
+msgid "Simplify"
+msgstr "Απλοποίηση"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Έξυπνη αναζήτηση λεξικού για 'Μετάφραση'"
+
+msgid "Standard - standard definitions"
+msgstr "Τυπικό - τυπικοί ορισμοί"
+
+msgid "Stop"
+msgstr "Διακοπή"
+
+msgid "Stopped Reason: "
+msgstr "Λόγος διακοπής: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Αυτόματη κύλιση κειμένου ροής"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Η ροή τελείωσε χωρίς περιεχόμενο και χωρίς κλήσεις εργαλείων."
+
+msgid "Stream failed with no error message."
+msgstr "Η ροή απέτυχε χωρίς μήνυμα σφάλματος."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Δομή & Προτάσεις"
+
+msgid "Summarize"
+msgstr "Σύνοψη"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Περίληψη με Χρήση Επισημάνσεων & Σημειώσεων"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Περίληψη του βιβλίου με χρήση των επισημάνσεων και των σημειώσεών σας."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Περίληψη του βιβλίου, βιογραφία συγγραφέα, ιστορικό πλαίσιο και λίστα παρόμοιων προτάσεων βιβλίων με περιγραφές."
+
+msgid "Switch"
+msgstr "Εναλλαγή"
+
+msgid "Synonyms"
+msgstr "Συνώνυμα"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Γρήγορες σημειώσεις"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Κρατήστε γρήγορες σημειώσεις που θα αποθηκευτούν στις σημειώσεις AI σας."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Πατήστε μια κάρτα για να την επεξεργαστείτε ή να την αφαιρέσετε."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "X-Ray Όρου"
+
+msgid "Terms & Concepts"
+msgstr "Όροι & Έννοιες"
+
+msgid "Test"
+msgstr "Δοκιμή"
+
+msgid "Text Appearance"
+msgstr "Εμφάνιση κειμένου"
+
+msgid "Text Direction: %1"
+msgstr "Κατεύθυνση κειμένου: %1"
+
+msgid "Text Size: %1"
+msgstr "Μέγεθος κειμένου: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Το κείμενο αντιγράφηκε στο πρόχειρο"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Η απάντηση του AI περιείχε μη έγκυρο JSON καρτών."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Η απάντηση του AI περιείχε πάρα πολλές κάρτες."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Η απάντηση του AI δεν περιείχε καμία κάρτα."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Η απάντηση του AI δεν περιείχε έγκυρα δεδομένα καρτών."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Η ενσωματωμένη ενέργεια 'Μετάφραση' θα αποθηκεύσει το αποτέλεσμά της ως σχολιασμό και θα το εμφανίσει σε μια μικρή επικάλυψη."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Ο χειριστής για το %1 δεν βρέθηκε. Βεβαιωθείτε ότι ο χειριστής υπάρχει στον κατάλογο api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Το μοντέλο δεν μπόρεσε να αναγνωρίσει αυτό το βιβλίο."
+
+msgid "Thinking ..."
+msgstr "Σκέφτομαι ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Το κείμενο αυτού του βιβλίου δεν μπορεί να διαβαστεί από τη διαχείριση αρχείων. Ανοίξτε το βιβλίο και χρησιμοποιήστε την επιλογή «Ταυτοποίηση αυτού του βιβλίου»."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Αυτό το κουμπί δημιουργεί μια γρήγορη σημείωση με το επισημασμένο κείμενο."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Αυτό το αρχείο είναι %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Είστε σίγουροι ότι θέλετε να το ανοίξετε;\n"
+"\n"
+"Το άνοιγμα μεγάλων αρχείων μπορεί να διαρκέσει λίγη ώρα."
+
+msgid "This is a custom prompt"
+msgstr "Αυτή είναι μια προσαρμοσμένη προτροπή"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Αυτό το prompt λειτουργεί ως λεξικό με επίγνωση του βιβλίου για το επισημασμένο κείμενο, έως μία λέξη ή φράση."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Αυτό το prompt αναλύει τη γραμματική του επισημασμένου κειμένου, παρέχοντας λεπτομερή εξήγηση της δομής του και τυχόν γραμματικών λαθών."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Αυτό το prompt αναλύει το λεξιλόγιο του επισημασμένου κειμένου, εντοπίζοντας δύσκολες λέξεις και παρέχοντας ορισμούς, συνώνυμα και παραδείγματα χρήσης."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Αυτό το prompt δημιουργεί ένα δομημένο σύστημα για τη δημιουργία ορισμών λέξεων ή φράσεων από τη λογοτεχνία με επίγνωση του συμφραζομένου, αναλύοντας τον επισημασμένο όρο μέσα στο περιβάλλον κείμενό του, ώστε να παρέχει λεπτομερείς εξηγήσεις που αποτυπώνουν τόσο την κυριολεκτική σημασία όσο και τη συμφραζόμενη σημασία."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Αυτό το prompt εξηγεί το επισημασμένο κείμενο σαν να απευθύνεται σε ένα πεντάχρονο, απλοποιώντας σύνθετες έννοιες σε εύκολα κατανοητούς όρους."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Αυτό το prompt εξηγεί λεπτομερώς το επισημασμένο κείμενο, διασφαλίζοντας σαφήνεια και κατανόηση."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Αυτό το prompt εξάγει και παραθέτει τα κύρια σημεία από το επισημασμένο κείμενο, διασφαλίζοντας σαφήνεια και οργάνωση."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Αυτό το prompt δημιουργεί ένα περιεκτικό άρθρο τύπου Wikipedia με βάση το επισημασμένο κείμενο, διασφαλίζοντας την ακρίβεια των γεγονότων και την ουδετερότητα."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Αυτό το prompt παρέχει λεπτομερές ιστορικό πλαίσιο για το επισημασμένο κείμενο, εξηγώντας τη σημασία και το υπόβαθρό του."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Αυτό το prompt απλοποιεί το επισημασμένο κείμενο για να είναι πιο εύκολο να κατανοηθεί."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Αυτό το prompt συνοψίζει το επισημασμένο κείμενο, αποτυπώνοντας τα κύρια σημεία και τις ουσιώδεις λεπτομέρειες."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Αυτό το prompt μεταφράζει το επισημασμένο κείμενο σε άλλη γλώσσα."
+
+msgid "Timeline"
+msgstr "Χρονολόγιο"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Συμβουλή: εισαγάγετε user/repo για ένα fork (κύριος κλάδος) ή user/repo@branch για συγκεκριμένο κλάδο ή tag."
+
+msgid "Title"
+msgstr "Τίτλος"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Τα μεταδεδομένα τίτλου ή συγγραφέα λείπουν ή είναι ελλιπή, οπότε το αποτέλεσμα της AI μπορεί να μην είναι αξιόπιστο. Χρησιμοποιήστε την Αναγνώριση (AI) για να τα ορίσετε πρώτα."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Για εισαγωγή στο AnkiDroid, επιλέξτε το αρχείο TSV στο:\n"
+"%1\n"
+"\n"
+"Ορίστε τον διαχωριστικό σε Tab, επιλέξτε τον τύπο σημείωσης Basic, αντιστοιχίστε το πεδίο 1 στο Front και το πεδίο 2 στο Back, και έπειτα επιλέξτε μια τράπουλα και κάντε εισαγωγή. Το αρχείο δεν έχει γραμμή κεφαλίδας· κάθε γραμμή είναι μία κάρτα."
+
+msgid "To-Do / Action Items"
+msgstr "Εργασίες / Σημεία Δράσης"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Πάρα πολλοί γύροι κλήσεων εργαλείων· ματαίωση."
+
+msgid "Tool call did not include id."
+msgstr "Η κλήση εργαλείου δεν περιλάμβανε id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Η κλήση εργαλείου δεν περιλάμβανε λέξεις-κλειδιά αναζήτησης."
+
+msgid "Translate"
+msgstr "Μετάφραση"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Μετάφραση (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Μεταφράζει την περιγραφή του βιβλίου με AI."
+
+msgid "Translation"
+msgstr "Μετάφραση"
+
+msgid "Type your question here"
+msgstr "Πληκτρολογήστε την ερώτησή σας εδώ"
+
+msgid "Type your question here..."
+msgstr "Πληκτρολογήστε την ερώτησή σας εδώ..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Άγνωστος συγγραφέας"
+
+msgid "Unknown Title"
+msgstr "Άγνωστος τίτλος"
+
+msgid "Unknown error"
+msgstr "Άγνωστο σφάλμα"
+
+msgid "Unknown search tool: %1"
+msgstr "Άγνωστο εργαλείο αναζήτησης: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Μη υποστηριζόμενο πρωτόκολλο API."
+
+msgid "Update"
+msgstr "Ενημέρωση"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Συμβουλές χρήσης\n"
+"\n"
+"Επιλογή:\n"
+"Επισημάνετε κείμενο (ή μια λέξη) στο βιβλίο και έπειτα πατήστε [Βοηθός AI] στο αναδυόμενο μενού.\n"
+"\n"
+"Παρατεταμένο πάτημα:\n"
+"- Σε ένα κουμπί προτροπής: Προσθήκη στο μενού επισήμανσης.\n"
+"- Σε ένα κουμπί του μενού επισήμανσης για να το αφαιρέσετε.\n"
+"- Στο κουμπί Κλείσιμο για να επιστρέψετε στο βιβλίο με 1 βήμα.\n"
+"\n"
+"Πολύ παρατεταμένο πάτημα (πάνω από 3 δευτερόλεπτα):\n"
+"Σε μια λέξη στο βιβλίο για να εμφανιστεί το μενού επισήμανσης (αντί για το λεξικό).\n"
+"\n"
+"Πολλαπλό σάρωμα (π.χ., %1, %2, %3):\n"
+"Στο παράθυρο αποτελεσμάτων για κλείσιμο (καθώς το κουμπί Κλείσιμο είναι μακριά).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Χρήση του AI Assistant για τη «Μετάφραση»"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Χρήση κειμένου βιβλίου για X-Ray και Ανακεφαλαίωση"
+
+msgid "Use web search"
+msgstr "Χρήση αναζήτησης στο διαδίκτυο"
+
+msgid "User:"
+msgstr "Χρήστης:"
+
+msgid "Version Info"
+msgstr "Πληροφορίες Έκδοσης"
+
+msgid "View"
+msgstr "Προβολή"
+
+msgid "Vocabulary"
+msgstr "Λεξιλόγιο"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Εμπλουτισμός Λεξιλογίου"
+
+msgid "Waiting for the model ..."
+msgstr "Αναμονή για το μοντέλο ..."
+
+msgid "Web Search"
+msgstr "Αναζήτηση στο διαδίκτυο"
+
+msgid "Web Search %1 %2"
+msgstr "Αναζήτηση στο διαδίκτυο %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Τι είναι"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Όταν είναι ενεργοποιημένη, οι λειτουργίες Ανακεφαλαίωσης και X-Ray συμπεριλαμβάνουν αυτόματα το κείμενο του βιβλίου μέχρι την τρέχουσα θέση ανάγνωσης ως πλαίσιο. Αυτό επηρεάζει μόνο τις λειτουργίες σε επίπεδο βιβλίου, όχι τα prompts του μενού επισημάνσεων, και αυξάνει σημαντικά τη χρήση tokens."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Πού σταμάτησε η δράση:"
+
+msgid "Wikipedia"
+msgstr "Βικιπαίδεια"
+
+msgid "Word Form & Lemma"
+msgstr "Μορφή λέξης & Λήμμα"
+
+msgid "Word Origin"
+msgstr "Προέλευση Λέξης"
+
+msgid "Write a question"
+msgstr "Γράψτε μια ερώτηση"
+
+msgid "Write an answer"
+msgstr "Γράψτε μια απάντηση"
+
+msgid "Write quick notes here"
+msgstr "Γράψτε γρήγορες σημειώσεις εδώ"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Μόλις ξεκινήσατε αυτό το βιβλίο (έχετε ολοκληρώσει λιγότερο από 3%). Ίσως είναι καλύτερα να ξεκινήσετε πρώτα το διάβασμα. Θέλετε ακόμα μια ανακεφαλαίωση AI;"
+
+msgid "Your API key"
+msgstr "Το κλειδί API σας"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Τα δικά σας prompts που ορίζονται στο αρχείο διαμόρφωσης"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "το αρχείο δεν είναι έγκυρο πακέτο assistant.koplugin"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "κλάδος, tag, user/repo ή user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: οι πάροχοι μοντέλων δεν είναι έγκυροι."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "π.χ. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: απέτυχε η ανάλυση των επιστρεφόμενων δεδομένων"
+
+msgid "invalid repository or branch/tag"
+msgstr "μη έγκυρο αποθετήριο ή κλάδος/tag"

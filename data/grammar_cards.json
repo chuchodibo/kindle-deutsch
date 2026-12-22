@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "c01",
+    "title": "Quy tắc giống: der ■ (Maskulinum)",
+    "level": "A2",
+    "rows": [
+      [
+        "Hậu tố",
+        "Ví dụ"
+      ],
+      [
+        "-er (người/máy)",
+        "der Lehrer, der Computer"
+      ],
+      [
+        "-ling / -ig / -ich",
+        "der Frühling, der Honig"
+      ],
+      [
+        "-ismus / -or",
+        "der Optimismus, der Motor"
+      ],
+      [
+        "Ngày/Tháng/Mùa",
+        "der Montag, der Mai, der Winter"
+      ]
+    ],
+    "note_vi": "Đa số từ chỉ nam giới, thời tiết (der Regen, der Wind) và đồ uống có cồn (trừ das Bier) là der ■."
+  },
+  {
+    "id": "c02",
+    "title": "Quy tắc giống: die ● (Femininum)",
+    "level": "A2",
+    "rows": [
+      [
+        "Hậu tố",
+        "Ví dụ"
+      ],
+      [
+        "-ung / -heit / -keit",
+        "die Zeitung, die Freiheit"
+      ],
+      [
+        "-schaft / -tion",
+        "die Freundschaft, die Nation"
+      ],
+      [
+        "-tät / -ik / -ei",
+        "die Universität, die Musik"
+      ],
+      [
+        "-in (nữ) / -e (đa số)",
+        "die Ärztin, die Lampe"
+      ]
+    ],
+    "note_vi": "100% danh từ tận cùng -ung, -heit, -keit, -schaft, -tion, -tät là die ●!"
+  },
+  {
+    "id": "c03",
+    "title": "Quy tắc giống: das ▲ (Neutrum)",
+    "level": "A2",
+    "rows": [
+      [
+        "Hậu tố / Nhóm",
+        "Ví dụ"
+      ],
+      [
+        "-chen / -lein",
+        "das Mädchen, das Büchlein"
+      ],
+      [
+        "-ment / -um / -tum",
+        "das Dokument, das Studium"
+      ],
+      [
+        "Động từ → Danh từ",
+        "das Lesen, das Essen"
+      ],
+      [
+        "Tiền tố Ge- (đa số)",
+        "das Gebäude, das Gespräch"
+      ]
+    ],
+    "note_vi": "Mọi từ có đuôi thu nhỏ -chen / -lein LUÔN là das ▲, bất kể nghĩa tự nhiên."
+  },
+  {
+    "id": "c04",
+    "title": "4 Cách: Mạo từ xác định",
+    "level": "A2",
+    "rows": [
+      [
+        "Cách",
+        "der ■",
+        "die ●",
+        "das ▲ / Pl"
+      ],
+      [
+        "Nom",
+        "der",
+        "die",
+        "das / die"
+      ],
+      [
+        "Akk",
+        "den",
+        "die",
+        "das / die"
+      ],
+      [
+        "Dat",
+        "dem",
+        "der",
+        "dem / den+n"
+      ],
+      [
+        "Gen",
+        "des+s",
+        "der",
+        "des+s / der"
+      ]
+    ],
+    "note_vi": "Akk chỉ đổi giống đực (der → den). Dat số nhiều thêm -n vào danh từ!"
+  },
+  {
+    "id": "c05",
+    "title": "Giới từ + Akkusativ (Cách 4)",
+    "level": "A2",
+    "rows": [
+      [
+        "Giới từ",
+        "Nghĩa Việt",
+        "Ví dụ"
+      ],
+      [
+        "für",
+        "cho, vì",
+        "für den Freund"
+      ],
+      [
+        "um",
+        "vào lúc / quanh",
+        "um 8 Uhr"
+      ],
+      [
+        "durch",
+        "xuyên qua",
+        "durch den Park"
+      ],
+      [
+        "gegen",
+        "chống lại / khoảng",
+        "gegen die Wand"
+      ],
+      [
+        "ohne / bis",
+        "không có / đến",
+        "ohne mich"
+      ]
+    ],
+    "note_vi": "Mẹo nhớ: FUDGO + bis (für, um, durch, gegen, ohne, bis)."
+  },
+  {
+    "id": "c06",
+    "title": "Giới từ + Dativ (Cách 3)",
+    "level": "A2",
+    "rows": [
+      [
+        "Giới từ",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      [
+        "aus / bei",
+        "từ / tại",
+        "aus dem Haus, beim Arzt"
+      ],
+      [
+        "mit / nach",
+        "với / sau, tới",
+        "mit dem Bus, nach Hause"
+      ],
+      [
+        "seit / von",
+        "từ (thời gian) / của",
+        "seit einem Jahr, vom Bahnhof"
+      ],
+      [
+        "zu / gegenüber",
+        "tới / đối diện",
+        "zur Schule, dem Park gegenüber"
+      ]
+    ],
+    "note_vi": "Bài vè kinh điển: Aus – bei – mit – nach – seit – von – zu, immer mit dem Dativ du!"
+  },
+  {
+    "id": "c07",
+    "title": "Wechselpräpositionen (Akk / Dat)",
+    "level": "A2",
+    "rows": [
+      [
+        "Câu hỏi",
+        "Cách",
+        "Ví dụ"
+      ],
+      [
+        "Wohin? (Đi đâu)",
+        "+ Akk",
+        "Ich gehe in den Park."
+      ],
+      [
+        "Wo? (Ở đâu)",
+        "+ Dat",
+        "Ich bin im (=in dem) Park."
+      ],
+      [
+        "9 giới từ:",
+        "an, auf, hinter, in,",
+        "neben, über, unter, vor, zwischen"
+      ]
+    ],
+    "note_vi": "Động từ đặt/để (legen, stellen, setzen) + Akk; nằm/đứng/ngồi (liegen, stehen, sitzen) + Dat."
+  },
+  {
+    "id": "c08",
+    "title": "Giới từ + Genitiv (B1–B2)",
+    "level": "B1",
+    "rows": [
+      [
+        "Giới từ",
+        "Nghĩa Việt",
+        "Ví dụ"
+      ],
+      [
+        "trotz",
+        "mặc dù",
+        "trotz des Regens"
+      ],
+      [
+        "während",
+        "trong suốt",
+        "während der Pause"
+      ],
+      [
+        "wegen",
+        "bởi vì",
+        "wegen des Wetters"
+      ],
+      [
+        "statt / aufgrund",
+        "thay vì / do",
+        "aufgrund der Lage"
+      ]
+    ],
+    "note_vi": "Cực kỳ hay gặp trong báo tagesschau và văn viết B2."
+  },
+  {
+    "id": "c09",
+    "title": "Động từ mạnh hay gặp (Nhóm 1)",
+    "level": "A2",
+    "rows": [
+      [
+        "Infinitiv",
+        "Präteritum",
+        "Partizip II",
+        "Nghĩa"
+      ],
+      [
+        "gehen",
+        "ging",
+        "ist gegangen",
+        "đi"
+      ],
+      [
+        "kommen",
+        "kam",
+        "ist gekommen",
+        "đến"
+      ],
+      [
+        "sehen",
+        "sah",
+        "hat gesehen",
+        "nhìn"
+      ],
+      [
+        "nehmen",
+        "nahm",
+        "hat genommen",
+        "lấy"
+      ],
+      [
+        "geben",
+        "gab",
+        "hat gegeben",
+        "cho"
+      ]
+    ],
+    "note_vi": "Präteritum là thì kể chuyện chính trong tiểu thuyết & báo Đức."
+  },
+  {
+    "id": "c10",
+    "title": "Động từ mạnh hay gặp (Nhóm 2)",
+    "level": "A2",
+    "rows": [
+      [
+        "Infinitiv",
+        "Präteritum",
+        "Partizip II",
+        "Nghĩa"
+      ],
+      [
+        "sprechen",
+        "sprach",
+        "hat gesprochen",
+        "nói"
+      ],
+      [
+        "finden",
+        "fand",
+        "hat gefunden",
+        "tìm thấy"
+      ],
+      [
+        "schreiben",
+        "schrieb",
+        "hat geschrieben",
+        "viết"
+      ],
+      [
+        "lesen",
+        "las",
+        "hat gelesen",
+        "đọc"
+      ],
+      [
+        "bleiben",
+        "blieb",
+        "ist geblieben",
+        "ở lại"
+      ]
+    ],
+    "note_vi": "Nhớ: bleiben luôn đi với trợ động từ 'sein' ở Perfekt!"
+  },
+  {
+    "id": "c11",
+    "title": "Động từ mạnh hay gặp (Nhóm 3)",
+    "level": "B1",
+    "rows": [
+      [
+        "Infinitiv",
+        "Präteritum",
+        "Partizip II",
+        "Nghĩa"
+      ],
+      [
+        "stehen",
+        "stand",
+        "hat gestanden",
+        "đứng"
+      ],
+      [
+        "liegen",
+        "lag",
+        "hat gelegen",
+        "nằm"
+      ],
+      [
+        "sitzen",
+        "saß",
+        "hat gesessen",
+        "ngồi"
+      ],
+      [
+        "ziehen",
+        "zog",
+        "hat/ist gezogen",
+        "kéo/chuyển"
+      ],
+      [
+        "tragen",
+        "trug",
+        "hat getragen",
+        "mang/mặc"
+      ]
+    ],
+    "note_vi": "Đừng nhầm legen (đặt, quy tắc: legte/gelegt) với liegen (nằm, lag/gelegen)."
+  },
+  {
+    "id": "c12",
+    "title": "Động từ khuyết thiếu (Modalverben)",
+    "level": "A2",
+    "rows": [
+      [
+        "Infinitiv",
+        "er/sie",
+        "Präteritum",
+        "Nghĩa"
+      ],
+      [
+        "können",
+        "kann",
+        "konnte",
+        "có thể"
+      ],
+      [
+        "müssen",
+        "muss",
+        "musste",
+        "phải"
+      ],
+      [
+        "dürfen",
+        "darf",
+        "durfte",
+        "được phép"
+      ],
+      [
+        "sollen",
+        "soll",
+        "sollte",
+        "nên"
+      ],
+      [
+        "wollen",
+        "will",
+        "wollte",
+        "muốn"
+      ]
+    ],
+    "note_vi": "Modalverben ở Präteritum KHÔNG có dấu umlaut (konnte, musste, durfte)."
+  },
+  {
+    "id": "c13",
+    "title": "Chia đuôi tính từ sau der/die/das",
+    "level": "A2",
+    "rows": [
+      [
+        "Cách",
+        "der ■",
+        "die ●",
+        "das ▲ / Pl"
+      ],
+      [
+        "Nom",
+        "-e",
+        "-e",
+        "-e / -en"
+      ],
+      [
+        "Akk",
+        "-en",
+        "-e",
+        "-e / -en"
+      ],
+      [
+        "Dat",
+        "-en",
+        "-en",
+        "-en / -en"
+      ],
+      [
+        "Gen",
+        "-en",
+        "-en",
+        "-en / -en"
+      ]
+    ],
+    "note_vi": "Chỉ có 5 ô là -e (Nom số ít + Akk f/n), TẤT CẢ 11 ô còn lại đều là -en!"
+  },
+  {
+    "id": "c14",
+    "title": "Chia đuôi tính từ sau ein/mein/kein",
+    "level": "A2",
+    "rows": [
+      [
+        "Cách",
+        "m",
+        "f",
+        "n / Pl"
+      ],
+      [
+        "Nom",
+        "-er",
+        "-e",
+        "-es / -en"
+      ],
+      [
+        "Akk",
+        "-en",
+        "-e",
+        "-es / -en"
+      ],
+      [
+        "Dat",
+        "-en",
+        "-en",
+        "-en / -en"
+      ],
+      [
+        "Gen",
+        "-en",
+        "-en",
+        "-en / -en"
+      ]
+    ],
+    "note_vi": "ein/kein không chỉ rõ giống đực/trung nên tính từ gánh -er (m) và -es (n)."
+  },
+  {
+    "id": "c15",
+    "title": "Trật tự câu: Hauptsatz vs Nebensatz",
+    "level": "A2",
+    "rows": [
+      [
+        "Loại câu",
+        "Vị trí động từ chia"
+      ],
+      [
+        "Hauptsatz (câu chính)",
+        "Vị trí số 2 (V2)"
+      ],
+      [
+        "Satzklammer",
+        "P.II / Infinitiv / tiền tố tách ở CUỐI"
+      ],
+      [
+        "Nebensatz (weil, dass...)",
+        "Động từ chia ở CUỐI CÙNG"
+      ],
+      [
+        "Nebensatz đứng đầu",
+        "Động từ câu chính ngay sau dấu phẩy"
+      ]
+    ],
+    "note_vi": "Ví dụ: Weil ich müde bin, gehe ich früh ins Bett. (Động từ kẹp sát dấu phẩy!)"
+  },
+  {
+    "id": "c16",
+    "title": "Konjunktiv II (Giả định & Lịch sự)",
+    "level": "B1",
+    "rows": [
+      [
+        "Động từ",
+        "Konjunktiv II",
+        "Ví dụ"
+      ],
+      [
+        "haben",
+        "hätte",
+        "Wenn ich Zeit hätte..."
+      ],
+      [
+        "sein",
+        "wäre",
+        "Das wäre toll!"
+      ],
+      [
+        "können",
+        "könnte",
+        "Könnten Sie mir helfen?"
+      ],
+      [
+        "müssen / sollen",
+        "müsste / sollte",
+        "Du solltest mehr lesen."
+      ],
+      [
+        "Động từ thường",
+        "würde + Inf.",
+        "Ich würde gern fahren."
+      ]
+    ],
+    "note_vi": "Quá khứ giả định: hätte/wäre + Partizip II (Ich hätte das gewusst)."
+  },
+  {
+    "id": "c17",
+    "title": "Konjunktiv I (Đọc báo — Trích dẫn)",
+    "level": "B2",
+    "rows": [
+      [
+        "Indikativ",
+        "Konjunktiv I",
+        "Nghĩa báo chí"
+      ],
+      [
+        "er ist",
+        "er sei",
+        "(ông ấy nói) là..."
+      ],
+      [
+        "sie hat",
+        "sie habe",
+        "(bà ấy nói) có..."
+      ],
+      [
+        "es gibt",
+        "es gebe",
+        "(cho biết) có..."
+      ],
+      [
+        "man kann",
+        "man könne",
+        "(nói rằng) có thể..."
+      ],
+      [
+        "es wird",
+        "es werde",
+        "(dự báo) sẽ..."
+      ]
+    ],
+    "note_vi": "Báo tagesschau dùng Konjunktiv I để giữ trung lập khi tường thuật lời phát biểu."
+  },
+  {
+    "id": "c18",
+    "title": "Câu bị động (Passiv)",
+    "level": "B1",
+    "rows": [
+      [
+        "Thì",
+        "Công thức",
+        "Ví dụ"
+      ],
+      [
+        "Präsens",
+        "wird + P.II",
+        "Das Haus wird gebaut."
+      ],
+      [
+        "Präteritum",
+        "wurde + P.II",
+        "Das Haus wurde gebaut."
+      ],
+      [
+        "Perfekt",
+        "ist + P.II + worden",
+        "Es ist gebaut worden."
+      ],
+      [
+        "Modalverb",
+        "muss + P.II + werden",
+        "Es muss gemacht werden."
+      ]
+    ],
+    "note_vi": "Zustandspassiv (trạng thái kết quả): Das Fenster ist geöffnet."
+  },
+  {
+    "id": "c19",
+    "title": "Liên từ kép (Zweiteilige Konnektoren)",
+    "level": "B2",
+    "rows": [
+      [
+        "Cặp liên từ",
+        "Nghĩa tiếng Việt"
+      ],
+      [
+        "sowohl ... als auch",
+        "vừa ... vừa ..."
+      ],
+      [
+        "weder ... noch",
+        "không ... cũng không ..."
+      ],
+      [
+        "entweder ... oder",
+        "hoặc ... hoặc ..."
+      ],
+      [
+        "zwar ..., aber",
+        "tuy ..., nhưng ..."
+      ],
+      [
+        "je ..., desto ...",
+        "càng ..., càng ..."
+      ]
+    ],
+    "note_vi": "Sau 'je' là mệnh đề phụ (động từ cuối); sau 'desto' động từ đứng ngay sau tính từ so sánh!"
+  },
+  {
+    "id": "c20",
+    "title": "Cụm phân từ (Partizipialattribute)",
+    "level": "B2",
+    "rows": [
+      [
+        "Loại",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      [
+        "Partizip I (+d)",
+        "Chủ động, đang",
+        "die steigenden Preise"
+      ],
+      [
+        "Partizip II",
+        "Bị động, đã",
+        "der geschriebene Brief"
+      ],
+      [
+        "Mẹo đọc báo:",
+        "Tìm danh từ cuối cụm",
+        "rồi dịch ngược lại!"
+      ]
+    ],
+    "note_vi": "das gestern beschlossene Gesetz = đạo luật được thông qua hôm qua."
+  },
+  {
+    "id": "c21",
+    "title": "Tiền tố tách vs. Không tách",
+    "level": "A2",
+    "rows": [
+      [
+        "Loại",
+        "Tiền tố",
+        "Partizip II"
+      ],
+      [
+        "Tách được",
+        "ab, an, auf, aus, ein, mit, vor, zu, zurück",
+        "có -ge- ở giữa (angekommen)"
+      ],
+      [
+        "Không tách",
+        "be-, emp-, ent-, er-, ge-, miss-, ver-, zer-",
+        "KHÔNG có ge- (verstanden)"
+      ]
+    ],
+    "note_vi": "Mẹo: tiền tố tách luôn mang trọng âm khi phát âm (ÁNkommen vs. verSTÉHEN)."
+  },
+  {
+    "id": "c22",
+    "title": "Động từ + Giới từ thiết yếu (1)",
+    "level": "B1",
+    "rows": [
+      [
+        "Cụm động từ",
+        "Cách",
+        "Nghĩa"
+      ],
+      [
+        "warten auf",
+        "+Akk",
+        "chờ đợi"
+      ],
+      [
+        "denken an",
+        "+Akk",
+        "nghĩ về"
+      ],
+      [
+        "sich interessieren für",
+        "+Akk",
+        "quan tâm tới"
+      ],
+      [
+        "sich freuen auf",
+        "+Akk",
+        "mong chờ (tương lai)"
+      ],
+      [
+        "sich freuen über",
+        "+Akk",
+        "vui vì (đã/đang có)"
+      ]
+    ],
+    "note_vi": "Đặt câu hỏi cho vật: worauf? woran? wofür? worüber?"
+  },
+  {
+    "id": "c23",
+    "title": "Động từ + Giới từ thiết yếu (2)",
+    "level": "B1",
+    "rows": [
+      [
+        "Cụm động từ",
+        "Cách",
+        "Nghĩa"
+      ],
+      [
+        "teilnehmen an",
+        "+Dat",
+        "tham gia vào"
+      ],
+      [
+        "abhängen von",
+        "+Dat",
+        "phụ thuộc vào"
+      ],
+      [
+        "träumen von",
+        "+Dat",
+        "mơ về"
+      ],
+      [
+        "gehören zu",
+        "+Dat",
+        "thuộc về"
+      ],
+      [
+        "bestehen aus",
+        "+Dat",
+        "bao gồm"
+      ]
+    ],
+    "note_vi": "Đặt câu hỏi cho người: auf wen? an wen? mit wem? von wem?"
+  },
+  {
+    "id": "c24",
+    "title": "n-Deklination (Danh từ yếu giống đực)",
+    "level": "B2",
+    "rows": [
+      [
+        "Danh từ",
+        "Akk/Dat/Gen Sg",
+        "Nghĩa"
+      ],
+      [
+        "der Mensch",
+        "den/dem/des Menschen",
+        "con người"
+      ],
+      [
+        "der Student",
+        "den Studenten",
+        "sinh viên"
+      ],
+      [
+        "der Präsident",
+        "dem Präsidenten",
+        "tổng thống"
+      ],
+      [
+        "der Nachbar",
+        "den Nachbarn",
+        "hàng xóm"
+      ],
+      [
+        "der Name",
+        "des Namens (!)",
+        "tên"
+      ]
+    ],
+    "note_vi": "Đừng nhầm 'den Menschen' (số ít Akk) với số nhiều! Hãy nhìn mạo từ đi kèm."
+  },
+  {
+    "id": "c25",
+    "title": "Funktionsverbgefüge (Báo chí B2)",
+    "level": "B2",
+    "rows": [
+      [
+        "Cụm danh–động từ",
+        "Nghĩa tương đương"
+      ],
+      [
+        "eine Entscheidung treffen",
+        "entscheiden (quyết định)"
+      ],
+      [
+        "Kritik üben an (+Dat)",
+        "kritisieren (chỉ trích)"
+      ],
+      [
+        "zur Verfügung stellen",
+        "anbieten (cung cấp)"
+      ],
+      [
+        "in Kraft treten",
+        "gültig werden (có hiệu lực)"
+      ],
+      [
+        "eine Rolle spielen",
+        "wichtig sein (đóng vai trò)"
+      ]
+    ],
+    "note_vi": "Xuất hiện hầu như mỗi ngày trên tagesschau.de và DW."
+  },
+  {
+    "id": "c26",
+    "title": "Tiểu từ tình thái (Modalpartikeln)",
+    "level": "B2",
+    "rows": [
+      [
+        "Từ",
+        "Sắc thái",
+        "Ví dụ"
+      ],
+      [
+        "doch",
+        "nhắc lại / thân thiện",
+        "Komm doch mal vorbei!"
+      ],
+      [
+        "mal",
+        "nhẹ nhàng, lịch sự",
+        "Schau mal her!"
+      ],
+      [
+        "ja",
+        "ngạc nhiên / đồng tình",
+        "Das ist ja toll!"
+      ],
+      [
+        "halt / eben",
+        "đành chịu, hiển nhiên",
+        "Das ist halt so."
+      ],
+      [
+        "wohl",
+        "có lẽ, chắc là",
+        "Er ist wohl krank."
+      ]
+    ],
+    "note_vi": "Modalpartikeln không mang trọng âm và luôn đứng ở giữa câu (Mittelfeld)."
+  },
+  {
+    "id": "c27",
+    "title": "Trật tự trạng ngữ: Te-Ka-Mo-Lo",
+    "level": "B1",
+    "rows": [
+      [
+        "Thứ tự",
+        "Loại",
+        "Câu hỏi"
+      ],
+      [
+        "1. Te",
+        "Temporal (Thời gian)",
+        "Wann? Wie lange?"
+      ],
+      [
+        "2. Ka",
+        "Kausal (Nguyên nhân)",
+        "Warum? Weshalb?"
+      ],
+      [
+        "3. Mo",
+        "Modal (Cách thức)",
+        "Wie? Womit?"
+      ],
+      [
+        "4. Lo",
+        "Lokal (Nơi chốn)",
+        "Wo? Wohin?"
+      ]
+    ],
+    "note_vi": "Ich fahre heute (Te) wegen des Regens (Ka) mit dem Bus (Mo) nach Hause (Lo)."
+  },
+  {
+    "id": "c28",
+    "title": "wenn vs. als vs. wann",
+    "level": "A2",
+    "rows": [
+      [
+        "Từ",
+        "Cách dùng",
+        "Ví dụ"
+      ],
+      [
+        "wann?",
+        "Câu hỏi thời gian",
+        "Wann kommst du?"
+      ],
+      [
+        "als",
+        "1 lần trong quá khứ",
+        "Als ich 10 war..."
+      ],
+      [
+        "wenn",
+        "Hiện tại/Tương lai/Lặp lại/Nếu",
+        "Immer wenn es regnet..."
+      ]
+    ],
+    "note_vi": "Lỗi phổ biến nhất ở A2: quá khứ 1 lần duy nhất LUÔN dùng 'als', không dùng 'wenn'!"
+  },
+  {
+    "id": "c29",
+    "title": "Đại từ quan hệ (Relativpronomen)",
+    "level": "B1",
+    "rows": [
+      [
+        "Cách",
+        "m",
+        "f",
+        "n / Pl"
+      ],
+      [
+        "Nom",
+        "der",
+        "die",
+        "das / die"
+      ],
+      [
+        "Akk",
+        "den",
+        "die",
+        "das / die"
+      ],
+      [
+        "Dat",
+        "dem",
+        "der",
+        "dem / denen!"
+      ],
+      [
+        "Gen",
+        "dessen!",
+        "deren!",
+        "dessen! / deren!"
+      ]
+    ],
+    "note_vi": "Chỉ 3 ô khác mạo từ thường: Dativ Pl (denen) và Genitiv (dessen, deren)."
+  },
+  {
+    "id": "c30",
+    "title": "Từ nối báo chí B2 (Redemittel)",
+    "level": "B2",
+    "rows": [
+      [
+        "Tiếng Đức",
+        "Nghĩa Việt · Anh"
+      ],
+      [
+        "jedoch / allerdings",
+        "tuy nhiên · however"
+      ],
+      [
+        "deshalb / daher / folglich",
+        "do đó · therefore"
+      ],
+      [
+        "dennoch / trotzdem",
+        "tuy vậy · nevertheless"
+      ],
+      [
+        "hingegen / dagegen",
+        "ngược lại · on the other hand"
+      ],
+      [
+        "zudem / außerdem",
+        "hơn nữa · furthermore"
+      ]
+    ],
+    "note_vi": "Chú ý vị trí động từ: các từ này là trạng từ nối → kéo động từ ngay sau nó (V2)!"
+  }
+]

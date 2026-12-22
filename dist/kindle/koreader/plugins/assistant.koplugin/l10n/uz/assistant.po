@@ -1,0 +1,1749 @@
+# Uzbek translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 04:44+0000\n"
+"Last-Translator: AI (auto)\n"
+"Language-Team: Oʻzbekcha (AI translation)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid " - p. %1/%2"
+msgstr " - b. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" xulosasi kitob uchun, Qahramonlar, Joylar, Mavzular, Atamalar va tushunchalar, Vaqt jadvali va Qayta kirish kabi aniq boʻlimlarga ajratilgan."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Sizga quyidagi mavzular qiziq boʻlishi mumkin:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - amalni tanlang"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 ishlovchisi ulanishni tekshirishni qo‘llab-quvvatlamaydi"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Tarjima qilish' annotatsiya sifatida"
+
+msgid "(No response)"
+msgstr "(Javob yo'q)"
+
+msgid "(empty response body)"
+msgstr "(bo‘sh javob tanasi)"
+
+msgid "(none)"
+msgstr "(yoʻq)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Bu tugmani Ajratish menyusiga qo'shilsinmi?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI eslatmalari fayli:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API band</b>\n"
+"Urinishlar %1/%2 ... (%d soniyadan soʻng qayta urinish)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API xatosi</b>\n"
+"%1\n"
+"\n"
+"<b>Provayder:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Sozlamalar oynasida boshqa provayderni sinab koʻring."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API xatolik qaytardi</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API foydalanish mumkin boʻlgan javob qaytarmadi</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Term X-Ray uchun kitob konteksti tahlil qilinmoqda...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Bu kitob haqida savol bering:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Jurnallar uchun standart papkaga kirish imkoni yoʻq: %1</b>\n"
+"Asl joylashuvdan foydalanilmoqda."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Tafsilot:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Yuklanmoqda ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Tarmoq/Teg: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Xatolik:</b> Fleş-kartalar olinmadi"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Xato:</b> Javob olinmadi"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Modellar yuklanmoqda...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>%1 oʻrnatilmoqda...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Model javobi:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Hali provayder sozlanmagan.</b>\n"
+"Iltimos, Sozlamalar yoki configuration.lua faylida provayder qoʻshing."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parametrlar</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Mulohaza (yakuniy javob yoʻq)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Mulohaza:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>So‘rov</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Javob</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Ulanish tekshirilmoqda...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Noma'lum funksiya turi:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "%1 plagining yangi versiyasi (%2) mavjud. Iltimos, yangilang!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Kitobning hozirgi oʻqish jarayonigacha boʻlgan juda qisqa, spoilersiz xulosasi."
+
+msgid "AI Assistant"
+msgstr "AI Yordamchisi"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI Yordamchi: Yangilanishlarni tekshirish muvaffaqiyatsiz: %1"
+
+msgid "AI Dictionary"
+msgstr "AI Lug'at"
+
+msgid "AI Language: "
+msgstr "AI tili: "
+
+msgid "AI Note Name"
+msgstr "AI eslatma nomi"
+
+msgid "AI Notes"
+msgstr "AI eslatmalari"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI eslatmalari (AI suhbat jurnali)"
+
+msgid "AI Notes Folder"
+msgstr "AI eslatmalari papkasi"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI eslatmalari papkasi: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI eslatmalari sozlamalari"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI eslatmalari papkasi yoʻli:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI eslatmalari — bu sizning suhbat jurnalingiz: AI javoblari va tezkor eslatmalar unga qoʻshib boriladi. Jurnallaringizni tartibga solish uchun bir nechta AI eslatma yaratishingiz mumkin."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI eslatmalari yoʻli papka emas: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI eslatmalarini saqlash amalga oshmadi. Davom etilmoqda..."
+
+msgid "AI Notes: %1"
+msgstr "AI eslatmalari: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI xulosasi uzoq vaqt oʻqilmagan kitob keyingi safar ochilganda yoqiladi."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI xulosalari"
+
+msgid "AI Response Language"
+msgstr "AI javob tili"
+
+msgid "AI Response Language Setting"
+msgstr "AI javob tili sozlamasi"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Term X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Vikipediya"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI javob bermoqda"
+
+msgid "AI note name cannot be empty."
+msgstr "AI eslatma nomi boʻsh boʻlishi mumkin emas."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI eslatma nomi '..' belgilarini oʻz ichiga olishi mumkin emas."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI eslatma nomi yoʻl ajratgichlarini oʻz ichiga olishi mumkin emas."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI eslatma nomi boʻsh joy yoki nuqta bilan tugashi mumkin emas."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI eslatma nomida fayl tizimi qoʻllab-quvvatlamaydigan belgilar mavjud."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI eslatma nomi fayl tizimi tomonidan band qilingan."
+
+msgid "AI note name must be text."
+msgstr "AI eslatma nomi matn boʻlishi kerak."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI eslatma yoʻli fayl emas: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI eslatma yoʻli mavjud emas."
+
+msgid "API Key"
+msgstr "API kaliti"
+
+msgid "API error: %1"
+msgstr "API xatosi: %1"
+
+msgid "API key is required for %1."
+msgstr "%1 uchun API kaliti talab qilinadi."
+
+msgid "API key is required."
+msgstr "API kaliti talab qilinadi."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "%1 uchun API kalitida boʻsh joy yoki qator uzilishi boʻlmasligi kerak."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API kalitida boʻsh joy yoki qator uzilishi boʻlmasligi kerak."
+
+msgid "About the Author"
+msgstr "Muallif haqida"
+
+msgid "Actionable Takeaways"
+msgstr "Amaliy xulosalar"
+
+msgid "Active: %1"
+msgstr "Faol: %1"
+
+msgid "Add"
+msgstr "Qo'shish"
+
+msgid "Add %1"
+msgstr "%1 qoʻshish"
+
+msgid "Add %1 Provider"
+msgstr "%1 provayderini qoʻshish"
+
+msgid "Add Book Metadata as Context"
+msgstr "Kitob metamaʼlumotlarini kontekst sifatida qoʻshish"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Yaqin sahifa matnini kontekst sifatida qoʻshish"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Provayderlarni asosiy menyudan qo'shing:\n"
+"%1 -> AI Yordamchi -> Sozlamalar -> Provayder API"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Qoʻshildi <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Lugʻat quruvchiga qoʻshildi"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Lugʻatda izlagan har bir soʻzingizni natija paydo boʻlishi bilanoq Soʻz boyligiga qoʻshadi."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Kitobdagi belgilangan matnlar, eslatmalar va AI eslatmalari mazmunini tahlil qilish."
+
+msgid "Annotate"
+msgstr "Izoh qoʻshish"
+
+msgid "Annotation added successfully"
+msgstr "Izoh muvaffaqiyatli qoʻshildi"
+
+msgid "Answer"
+msgstr "Javob"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Yordamchi plagin sozlamalarini tozalashga ishonchingiz komilmi?\n"
+"Bu yordamchi plaginni birinchi oʻrnatganingizdagi holatiga qaytaradi.\n"
+"\n"
+"configuration.lua xavfsiz, faqat sozlamalar tozalanadi."
+
+msgid "Ask"
+msgstr "So'rang"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Boshqa savol berish"
+
+msgid "Ask a Question"
+msgstr "Savol berish"
+
+msgid "Ask a general question"
+msgstr "Umumiy savol so'rang"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Ajratilgan matn haqida savol so'rang"
+
+msgid "Ask anything about this book..."
+msgstr "Ushbu kitob haqida istalgan savolni so'rang..."
+
+msgid "Ask anything..."
+msgstr "Istalgan savolni so'rang..."
+
+msgid "Ask the AI a question"
+msgstr "AI'dan savol soʻrang"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "AI'dan ochiq kitobning sarlavhasi va muallifini uning boshlangʻich matni asosida aniqlashni soʻrang."
+
+msgid "Assistant settings are not available."
+msgstr "Yordamchi sozlamalari mavjud emas."
+
+msgid "Attach Prior Text"
+msgstr "Oldingi matnni biriktirish"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Javobni joriy ajratmaga kitob izohi sifatida biriktiradi, so‘ng ushbu oynani yopadi"
+
+msgid "Author"
+msgstr "Muallif"
+
+msgid "Auto"
+msgstr "Avto"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Soʻzni Soʻz boyligiga avtomatik qoʻshish"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Uzoq vaqt oʻqilmagan kitoblar ochilganda avtomatik xulosa"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Suhbatlarni AI eslatmalariga avtomatik saqlash"
+
+msgid "Base URL"
+msgstr "Asosiy URL"
+
+msgid "Base URL is required for %1."
+msgstr "%1 uchun asosiy URL talab qilinadi."
+
+msgid "Base URL is required."
+msgstr "Asosiy URL talab qilinadi."
+
+msgid "Base URL must not contain spaces."
+msgstr "Asosiy URL manzilida boʻsh joy boʻlmasligi kerak."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Asosiy URL http:// yoki https:// bilan boshlanishi kerak."
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Asosiy URL, masalan https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Kitob tahlili"
+
+msgid "Book Info (AI)"
+msgstr "Kitob maʼlumotlari (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Kitob ma'lumoti"
+
+msgid "Book Insights"
+msgstr "Kitob tahlillari"
+
+msgid "Book Summary & Recs"
+msgstr "Kitob xulosasi va tavsiyalar"
+
+msgid "Book metadata updated."
+msgstr "Kitob metamaʼlumotlari yangilandi."
+
+msgid "Both Question and Answer are required."
+msgstr "Savol ham, javob ham kiritilishi shart."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "\"%1\" branch/tag topilmadi."
+
+msgid "Browse Models"
+msgstr "Modellarni koʻrib chiqish"
+
+msgid "Browse available models from the current provider"
+msgstr "Joriy provayderning mavjud modellarini koʻrib chiqish"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Ichki qidiruv provayderning oʻz qidiruv vositasidan foydalanadi:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Karta %1\n"
+"Savol: %2\n"
+"Javob: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Qahramonlar"
+
+msgid "Checking for updates..."
+msgstr "Yangilanishlar tekshirilmoqda..."
+
+msgid "Choose Definition Sections"
+msgstr "Taʼrif boʻlimlarini tanlash"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Eslatmalaringiz qaysi AI eslatmasiga saqlanishini tanlang."
+
+msgid "Clear"
+msgstr "Tozalash"
+
+msgid "Close"
+msgstr "Yopish"
+
+msgid "Composing answer ..."
+msgstr "Javob tayyorlanmoqda ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Qisqa - qisqa jumlalarda javob bering"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfiguratsiya topilmadi. Iltimos, avval configuration.lua ni sozlang."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "AI LLM ning javob tilini sozlang. Odatiy holatda KOReader interfeys tili ishlatiladi."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Sozlangan AI eslatmalari jildiga kirish mumkin emas: %1"
+
+msgid "Connection test successful."
+msgstr "Ulanish testi muvaffaqiyatli."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Kontekst cheklovlari"
+
+msgid "Context Settings"
+msgstr "Kontekst sozlamalari"
+
+msgid "Contextual Connections"
+msgstr "Kontekstual aloqalar"
+
+msgid "Contextual Notes"
+msgstr "Kontekstual eslatmalar"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Kontekstual eslatmalar / Mulohazalar"
+
+msgid "Continue"
+msgstr "Davom etish"
+
+msgid "Contradictions / Open Questions"
+msgstr "Qarama-qarshiliklar / Ochiq savollar"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Suhbat AI eslatmalariga saqlandi"
+
+msgid "Copied to clipboard."
+msgstr "Vaqtinchalik xotiraga nusxalandi."
+
+msgid "Copy"
+msgstr "Nusxalash"
+
+msgid "Copy to Clipboard"
+msgstr "Klipbordga nusxalash"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Asosiy dalillar"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Asosiy gʻoya"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Fleş-karta eksporti uchun noyob fayl nomini tanlab boʻlmadi."
+
+msgid "Could not close AI note file."
+msgstr "AI eslatma faylini yopib boʻlmadi."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "AI eslatmalari jildini yaratib boʻlmadi: %1"
+
+msgid "Could not create AI note."
+msgstr "AI eslatma yaratib boʻlmadi."
+
+msgid "Could not create AI note: %1"
+msgstr "AI eslatma yaratib boʻlmadi: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSV faylini yaratib boʻlmadi: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Bu kitobdan matn ajratib boʻlmadi."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSV faylini yozib tugatib boʻlmadi: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "AI eslatmalari jildini roʻyxatlab boʻlmadi: %1"
+
+msgid "Could not open AI note file."
+msgstr "AI eslatma faylini ochib boʻlmadi."
+
+msgid "Could not parse the identification result."
+msgstr "Aniqlash natijasini tahlil qilib boʻlmadi."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Tanlangan AI eslatmaga saqlab boʻlmadi.\n"
+"Saqlangan joy: %1"
+
+msgid "Could not select AI note."
+msgstr "AI eslatmani tanlab boʻlmadi."
+
+msgid "Could not write AI note file."
+msgstr "AI eslatma fayliga yozib boʻlmadi."
+
+msgid "Create"
+msgstr "Yaratish"
+
+msgid "Create an AI note."
+msgstr "AI eslatma yaratish."
+
+msgid "Cultural Significance"
+msgstr "Madaniy ahamiyat"
+
+msgid "Current Chapter Only"
+msgstr "Faqat joriy bob"
+
+msgid "Current version:"
+msgstr "Joriy versiya:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Maxsus"
+
+msgid "Custom Prompt"
+msgstr "Maxsus prompt"
+
+msgid "Custom Prompts"
+msgstr "Maxsus promptlar"
+
+msgid "Default"
+msgstr "Standart"
+
+msgid "Delete"
+msgstr "Oʻchirish"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Fayl oʻchirilsinmi?\n"
+"%1\n"
+"Bu amalni ortga qaytarib boʻlmaydi."
+
+msgid "Delete provider %1?"
+msgstr "%1 provayderini oʻchirish?"
+
+msgid "Description: %1"
+msgstr "Tavsif: %1"
+
+msgid "Development branch:"
+msgstr "Ishlab chiqish tarmogʻi:"
+
+msgid "Device"
+msgstr "Qurilma"
+
+msgid "Dictionary"
+msgstr "Lug'at"
+
+msgid "Dictionary Language"
+msgstr "Lugʻat tili"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Lugʻat oynasi tugmalari"
+
+msgid "Dictionary Settings"
+msgstr "Lugʻat sozlamalari"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Lugʻat yoki tarjima?\n"
+"\n"
+"Bu tanlov soʻz yoki qisqa iboraga oʻxshaydi.\n"
+"\n"
+"Buni keyinroq Sozlamalar > Boshqa sozlamalar > «Tarjima» uchun aqlli lugʻat qidiruvi boʻlimida oʻzgartirishingiz mumkin."
+
+msgid "Display name"
+msgstr "Koʻrsatiladigan nom"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"AI xulosasini xohlaysizmi?\n"
+"%2 muallifining %1 asari uchun.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Edit %1"
+msgstr "%1ni tahrirlash"
+
+msgid "Edit Card %1"
+msgstr "Karta %1ni tahrirlash"
+
+msgid "Empty Error"
+msgstr "Boʻsh xato"
+
+msgid "Enable Stream Response"
+msgstr "Oqimli javobni yoqish"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "KOReader tajribangizni AI yordamida yaxshilang"
+
+msgid "Enter Model ID"
+msgstr "Model ID kiriting"
+
+msgid "Enter a question before proceeding."
+msgstr "Davom etishdan oldin savol kiriting."
+
+msgid "Enter a question to ask the AI."
+msgstr "AIga berish uchun savol kiriting."
+
+msgid "Enter a word to look up..."
+msgstr "Qidirish uchun so'z kiriting..."
+
+msgid "Enter text to search for"
+msgstr "Qidiriladigan matnni kiriting"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Davr va fon"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Xatolarni tuzatish (agar mavjud boʻlsa)"
+
+msgid "Error Message"
+msgstr "Xato xabari"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Muhim faktlar va xulosalar"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Rivojlanish va bogʻlanishlar"
+
+msgid "Example"
+msgstr "Misol"
+
+msgid "Explain"
+msgstr "Tushuntirish"
+
+msgid "Export to AnkiDroid"
+msgstr "AnkiDroid'ga eksport qilish"
+
+msgid "Failed to fetch models"
+msgstr "Modellarni yuklab olish muvaffaqiyatsiz bo'ldi"
+
+msgid "Failed to save provider."
+msgstr "Provayderni saqlab boʻlmadi."
+
+msgid "Failed to save search tool."
+msgstr "Qidiruv vositasini saqlash muvaffaqiyatsiz tugadi."
+
+msgid "Failed to start subprocess for request"
+msgstr "Soʻrov uchun subprotsessni ishga tushirib boʻlmadi."
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Fayl mavjud emas.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filter: \"%1\""
+
+msgid "Find"
+msgstr "Topish"
+
+msgid "Find first"
+msgstr "Birinchisini topish"
+
+msgid "Find next"
+msgstr "Keyingisini topish"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Fleş-karta %1da savol yoki javob yoʻq."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Fleş-karta %1 toʻgʻri savol-javob kartasi emas."
+
+msgid "Flashcards"
+msgstr "Fleş-kartalar"
+
+msgid "Flashcards exported to %1"
+msgstr "Fleş-kartalar %1ga eksport qilindi"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Tafsilotlar uchun github'dagi 'Configuration' wiki sahifasiga tashrif buyuring."
+
+msgid "Full - full definitions"
+msgstr "Toʻliq - toʻliq taʼriflar"
+
+msgid "Fun Analogy"
+msgstr "Qiziqarli oʻxshatish"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Umumiy suhbat"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Odatda birdan ortiq parametrni <b>TANLAMANG</b> - modelingiz va platformangizga mos keladigan parametrni tanlang. Notoʻgʻri parametr API xatolariga olib kelishi mumkin. \n"
+"\n"
+"Tanlangan qiymat konfiguratsiyadagi additional_parameters ni bekor qiladi. Agar tanlangan variantlar bir xil kalitga ega boʻlsa, roʻyxatdagi faqat oxirgisi ishlatiladi."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Taqdim etilgan matndan qisqa savol-javob fleş-kartalarini yarating."
+
+msgid "Genre"
+msgstr "Janr"
+
+msgid "Grammar"
+msgstr "Grammatika"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "%1 handleri %2 provayderi uchun mavjud emas."
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "%1 uchun handler topilmadi. Iltimos, configuration.lua faylingizni tekshiring."
+
+msgid "Highlight & Note Analysis"
+msgstr "Ajratish va eslatma tahlili"
+
+msgid "Highlight functionality not available"
+msgstr "Ajratib koʻrsatish funksiyasi mavjud emas"
+
+msgid "Highlighted text:"
+msgstr "Ajratilgan matn:"
+
+msgid "Historical Context"
+msgstr "Tarixiy kontekst"
+
+msgid "Historical and Cultural Context"
+msgstr "Tarixiy va madaniy kontekst"
+
+msgid "Identify (AI)"
+msgstr "Aniqlash (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Bu kitobni aniqlash"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Javob aniqligini real vaqt rejimidagi veb natijalari bilan yaxshilaydi. \n"
+"Eslatma: Koʻproq token sarfi va qoʻshimcha API toʻlovlari qoʻllaniladi."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Ochiq kitobning sarlavhasi va muallifini uning boshlangʻich matni asosida aniqlab, ularni maxsus metamaʼlumot sifatida saqlang."
+
+msgid "Integrated Summary"
+msgstr "Integratsiyalashgan xulosa"
+
+msgid "Invalid AI note entry."
+msgstr "AI eslatma yozuvi notoʻgʻri."
+
+msgid "Invalid AI note filename."
+msgstr "AI eslatmasi fayl nomi yaroqsiz."
+
+msgid "Justify"
+msgstr "Ikki tomonga tekislash"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Lugʻat javoblarini qisqa saqlang: har bir boʻlim uchun koʻpi bilan bir-ikki jumla."
+
+msgid "Key Points"
+msgstr "Asosiy fikrlar"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Asosiy xulosalar"
+
+msgid "Large Streaming Window"
+msgstr "Katta oqim oynasi"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Oxirgi o'qish: bir soat oldin."
+msgstr[1] "Oxirgi o'qish: %1 soat oldin."
+
+msgid "Latest version:"
+msgstr "Eng soʻnggi versiya:"
+
+msgid "Leave blank to use: %1"
+msgstr "Boʻsh qoldiring, %1 ishlatiladi"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Bu maydonlarni boʻsh qoldiring, interfeys tili ishlatiladi: %1"
+
+msgid "Left to Right"
+msgstr "Chapdan oʻngga"
+
+msgid "Locations"
+msgstr "Joylar"
+
+msgid "Look Up"
+msgstr "Qidirish"
+
+msgid "Main Themes"
+msgstr "Asosiy mavzular"
+
+msgid "Markdown Engine"
+msgstr "Markdown dvijogi"
+
+msgid "Meaning & Usage"
+msgstr "Maʼno va qoʻllanish"
+
+msgid "Metadata could not be saved."
+msgstr "Metamaʼlumotlarni saqlab boʻlmadi."
+
+msgid "Minimalist Mode"
+msgstr "Minimal rejim"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Model Built-In"
+msgstr "Modelga o'rnatilgan"
+
+msgid "Model reset: %1"
+msgstr "Model qayta tiklandi: %1"
+
+msgid "Model: %1"
+msgstr "Model: %1"
+
+msgid "Models"
+msgstr "Modellar"
+
+msgid "Models: %1"
+msgstr "Modellar: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modellar: %1 (mos)"
+
+msgid "Multiple AI Notes"
+msgstr "Bir nechta AI eslatmalari"
+
+msgid "Narrative element in focus:"
+msgstr "Diqqat markazidagi hikoya elementi:"
+
+msgid "New AI Note"
+msgstr "Yangi AI eslatmasi"
+
+msgid "New AI Note..."
+msgstr "Yangi AI eslatmasi..."
+
+msgid "No"
+msgstr "Yo'q"
+
+msgid "No AI Notes folder is set."
+msgstr "AI eslatmalari jildi belgilanmagan."
+
+msgid "No AI notes yet"
+msgstr "Hozircha AI eslatmalari yoʻq"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Faol provayder sozlanmagan. Iltimos, Sozlamalarda bittasini qo'shing."
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI eslatmalari uchun asosiy jild mavjud emas."
+
+msgid "No book is open."
+msgstr "Hech qanday kitob ochiq emas."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Hech qanday kitob ochilmagan. Fayl menejerida kitobni uzoq bosib, «Kitob maʼlumotlari (AI)» ni tanlang."
+
+msgid "No cards remain. Close this preview."
+msgstr "Kartalar qolmadi. Bu koʻrib chiqishni yoping."
+
+msgid "No common parameters are available for handler %1."
+msgstr "%1 ishlovchisi uchun umumiy parametrlar mavjud emas."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Fleş-karta eksporti uchun papka mavjud emas."
+
+msgid "No highlight to annotate"
+msgstr "Izohlash uchun belgilangan matn yoʻq"
+
+msgid "No models available."
+msgstr "Modellar mavjud emas."
+
+msgid "No models matching \"%1\"."
+msgstr "\"%1\"ga mos keladigan modellar yoʻq."
+
+msgid "No path is available for the default AI note."
+msgstr "Standart AI eslatmasi uchun yoʻl mavjud emas."
+
+msgid "No response received."
+msgstr "Hech qanday javob olinmadi."
+
+msgid "No text left to annotate"
+msgstr "Izoh qoʻshish uchun matn qolmadi"
+
+msgid "No text selected"
+msgstr "Matn tanlanmagan"
+
+msgid "No text to annotate"
+msgstr "Izoh qoʻshish uchun matn yoʻq"
+
+msgid "No valid custom prompt found"
+msgstr "Yaroqli maxsus prompt topilmadi"
+
+msgid "No word to add"
+msgstr "Qoʻshish uchun soʻz yoʻq"
+
+msgid "None"
+msgstr "Hech biri"
+
+msgid "Not found."
+msgstr "Topilmadi."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA YANGILASH OK.\n"
+" Qayta ishga tushirish talab qilinadi."
+
+msgid "OTA Update"
+msgstr "OTA yangilash"
+
+msgid "OTA update canceled."
+msgstr "OTA yangilash bekor qilindi."
+
+msgid "OTA update failed: %1"
+msgstr "OTA yangilash muvaffaqiyatsiz tugadi: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA yangilanishi bajarilmadi: notoʻgʻri kiritma %1. Shoxobcha, teg, user/repo yoki user/repo@branch dan foydalaning."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Faqat o‘rnatilgan 'Tarjima qilish' harakati (\"'Tarjima qilish' uchun AI yordamchisidan foydalanish\" bilan almashtiriladigani) ushbu kalitga amal qiladi: uning natijasi tanlangan matn uchun yangi ajratmaning izohi sifatida saqlanadi va natija oynasi o‘rniga uning ustidagi kichik suzuvchi panelda ko‘rsatiladi. Yordamchining o‘z Tarjima tugmalari har doim natija oynasini ochadi. Saqlash muvaffaqiyatsiz bo‘lsa, natija oynasi odatdagidek ochiladi."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Faqat kitob kontekstidan foydalanadigan soʻrovlar uchun ishlatiladi (standart boʻyicha: Explain, Historical Context, Summarize, Key Points va ELI5). Yoqilganda belgilangan sahifa va qoʻshni sahifalar matni AI ga fon maʼlumoti sifatida yuboriladi. Matn tanlanishini talab qiladi va token sarfini oshiradi."
+
+msgid "Open"
+msgstr "Ochish"
+
+msgid "Open conflict or mystery:"
+msgstr "Ochiq ziddiyat yoki sir:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-ga mos Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Boshqa sozlamalar"
+
+msgid "Outstanding questions:"
+msgstr "Ochiq savollar:"
+
+msgid "Page"
+msgstr "Sahifa"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Soʻz turkumlari va zamonlar"
+
+msgid "Pick one via Browse Models"
+msgstr "Browse Models orqali birini tanlang"
+
+msgid "Platform"
+msgstr "Platforma"
+
+msgid "Please enter a note before saving."
+msgstr "Saqlashdan oldin eslatma kiriting."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Xulosa soʻrashdan oldin bu kitobni oching va oʻqishni boshlang."
+
+msgid "Plot Summary"
+msgstr "Syujet xulosasi"
+
+msgid "Plugin is not configured."
+msgstr "Plagin sozlanmagan."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Kitob kontekstidan foydalanadigan soʻrovlar boshiga kitob metamaʼlumotlari (sarlavha, muallif va joriy oʻqish joyi, jumladan bob) qoʻshiladi (standart boʻyicha: Explain, Historical Context, Summarize, Key Points va ELI5). Har bir soʻrov uchun xatti-harakatni konfiguratsiya faylidagi use_book_context orqali oʻzgartirish mumkin."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI lugʻati boʻlimlarining tayyor roʻyxati."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Hukmron hissiy holat/ohang:"
+
+msgid "Pronunciation"
+msgstr "Talaffuz"
+
+msgid "Protagonist's current objective:"
+msgstr "Bosh qahramonning hozirgi maqsadi:"
+
+msgid "Protocol: %1"
+msgstr "Protokol: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Provayder %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Provayder %1 SOZLANMAGAN"
+
+msgid "Provider API"
+msgstr "Provayder API"
+
+msgid "Provider Name"
+msgstr "Provayder nomi"
+
+msgid "Provider data not initialized."
+msgstr "Provayder maʼlumotlari ishga tushirilmagan."
+
+msgid "Provider name is required."
+msgstr "Provayder nomi talab qilinadi."
+
+msgid "Provider not found."
+msgstr "Provayder topilmadi."
+
+msgid "Provider record must be a table."
+msgstr "Provayder yozuvi jadval boʻlishi kerak."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "%1 uchun provayder sozlamalari topilmadi. Iltimos, configuration.lua faylingizni tekshiring."
+
+msgid "Providers and Models"
+msgstr "Provayderlar va modellar"
+
+msgid "Publication Date"
+msgstr "Nashr sanasi"
+
+msgid "Publisher"
+msgstr "Nashriyot"
+
+msgid "Purge"
+msgstr "Tozalash"
+
+msgid "Purge Settings"
+msgstr "Sozlamalarni tozalash"
+
+msgid "Question"
+msgstr "Savol"
+
+msgid "Quick Note"
+msgstr "Tezkor eslatma"
+
+msgid "Quick note saved successfully"
+msgstr "Tezkor eslatma muvaffaqiyatli saqlandi"
+
+msgid "Re-immersion"
+msgstr "Qayta shoʻngʻish"
+
+msgid "Reader settings are not available."
+msgstr "Oʻquvchi sozlamalari mavjud emas."
+
+msgid "Reading progress"
+msgstr "Oʻqish jarayoni"
+
+msgid "Reasoning Option"
+msgstr "Fikrlash varianti"
+
+msgid "Reasoning Options - %1"
+msgstr "Fikrlash variantlari - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Xulosa"
+
+msgid "Recap (AI)"
+msgstr "Xulosa (AI)"
+
+msgid "Remove"
+msgstr "Olib tashlash"
+
+msgid "Remove Card %1?"
+msgstr "%1 kartasini oʻchirish?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Belgilash menyusidan [%s] ni olib tashlash kerakmi?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Oʻchirildi <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Soʻrov foydalanuvchi tomonidan bekor qilindi."
+
+msgid "Request cancelled by user."
+msgstr "Soʻrov foydalanuvchi tomonidan bekor qilindi."
+
+msgid "Request failed: %1"
+msgstr "So‘rov muvaffaqiyatsiz tugadi: %1"
+
+msgid "Reset"
+msgstr "Qayta tiklash"
+
+msgid "Reset Assistant Settings"
+msgstr "Assistant sozlamalarini tiklash"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Barcha assistant.koplugin sozlamalari tiklanadimi?\n"
+"\n"
+"Bu plagin zavod sozlamalariga qaytariladi. Sozlamalar interfeysi orqali qoʻshilgan provayderlar, API kalitlari va qidiruv vositasi hisob maʻlumotlari olib tashlanadi.\n"
+"configuration.lua fayli saqlanadi."
+
+msgid "Response Font: %1"
+msgstr "Javob shrifti: %1"
+
+msgid "Response Settings"
+msgstr "Javob sozlamalari"
+
+msgid "Response Text Font Size"
+msgstr "Javob matni shrift oʻlchami"
+
+msgid "Right to Left"
+msgstr "Oʻngdan chapga"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Roli va funksiyasi"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Qisqa tanlovlarni Tarjimon oʻrniga AI lugʻatiga yoʻnaltiring.\n"
+"\n"
+"- Qisqa deb hisoblanadi: 5 soʻzgacha; soʻz ajratgichlari boʻlmagan\n"
+"  CJK matni uchun 8 belgigacha.\n"
+"- Qisqa tanlovlar AI lugʻatini ochadi; uzunroq tanlovlar esa\n"
+"  odatdagidek tarjima qilinadi."
+
+msgid "Runtime"
+msgstr "Ish vaqti"
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Save conversation to"
+msgstr "Suhbatni saqlash"
+
+msgid "Saved as Annotation"
+msgstr "Annotatsiya sifatida saqlandi"
+
+msgid "Saved to: %1"
+msgstr "Saqlangan: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Suhbatni AI eslatmalariga saqlaydi"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Soʻzni lugʻat quruvchiga saqlaydi"
+
+msgid "Scroll"
+msgstr "Aylantirish"
+
+msgid "Search"
+msgstr "Qidirish"
+
+msgid "Search Models"
+msgstr "Modellarni qidirish"
+
+msgid "Search keywords are empty."
+msgstr "Qidiruv kalit soʻzlari boʻsh."
+
+msgid "Search tool data not initialized."
+msgstr "Qidiruv vositasi maʼlumotlari ishga tushirilmagan."
+
+msgid "Search tool not found."
+msgstr "Qidiruv vositasi topilmadi."
+
+msgid "Search tool record must be a table."
+msgstr "Qidiruv vositasi yozuvi jadval boʻlishi kerak."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "%1 bilan qidirilmoqda ... [%2]"
+
+msgid "Select AI Note"
+msgstr "AI eslatmasini tanlash"
+
+msgid "Select a model:"
+msgstr "Model tanlang:"
+
+msgid "Set"
+msgstr "Oʻrnatish"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Kitob metamaʼlumotlari oʻrnatilsinmi?\n"
+"Sarlavha: %1\n"
+"Muallif: %2"
+
+msgid "Settings"
+msgstr "Sozlamalar"
+
+msgid "Show Follow-up Questions"
+msgstr "Keyingi savollarni koʻrsatish"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Belgilangan matnni yuqorida koʻrsatish"
+
+msgid "Show Reasoning"
+msgstr "Mulohazani koʻrsatish"
+
+msgid "Show Reasoning Text"
+msgstr "Mulohaza matnini koʻrsatish"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Agar mavjud boʻlsa, AI javobidagi chuqur fikrlash jarayonini (mulohazani) koʻrsatish."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Javob mazmuniga bogʻliq keyingi savollarni koʻrsatish."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Javobni faqat oʻzini koʻrsatadi: Foydalanuvchi/Yordamchi sarlavhalari, birinchi tugmalar qatori, mulohaza va qoʻshimcha savollar boʻlmaydi. Yopish yonida faqat javobning oʻziga tegishli amallar (Izohlash, Soʻz boyligi) qoladi. Faol boʻlganda Fikrlash matni va Qoʻshimcha savollarni oʻchiradi."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Koʻrsatma qaratilgan matnni navbatning yuqori qismida, savol ustida alohida blok sifatida koʻrsatadi — shunda asl matnni javob bilan solishtirish mumkin boʻladi. Shundan keyin savol pufakchasi uni takrorlashdan toʻxtaydi."
+
+msgid "Similar Books Recommendations"
+msgstr "Oʻxshash kitoblar tavsiyalari"
+
+msgid "Simplify"
+msgstr "Soddalashtirish"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "«Tarjima» uchun aqlli lugʻat qidiruvi"
+
+msgid "Standard - standard definitions"
+msgstr "Standart - standart taʼriflar"
+
+msgid "Stop"
+msgstr "To'xtatish"
+
+msgid "Stopped Reason: "
+msgstr "Toʻxtatish sababi: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Oqim matnini avtomatik aylantirish"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Oqim kontentsiz va asbob chaqiruvlarisiz tugadi."
+
+msgid "Stream failed with no error message."
+msgstr "Oqim xato xabarisiz uzildi."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Tuzilishi va gaplar"
+
+msgid "Summarize"
+msgstr "Xulosa qilish"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Ajratishlar va eslatmalar asosidagi xulosa"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Ajratib koʻrsatilgan matnlaringiz va eslatmalaringiz asosida kitob xulosasi."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Kitobning xulosasi, muallif tarjimai holi, tarixiy kontekst va tavsiflari bilan oʻxshash kitoblar tavsiyalari roʻyxati."
+
+msgid "Switch"
+msgstr "Almashtirish"
+
+msgid "Synonyms"
+msgstr "Sinonimlar"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Tezkor eslatma olish"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "AI eslatmalaringizga saqlanadigan tezkor eslatmalar oling."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Kartani tahrirlash yoki oʻchirish uchun unga bosing."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Term X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Atamalar va tushunchalar"
+
+msgid "Test"
+msgstr "Sinov"
+
+msgid "Text Appearance"
+msgstr "Matn koʻrinishi"
+
+msgid "Text Direction: %1"
+msgstr "Matn yoʻnalishi: %1"
+
+msgid "Text Size: %1"
+msgstr "Matn oʻlchami: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Matn almashish buferiga nusxalandi"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI javobida yaroqsiz fleshkarta JSON maʼlumotlari bor edi."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI javobida fleshkartalar juda koʻp edi."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI javobida hech qanday fleshkarta yoʻq edi."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI javobida yaroqli fleshkarta maʼlumotlari yoʻq edi."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "O‘rnatilgan 'Tarjima qilish' o‘z natijasini annotatsiya sifatida saqlaydi va uni kichik qatlamda ko‘rsatadi."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "%1 uchun handler topilmadi. Iltimos, handler api_handlers katalogida mavjudligiga ishonch hosil qiling."
+
+msgid "The model could not identify this book."
+msgstr "Model bu kitobni aniqlay olmadi."
+
+msgid "Thinking ..."
+msgstr "Oʻylanmoqda ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Bu kitob matnini fayl menejeridan oʻqib boʻlmaydi. Kitobni oching va «Bu kitobni aniqlash» dan foydalaning."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Bu tugma ajratilgan matn bilan tezkor eslatma yaratadi."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Bu fayl %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Uni ochishga ishonchingiz komilmi?\n"
+"\n"
+"Katta fayllarni ochish biroz vaqt olishi mumkin."
+
+msgid "This is a custom prompt"
+msgstr "Bu maxsus prompt"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Bu koʻrsatma belgilangan matn uchun soʻz yoki ibora darajasida kitobni hisobga oluvchi lugʻat vazifasini bajaradi."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Bu prompt ajratilgan matnning grammatikasini tahlil qiladi, uning tuzilishi va har qanday grammatik xatolar haqida batafsil tushuntirish beradi."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Bu prompt ajratilgan matnning soʻz boyligini tahlil qiladi, murakkab soʻzlarni aniqlaydi hamda ularning taʼriflari, sinonimlari va qoʻllanish misollarini beradi."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Bu prompt adabiyotdagi soʻz yoki iboralarning kontekstga mos taʼriflarini yaratish uchun tizimli tuzilma yaratadi: ajratilgan atamani uning atrofidagi matn ichida tahlil qilib, ham lugʻaviy maʼnoni, ham kontekstual ahamiyatni qamrab oluvchi nozik tushuntirishlar beradi."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Bu prompt ajratilgan matnni besh yoshli bolaga tushuntirgandek, murakkab tushunchalarni oson tushunarli soʻzlar bilan soddalashtirib beradi."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Bu prompt ajratilgan matnni batafsil tushuntiradi, aniqlik va tushunishni taʼminlaydi."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Bu prompt ajratilgan matndan asosiy fikrlarni ajratib oladi va roʻyxatini tuzadi, aniqlik va tartibni taʼminlaydi."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Bu prompt ajratilgan matn asosida keng qamrovli, Vikipediya uslubidagi maqola yaratadi, faktik aniqlik va betaraflikni taʼminlaydi."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Bu prompt ajratilgan matn uchun batafsil tarixiy kontekst beradi, uning ahamiyati va kelib chiqishini tushuntiradi."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Bu prompt ajratilgan matnni tushunish osonroq boʻlishi uchun soddalashtiradi."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Bu prompt ajratilgan matnni xulosalaydi, uning asosiy fikrlari va muhim tafsilotlarini qamrab oladi."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Bu prompt ajratilgan matnni boshqa tilga tarjima qiladi."
+
+msgid "Timeline"
+msgstr "Vaqt chizigʻi"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Maslahat: fork (asosiy shoxobcha) uchun user/repo yoki muayyan shoxobcha yoki teg uchun user/repo@branch kiriting."
+
+msgid "Title"
+msgstr "Sarlavha"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Sarlavha yoki muallif metamaʼlumotlari yoʻq yoki toʻliq emas, shuning uchun AI natijasi ishonchsiz boʻlishi mumkin. Avval ularni oʻrnatish uchun Aniqlash (AI) dan foydalaning."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid’da import qilish uchun quyidagi joydagi TSV faylini tanlang:\n"
+"%1\n"
+"\n"
+"Ajratgichni Tab qilib belgilang, Basic eslatma turini tanlang, 1-maydonni Front va 2-maydonni Back ga moslang, soʻngra karta toʻplamini tanlab import qiling. Faylda sarlavha qatori yoʻq; har bir qator bitta karta."
+
+msgid "To-Do / Action Items"
+msgstr "Vazifalar / Harakatlar"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Asbob chaqiruvlari juda koʻp; bekor qilinmoqda."
+
+msgid "Tool call did not include id."
+msgstr "Tool chaqiruvida id mavjud emas."
+
+msgid "Tool call did not include search keywords."
+msgstr "Tool chaqiruvida qidiruv kalit soʻzlari mavjud emas."
+
+msgid "Translate"
+msgstr "Tarjima qilish"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Tarjima (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Kitob tavsifini AI yordamida tarjima qiladi."
+
+msgid "Translation"
+msgstr "Tarjima"
+
+msgid "Type your question here"
+msgstr "Savolingizni shu yerga yozing"
+
+msgid "Type your question here..."
+msgstr "Savolingizni shu yerga yozing..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Muallif nomaʼlum"
+
+msgid "Unknown Title"
+msgstr "Sarlavha nomaʼlum"
+
+msgid "Unknown error"
+msgstr "Nomaʼlum xato"
+
+msgid "Unknown search tool: %1"
+msgstr "Nomaʼlum qidiruv vositasi: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Qoʻllab-quvvatlanmaydigan API protokoli."
+
+msgid "Update"
+msgstr "Yangilash"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Foydalanish bo'yicha maslahatlar\n"
+"\n"
+"Tanlash:\n"
+"Kitobdagi matnni (yoki so'zni) ajratib oling, so'ng qalqib chiquvchi menyuda [AI yordamchi] tugmasini bosing.\n"
+"\n"
+"Uzoq bosish:\n"
+"- Prompt tugmasida: Ajratish menyusiga qo'shish.\n"
+"- Ajratish menyusi tugmasida uni olib tashlash uchun.\n"
+"- Yopish tugmasida kitobga bir qadamda qaytish uchun.\n"
+"\n"
+"Juda uzoq bosish (3 soniyadan ortiq):\n"
+"Kitobdagi bitta so'zni juda uzoq bosib, lug'at o'rniga ajratish menyusini ko'rsatish.\n"
+"\n"
+"Ko'p surish (masalan, %1, %2, %3):\n"
+"Natija muloqot oynasida yopish uchun (Yopish tugmasi uzoqda bo'lgani uchun).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "'Tarjima' uchun AI yordamchisidan foydalanish"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "X-Ray va xulosa uchun kitob matnidan foydalanish"
+
+msgid "Use web search"
+msgstr "Veb-qidiruvdan foydalanish"
+
+msgid "User:"
+msgstr "Foydalanuvchi:"
+
+msgid "Version Info"
+msgstr "Versiya ma'lumoti"
+
+msgid "View"
+msgstr "Koʻrish"
+
+msgid "Vocabulary"
+msgstr "Soʻz boyligi"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Soʻz boyligi"
+
+msgid "Waiting for the model ..."
+msgstr "Model kutilmoqda ..."
+
+msgid "Web Search"
+msgstr "Veb-qidiruv"
+
+msgid "Web Search %1 %2"
+msgstr "Veb-qidiruv %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Bu nima"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Yoqilganda, xulosa va X-Ray funksiyalari kontekst sifatida kitob matnining joriy oʻqish joyingizgacha boʻlgan qismini avtomatik qoʻshadi. Bu faqat kitob darajasidagi funksiyalarga taʼsir qiladi, matn belgilash menyusidagi soʻrovlarga emas, hamda token sarfini sezilarli darajada oshiradi."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Voqea qayerda toʻxtagan:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "So'z shakli va lemma"
+
+msgid "Word Origin"
+msgstr "Soʻzning kelib chiqishi"
+
+msgid "Write a question"
+msgstr "Savol yozing"
+
+msgid "Write an answer"
+msgstr "Javob yozing"
+
+msgid "Write quick notes here"
+msgstr "Tezkor eslatmalarni shu yerga yozing"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Ha"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Siz bu kitobni endigina boshladingiz (3% dan kam oʻqilgan). Avval oʻqishni boshlagan maʼqul boʻlishi mumkin. Baribir AI Recap olishni xohlaysizmi?"
+
+msgid "Your API key"
+msgstr "Sizning API kalitingiz"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Konfiguratsiya faylida aniqlangan oʻzingizning promptlaringiz"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arxiv assistant.koplugin uchun yaroqli paket emas"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "shoxobcha, teg, user/repo yoki user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: model provayderlari yaroqsiz."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "Masalan: google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: qaytarilgan maʼlumotlarni tahlil qilib boʻlmadi"
+
+msgid "invalid repository or branch/tag"
+msgstr "yaroqsiz repozitoriy yoki shoxobcha/teg"

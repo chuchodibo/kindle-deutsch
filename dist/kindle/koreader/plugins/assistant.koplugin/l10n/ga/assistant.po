@@ -1,0 +1,1751 @@
+# Irish translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : (n>2 && n<7) ? 2 :(n>6 && n<11) ? 3 : 4;\n"
+
+msgid " - p. %1/%2"
+msgstr " - lch. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "Achoimre \"X-Ray\" do leabhar, struchtúrtha ina rannóga ar leith ar nós Carachtair, Suímh, Téamaí, Téarmaí & Coincheapa, Amlíne, agus Ath-thumadh."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### B'fhéidir go mbeidh na hábhair seo suimiúil duit:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - roghnaigh gníomh"
+
+msgid "%1 handler does not support connection testing"
+msgstr "Ní thacaíonn láimhseálaí %1 le tástáil naisc"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Aistrigh' mar Anótáil"
+
+msgid "(No response)"
+msgstr "(Gan freagra)"
+
+msgid "(empty response body)"
+msgstr "(comhlacht freagra folamh)"
+
+msgid "(none)"
+msgstr "(dada)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"An gcuirfear an cnaipe seo leis an Roghchlár Aibhsithe?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Comhad Nótaí AI:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API Gnóthach</b>\n"
+"Iarrachtaí %1/%2 ... Atriail i gceann (%d soicind)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Earráid API</b>\n"
+"%1\n"
+"\n"
+"<b>Soláthraí:</b> %2\n"
+"<b>Múnla:</b> %3\n"
+"\n"
+"Bain triail as soláthraí eile sa dialóg socruithe."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>Thug an API earráid ar ais</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>Níor chuir an API aon fhreagra inúsáidte ar ais</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Ag anailísiú comhthéacs an leabhair do Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Cuir ceist faoin leabhar seo:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Ní féidir rochtain a fháil ar an bhfillteán réamhshocraithe do logaí: %1</b>\n"
+"Ag úsáid an tsuímh bhunaidh."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Sonraí:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Á íoslódáil ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Brainse/Clib: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Earráid:</b> Ní bhfuarthas aon chártaí flash"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Earráid:</b> Ní bhfuarthas aon fhreagra"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Ag fáil na samhlacha...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Ag suiteáil %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Freagra na samhla:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Níl aon soláthraí socraithe go fóill.</b>\n"
+"Cuir soláthraí leis i Socruithe nó i configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Paraiméadair</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Réasúnaíocht (gan freagra deiridh)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Réasúnaíocht:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Iarratas</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Freagra</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Ag tástáil an naisc...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Cineál gné anaithnid:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Tá leagan nua den bhreiseán %1 (%2) ar fáil. Nuashonraigh le do thoil!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Achoimre an-ghairid, gan spoilers, ar an leabhar suas go dtí an dul chun cinn léitheoireachta reatha."
+
+msgid "AI Assistant"
+msgstr "Cúntóir AI"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "Cúntóir AI: Theip ar sheiceáil nuashonruithe: %1"
+
+msgid "AI Dictionary"
+msgstr "Foclóir AI"
+
+msgid "AI Language: "
+msgstr "Teanga AI: "
+
+msgid "AI Note Name"
+msgstr "Ainm Nóta AI"
+
+msgid "AI Notes"
+msgstr "Nótaí AI"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "Nótaí AI (Loga Comhrá AI)"
+
+msgid "AI Notes Folder"
+msgstr "Fillteán Nótaí AI"
+
+msgid "AI Notes Folder: %1"
+msgstr "Fillteán Nótaí AI: %1"
+
+msgid "AI Notes Settings"
+msgstr "Socruithe Nótaí AI"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Cosán fillteáin Nótaí AI:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "Is iad Nótaí AI do loga comhrá: cuirtear freagraí AI agus nótaí tapa leis. Is féidir leat nótaí AI iolracha a chruthú chun do logaí a eagrú."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Ní fillteán é cosán Nótaí AI: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Theip ar shábháil Nótaí AI. Ag leanúint..."
+
+msgid "AI Notes: %1"
+msgstr "Nótaí AI: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "Cumasófar AI Recap an chéad uair eile a osclófar leabhar nár léadh le fada."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI Recapanna"
+
+msgid "AI Response Language"
+msgstr "Teanga Freagra AI"
+
+msgid "AI Response Language Setting"
+msgstr "Socrú Teanga Freagra AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI X-Ray Téarma"
+
+msgid "AI Wikipedia"
+msgstr "Wikipedia AI"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "Tá AI ag freagairt"
+
+msgid "AI note name cannot be empty."
+msgstr "Ní féidir ainm nóta AI a bheith folamh."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Ní cheadaítear '..' in ainm nóta AI."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Ní cheadaítear deighilteoirí cosáin in ainm nóta AI."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Ní féidir le hainm nóta AI críochnú le spás nó ponc."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Tá carachtair in ainm nóta AI nach dtacaíonn an córas comhad leo."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Tá ainm an nóta AI curtha in áirithe ag an gcóras comhad."
+
+msgid "AI note name must be text."
+msgstr "Ní mór ainm an nóta AI a bheith ina théacs."
+
+msgid "AI note path is not a file: %1"
+msgstr "Níl cosán an nóta AI ina chomhad: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Níl cosán an nóta AI ar fáil."
+
+msgid "API Key"
+msgstr "Eochair API"
+
+msgid "API error: %1"
+msgstr "Earráid API: %1"
+
+msgid "API key is required for %1."
+msgstr "Tá eochair API ag teastáil le haghaidh %1."
+
+msgid "API key is required."
+msgstr "Tá eochair API ag teastáil."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "Ní cheadaítear spásanna ná sosanna líne in eochair API do %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "Ní cheadaítear spásanna ná sosanna líne san eochair API."
+
+msgid "About the Author"
+msgstr "Faoin Údar"
+
+msgid "Actionable Takeaways"
+msgstr "Tátail Inghníomhaithe"
+
+msgid "Active: %1"
+msgstr "Gníomhach: %1"
+
+msgid "Add"
+msgstr "Cuir"
+
+msgid "Add %1"
+msgstr "Cuir %1 leis"
+
+msgid "Add %1 Provider"
+msgstr "Cuir Soláthraí %1 leis"
+
+msgid "Add Book Metadata as Context"
+msgstr "Cuir Meiteashonraí an Leabhair mar Chomhthéacs"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Cuir Téacs Leathanach in aice láimhe mar Chomhthéacs"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Cuir soláthróirí leis ón bpríomh-roghchlár:\n"
+"%1 -> Cúntóir AI -> Socruithe -> API Soláthróra"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Curtha leis <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Curtha leis an Tógálaí Stór Focal"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Cuireann sé gach focal a chuardaítear sa fhoclóir leis an Tógálaí Stór Focal a luaithe a thagann an toradh."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Anailís ar do chuid aibhsithe, ar do chuid nótaí, agus ar ábhar Nótaí AI ón leabhar."
+
+msgid "Annotate"
+msgstr "Anótaigh"
+
+msgid "Annotation added successfully"
+msgstr "Anóta curtha leis go rathúil"
+
+msgid "Answer"
+msgstr "Freagra"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"An bhfuil tú cinnte gur mhaith leat socruithe an bhreiseáin chúntóra a ghlanadh?\n"
+"Athshocraíonn sé seo an breiseán cúntóra go dtí an staid a bhí ann nuair a shuiteáil tú den chéad uair é.\n"
+"\n"
+"Tá configuration.lua slán, ní ghlantar ach na socruithe."
+
+msgid "Ask"
+msgstr "Fiafraigh"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Cuir Ceist Eile"
+
+msgid "Ask a Question"
+msgstr "Cuir Ceist"
+
+msgid "Ask a general question"
+msgstr "Cuir ceist ghinearálta"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Cuir ceist faoin téacs aibhsithe"
+
+msgid "Ask anything about this book..."
+msgstr "Cuir aon cheist faoin leabhar seo..."
+
+msgid "Ask anything..."
+msgstr "Cuir aon cheist..."
+
+msgid "Ask the AI a question"
+msgstr "Cuir ceist ar an AI"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Iarr ar an AI teideal agus údar an leabhair atá oscailte a aithint óna théacs tosaigh."
+
+msgid "Assistant settings are not available."
+msgstr "Níl socruithe an chúntóra ar fáil."
+
+msgid "Attach Prior Text"
+msgstr "Ceangail Téacs Roimhe"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Ceanglaíonn an freagra mar nóta leabhair leis an aibhsiú reatha, ansin dúnann an fhuinneog seo"
+
+msgid "Author"
+msgstr "Údar"
+
+msgid "Auto"
+msgstr "Uathoibríoch"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Cuir Focal leis an Tógálaí Stór Focal go Huathoibríoch"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Uath-Recap nuair a Osclaítear Leabhair Nár Léadh le Fada"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Uathshábháil Comhráite chuig Nótaí AI"
+
+msgid "Base URL"
+msgstr "URL Bonn"
+
+msgid "Base URL is required for %1."
+msgstr "Tá bun-URL ag teastáil le haghaidh %1."
+
+msgid "Base URL is required."
+msgstr "Tá bun-URL ag teastáil."
+
+msgid "Base URL must not contain spaces."
+msgstr "Ní cheadaítear spásanna sa bhun-URL."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Caithfidh an bun-URL tosú le http:// nó https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Bonn URL, m.sh. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Anailís Leabhar"
+
+msgid "Book Info (AI)"
+msgstr "Eolas Leabhair (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Eolas faoin Leabhar"
+
+msgid "Book Insights"
+msgstr "Léargais Leabhair"
+
+msgid "Book Summary & Recs"
+msgstr "Achoimre Leabhar & Moltaí"
+
+msgid "Book metadata updated."
+msgstr "Nuashonraíodh meiteashonraí an leabhair."
+
+msgid "Both Question and Answer are required."
+msgstr "Tá gá leis an gCeist agus leis an bhFreagra araon."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Níor aimsíodh Brainse/Clib \"%1\"."
+
+msgid "Browse Models"
+msgstr "Brabhsáil Múnlaí"
+
+msgid "Browse available models from the current provider"
+msgstr "Brabhsáil na múnlaí atá ar fáil ón soláthraí reatha"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Úsáideann an cuardach ionsuite uirlis chuardaigh dhúchasach an tsoláthraí:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Cealaigh"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Cárta %1\n"
+"Ceist: %2\n"
+"Freagra: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Carachtair"
+
+msgid "Checking for updates..."
+msgstr "Ag seiceáil le haghaidh nuashonruithe..."
+
+msgid "Choose Definition Sections"
+msgstr "Roghnaigh Ranna Sainmhínithe"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Roghnaigh cén nóta AI a sábhálfar do chuid nótaí ann."
+
+msgid "Clear"
+msgstr "Glan"
+
+msgid "Close"
+msgstr "Dún"
+
+msgid "Composing answer ..."
+msgstr "Ag cumadh freagra ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Gonta - freagair in abairtí gearra"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Níor aimsíodh an chumraíocht. Cumraigh configuration.lua ar dtús, le do thoil."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Cumraigh teanga freagartha an AI LLM. Réamhshocraítear go teanga chomhéadain KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Níl rochtain ar an bhfillteán Nótaí AI cumraithe: %1"
+
+msgid "Connection test successful."
+msgstr "D'éirigh leis an tástáil ceangail."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Teorainneacha Comhthéacs"
+
+msgid "Context Settings"
+msgstr "Socruithe Comhthéacs"
+
+msgid "Contextual Connections"
+msgstr "Naisc Chomhthéacsúla"
+
+msgid "Contextual Notes"
+msgstr "Nótaí Comhthéacsúla"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Nótaí Comhthéacsúla / Machnaimh"
+
+msgid "Continue"
+msgstr "Lean ar aghaidh"
+
+msgid "Contradictions / Open Questions"
+msgstr "Contrárthachtaí / Ceisteanna Oscailte"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Tá an comhrá sábháilte i Nótaí AI"
+
+msgid "Copied to clipboard."
+msgstr "Cóipeáilte chuig an ghearrthaisce."
+
+msgid "Copy"
+msgstr "Cóipeáil"
+
+msgid "Copy to Clipboard"
+msgstr "Cóipeáil go dtí an ghearrthaisce"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Croí-argóintí"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Croí-smaoineamh"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Níorbh fhéidir ainm comhaid uathúil a roghnú le haghaidh onnmhairiú na gcártaí flash."
+
+msgid "Could not close AI note file."
+msgstr "Níorbh fhéidir comhad an nóta AI a dhúnadh."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Níorbh fhéidir fillteán Nótaí AI a chruthú: %1"
+
+msgid "Could not create AI note."
+msgstr "Níorbh fhéidir nóta AI a chruthú."
+
+msgid "Could not create AI note: %1"
+msgstr "Níorbh fhéidir nóta AI a chruthú: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Níorbh fhéidir an comhad TSV a chruthú: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Níorbh fhéidir téacs a bhaint as an leabhar seo."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Níorbh fhéidir scríobh an chomhaid TSV a chríochnú: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Níorbh fhéidir fillteán Nótaí AI a liostú: %1"
+
+msgid "Could not open AI note file."
+msgstr "Níorbh fhéidir comhad an nóta AI a oscailt."
+
+msgid "Could not parse the identification result."
+msgstr "Níorbh fhéidir toradh an aitheantais a pharsáil."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Níorbh fhéidir sábháil chuig an nóta AI roghnaithe.\n"
+"Sábháladh chuig: %1"
+
+msgid "Could not select AI note."
+msgstr "Níorbh fhéidir nóta AI a roghnú."
+
+msgid "Could not write AI note file."
+msgstr "Níorbh fhéidir comhad an nóta AI a scríobh."
+
+msgid "Create"
+msgstr "Cruthaigh"
+
+msgid "Create an AI note."
+msgstr "Cruthaigh nóta AI."
+
+msgid "Cultural Significance"
+msgstr "Tábhacht Chultúrtha"
+
+msgid "Current Chapter Only"
+msgstr "Caibidil Reatha Amháin"
+
+msgid "Current version:"
+msgstr "Leagan reatha:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Saincheaptha"
+
+msgid "Custom Prompt"
+msgstr "Treoir Shaincheaptha"
+
+msgid "Custom Prompts"
+msgstr "Prómpaí Saincheaptha"
+
+msgid "Default"
+msgstr "Réamhshocrú"
+
+msgid "Delete"
+msgstr "Scrios"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"An scriosfaidh tú an comhad?\n"
+"%1\n"
+"Ní féidir an oibríocht seo a aisiompú."
+
+msgid "Delete provider %1?"
+msgstr "Scrios an soláthraí %1?"
+
+msgid "Description: %1"
+msgstr "Cur síos: %1"
+
+msgid "Development branch:"
+msgstr "Brainse forbartha:"
+
+msgid "Device"
+msgstr "Gléas"
+
+msgid "Dictionary"
+msgstr "Foclóir"
+
+msgid "Dictionary Language"
+msgstr "Teanga Foclóra"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Cnaipí Preabfhuinneoige Foclóra"
+
+msgid "Dictionary Settings"
+msgstr "Socruithe Foclóra"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Foclóir nó Aistriúchán?\n"
+"\n"
+"Is cosúil gur focal nó frása gearr é an roghnú seo.\n"
+"\n"
+"Is féidir leat é seo a athrú níos déanaí i Socruithe > Socruithe Eile > Cuardach Cliste Foclóra le haghaidh 'Aistrigh'."
+
+msgid "Display name"
+msgstr "Ainm taispeána"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Ar mhaith leat AI Recap?\n"
+"Do %1 le %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Cuir in eagar"
+
+msgid "Edit %1"
+msgstr "Cuir in eagar %1"
+
+msgid "Edit Card %1"
+msgstr "Cuir Cárta %1 in eagar"
+
+msgid "Empty Error"
+msgstr "Earráid Fholamh"
+
+msgid "Enable Stream Response"
+msgstr "Cumasaigh Freagra Srutha"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Feabhsaigh d'eispéireas KOReader le AI"
+
+msgid "Enter Model ID"
+msgstr "Cuir isteach Aitheantas Samhla"
+
+msgid "Enter a question before proceeding."
+msgstr "Cuir isteach ceist sula leanann tú ar aghaidh."
+
+msgid "Enter a question to ask the AI."
+msgstr "Iontráil ceist le cur ar an AI."
+
+msgid "Enter a word to look up..."
+msgstr "Cuir isteach focal le cuardach..."
+
+msgid "Enter text to search for"
+msgstr "Iontráil téacs le cuardach"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Ré & Cúlra"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Ceartú Earráidí (Más Infheidhme)"
+
+msgid "Error Message"
+msgstr "Teachtaireacht Earráide"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Fíorais Riachtanacha & Conclúidí"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Éabhlóid & Naisc"
+
+msgid "Example"
+msgstr "Sampla"
+
+msgid "Explain"
+msgstr "Mínigh"
+
+msgid "Export to AnkiDroid"
+msgstr "Onnmhairigh go AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Theip ar na samhlacha a fháil"
+
+msgid "Failed to save provider."
+msgstr "Theip ar an soláthraí a shábháil."
+
+msgid "Failed to save search tool."
+msgstr "Theip ar an uirlis cuardaigh a shábháil."
+
+msgid "Failed to start subprocess for request"
+msgstr "Theip ar fhophróiseas a thosú don iarratas"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Níl an comhad ann.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Scagaire: \"%1\""
+
+msgid "Find"
+msgstr "Aimsigh"
+
+msgid "Find first"
+msgstr "Aimsigh an chéad cheann"
+
+msgid "Find next"
+msgstr "Aimsigh an chéad cheann eile"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Tá ceist nó freagra ar iarraidh i gcárta flash %1."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Ní cárta bailí ceiste-agus-freagra é cárta flash %1."
+
+msgid "Flashcards"
+msgstr "Cártaí Flash"
+
+msgid "Flashcards exported to %1"
+msgstr "Onnmhairíodh na cártaí flash go %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Le haghaidh sonraí, tabhair cuairt ar leathanach wiki 'Configuration' ar github."
+
+msgid "Full - full definitions"
+msgstr "Iomlán - sainmhínithe iomlána"
+
+msgid "Fun Analogy"
+msgstr "Analaí Spraíúil"
+
+msgid "Gemini API"
+msgstr "API Gemini"
+
+msgid "General Conversation"
+msgstr "Comhrá Ginearálta"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Go ginearálta, <b>NÁ</b> roghnaigh níos mó ná ceann amháin - roghnaigh paraiméadar a oireann do do mhúnla agus do d'ardán. D'fhéadfadh paraiméadar micheart earráidí API a chruthú. \n"
+"\n"
+"Sáraíonn an luach roghnaithe additional_parameters na cumraíochta. Má roinneann roghanna roghnaithe an eochair chéanna, ní úsáidtear ach an ceann deireanach sa liosta."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Gin cártaí flash gonta ceiste-agus-freagra ón téacs a sholáthraítear."
+
+msgid "Genre"
+msgstr "Seánra"
+
+msgid "Grammar"
+msgstr "Gramadach"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Níl láimhseálaí %1 ar fáil don soláthraí: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Níor aimsíodh láimhseálaí do: %1. Seiceáil do chomhad configuration.lua le do thoil."
+
+msgid "Highlight & Note Analysis"
+msgstr "Anailís ar Aibhsithe agus Nótaí"
+
+msgid "Highlight functionality not available"
+msgstr "Níl feidhmiúlacht aibhsithe ar fáil."
+
+msgid "Highlighted text:"
+msgstr "Téacs aibhsithe:"
+
+msgid "Historical Context"
+msgstr "Comhthéacs Stairiúil"
+
+msgid "Historical and Cultural Context"
+msgstr "Comhthéacs Stairiúil agus Cultúrtha"
+
+msgid "Identify (AI)"
+msgstr "Aithin (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Aithin an Leabhar Seo"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Feabhsaíonn sé cruinneas na bhfreagraí le torthaí gréasáin fíor-ama. \n"
+"Nóta: Úsáidtear níos mó comharthaí agus gearrtar muirir API bhreise."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Tóg teideal agus údar an leabhair atá oscailte óna théacs tosaigh agus sábháil iad mar mheiteashonraí saincheaptha."
+
+msgid "Integrated Summary"
+msgstr "Achoimre Chomhtháite"
+
+msgid "Invalid AI note entry."
+msgstr "Iontráil nóta AI neamhbhailí."
+
+msgid "Invalid AI note filename."
+msgstr "Ainm comhaid nóta AI neamhbhailí."
+
+msgid "Justify"
+msgstr "Comhfhadaigh"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Coinnigh freagraí an fhoclóra gearr: abairt nó dhó ar a mhéad in aghaidh an ranna."
+
+msgid "Key Points"
+msgstr "Príomhphointí"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Príomhphointí"
+
+msgid "Large Streaming Window"
+msgstr "Fuinneog Mhór Sruthaithe"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Léite uair an chloig ó shin."
+msgstr[1] "Léite %1 uair an chloig ó shin."
+msgstr[2] "Léite %1 huaire an chloig ó shin."
+msgstr[3] "Léite %1 n-uaire an chloig ó shin."
+msgstr[4] "Léite %1 uair an chloig ó shin."
+
+msgid "Latest version:"
+msgstr "An leagan is déanaí:"
+
+msgid "Leave blank to use: %1"
+msgstr "Fág bán le húsáid: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Fág na réimsí seo bán le teanga an chomhéadain a úsáid: %1"
+
+msgid "Left to Right"
+msgstr "Clé go Deas"
+
+msgid "Locations"
+msgstr "Áiteanna"
+
+msgid "Look Up"
+msgstr "Cuardaigh"
+
+msgid "Main Themes"
+msgstr "Príomhthéamaí"
+
+msgid "Markdown Engine"
+msgstr "Inneall Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Brí & Úsáid"
+
+msgid "Metadata could not be saved."
+msgstr "Níorbh fhéidir na meiteashonraí a shábháil."
+
+msgid "Minimalist Mode"
+msgstr "Mód Minimalach"
+
+msgid "Model"
+msgstr "Samhail"
+
+msgid "Model Built-In"
+msgstr "Samhail Ionsuite"
+
+msgid "Model reset: %1"
+msgstr "Samhail athshocraithe: %1"
+
+msgid "Model: %1"
+msgstr "Samhail: %1"
+
+msgid "Models"
+msgstr "Múnlaí"
+
+msgid "Models: %1"
+msgstr "Samhlacha: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Modail: %1 (comhaileadh)"
+
+msgid "Multiple AI Notes"
+msgstr "Nótaí AI Iolracha"
+
+msgid "Narrative element in focus:"
+msgstr "Gné insinte atá i bhfócas:"
+
+msgid "New AI Note"
+msgstr "Nóta AI Nua"
+
+msgid "New AI Note..."
+msgstr "Nóta AI Nua..."
+
+msgid "No"
+msgstr "Níl"
+
+msgid "No AI Notes folder is set."
+msgstr "Níl aon fhillteán Nótaí AI socraithe."
+
+msgid "No AI notes yet"
+msgstr "Níl aon nótaí AI fós."
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Níl aon soláthraí gníomhach cumraithe. Cuir ceann leis i Socruithe le do thoil."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Níl aon bhunfhillteán ar fáil do Nótaí AI."
+
+msgid "No book is open."
+msgstr "Níl aon leabhar oscailte."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Níl aon leabhar oscailte. Brúigh go fada ar leabhar sa bhainisteoir comhad agus roghnaigh Eolas Leabhair (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Níl aon chárta fágtha. Dún an réamhamharc seo."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Níl aon pharaiméadair choitianta ar fáil don láimhseálaí %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Níl aon fhillteán ar fáil le haghaidh onnmhairiú na gcártaí flash."
+
+msgid "No highlight to annotate"
+msgstr "Níl aon aibhsiú le hanóta a chur leis"
+
+msgid "No models available."
+msgstr "Níl aon samhail ar fáil."
+
+msgid "No models matching \"%1\"."
+msgstr "Níl aon samhail ag teacht le \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Níl aon chonair ar fáil don nóta AI réamhshocraithe."
+
+msgid "No response received."
+msgstr "Ní bhfuarthas aon fhreagra."
+
+msgid "No text left to annotate"
+msgstr "Níl aon téacs fágtha le hanóta a dhéanamh"
+
+msgid "No text selected"
+msgstr "Níl aon téacs roghnaithe"
+
+msgid "No text to annotate"
+msgstr "Níl aon téacs le hanóta a dhéanamh"
+
+msgid "No valid custom prompt found"
+msgstr "Níor aimsíodh aon phrómpa saincheaptha bailí"
+
+msgid "No word to add"
+msgstr "Níl aon fhocal le cur leis"
+
+msgid "None"
+msgstr "Dada"
+
+msgid "Not found."
+msgstr "Ní bhfuarthas é."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"NUASHONRÚ OTA OK.\n"
+" Tá atosú ag teastáil."
+
+msgid "OTA Update"
+msgstr "Nuashonrú OTA"
+
+msgid "OTA update canceled."
+msgstr "Cealaíodh an nuashonrú OTA."
+
+msgid "OTA update failed: %1"
+msgstr "Theip ar an nuashonrú OTA: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Theip ar nuashonrú OTA: ionchur neamhbhailí %1. Úsáid brainse, clib, user/repo nó user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Ní leanann ach an gníomh ionsuite 'Aistrigh' (an ceann a chuirtear \"Úsáid Cúntóir AI le haghaidh 'Aistrigh'\" ina áit) an lasc seo: sábháiltear a thoradh mar nóta d'aibhsiú nua don roghnúchán agus taispeántar i bhforleagan beag ar snámh os a chionn, in ionad fhuinneog na dtorthaí. Osclaíonn cnaipí Aistrigh an Chúntóra féin fuinneog na dtorthaí i gcónaí. Nuair a theipeann ar an sábháil, osclaítear fuinneog na dtorthaí mar is gnách."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Ní úsáidtear é ach ag leideanna a roghnaíonn comhthéacs leabhair (de réir réamhshocraithe: Mínigh, Comhthéacs Stairiúil, Achoimrigh, Príomhphointí agus ELI5). Nuair a chumasaítear é, seoltar téacs an leathanaigh aibhsithe agus na leathanaigh in aice láimhe chuig an AI mar thagairt chúlra. Teastaíonn roghnú téacs agus méadaíonn sé úsáid token."
+
+msgid "Open"
+msgstr "Oscail"
+
+msgid "Open conflict or mystery:"
+msgstr "Coimhlint nó rúndiamhair gan réiteach:"
+
+msgid "OpenAI Responses API"
+msgstr "API Freagraí OpenAI"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "Chat Completions API comhoiriúnach le OpenAI"
+
+msgid "Other Settings"
+msgstr "Socruithe Eile"
+
+msgid "Outstanding questions:"
+msgstr "Ceisteanna gan freagra:"
+
+msgid "Page"
+msgstr "Leathanach"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Codanna Cainte & Aimsireacha"
+
+msgid "Pick one via Browse Models"
+msgstr "Roghnaigh ceann trí Brabhsáil Mhúnlaí"
+
+msgid "Platform"
+msgstr "Ardán"
+
+msgid "Please enter a note before saving."
+msgstr "Cuir isteach nóta sula sábhálann tú, le do thoil."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Oscail an leabhar seo agus tosaigh ag léamh sula n-iarrfaidh tú achoimre, le do thoil."
+
+msgid "Plot Summary"
+msgstr "Achoimre Plota"
+
+msgid "Plugin is not configured."
+msgstr "Níl an breiseán cumraithe."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Cuireann sé meiteashonraí leabhair (teideal, údar agus suíomh reatha léitheoireachta lena n-áirítear caibidil) roimh leideanna a roghnaíonn comhthéacs leabhair (de réir réamhshocraithe: Mínigh, Comhthéacs Stairiúil, Achoimrigh, Príomhphointí agus ELI5). Is féidir iompar gach leide a shárú le use_book_context sa chomhad cumraíochta."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Liosta réamhshocraithe de ranna Foclóir AI."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Staid mhothúchánach/ton atá i réim:"
+
+msgid "Pronunciation"
+msgstr "Fuaimniú"
+
+msgid "Protagonist's current objective:"
+msgstr "Cuspóir reatha an phríomhcharachtair:"
+
+msgid "Protocol: %1"
+msgstr "Prótacal: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Soláthraí %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Soláthraí %1 GAN CHUMRAÍOCHT"
+
+msgid "Provider API"
+msgstr "API Soláthraí"
+
+msgid "Provider Name"
+msgstr "Ainm an tSoláthraí"
+
+msgid "Provider data not initialized."
+msgstr "Níl sonraí an tsoláthraí curtha ar bun."
+
+msgid "Provider name is required."
+msgstr "Tá ainm an tsoláthraí ag teastáil."
+
+msgid "Provider not found."
+msgstr "Níor aimsíodh an soláthraí."
+
+msgid "Provider record must be a table."
+msgstr "Ní mór taifead an tsoláthraí a bheith ina thábla."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Níor aimsíodh socruithe an tsoláthraí do: %1. Seiceáil do chomhad configuration.lua le do thoil."
+
+msgid "Providers and Models"
+msgstr "Soláthraithe agus Múnlaí"
+
+msgid "Publication Date"
+msgstr "Dáta Foilsithe"
+
+msgid "Publisher"
+msgstr "Foilsitheoir"
+
+msgid "Purge"
+msgstr "Glan"
+
+msgid "Purge Settings"
+msgstr "Glan Socruithe"
+
+msgid "Question"
+msgstr "Ceist"
+
+msgid "Quick Note"
+msgstr "Nóta Tapa"
+
+msgid "Quick note saved successfully"
+msgstr "Sábháladh an nóta tapa go rathúil"
+
+msgid "Re-immersion"
+msgstr "Ath-thumadh"
+
+msgid "Reader settings are not available."
+msgstr "Níl socruithe an léitheora ar fáil."
+
+msgid "Reading progress"
+msgstr "Dul chun cinn léitheoireachta"
+
+msgid "Reasoning Option"
+msgstr "Rogha Réasúnaíochta"
+
+msgid "Reasoning Options - %1"
+msgstr "Roghanna Réasúnaíochta - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Recap"
+
+msgid "Recap (AI)"
+msgstr "Achoimre (AI)"
+
+msgid "Remove"
+msgstr "Bain"
+
+msgid "Remove Card %1?"
+msgstr "Bain Cárta %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Bain [%s] den Roghchlár Aibhsithe?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Bainte <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Cealaíodh an t-iarratas ag an úsáideoir."
+
+msgid "Request cancelled by user."
+msgstr "Cealaíodh an t-iarratas ag an úsáideoir."
+
+msgid "Request failed: %1"
+msgstr "Theip ar an iarratas: %1"
+
+msgid "Reset"
+msgstr "Athshocraigh"
+
+msgid "Reset Assistant Settings"
+msgstr "Athshocraigh Socruithe an Chúntóra"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Athshocraigh gach socrú assistant.koplugin?\n"
+"\n"
+"Athchóireálann sé seo an breiseán go dtí a réamhshocruithe monarchan. Bainfear soláthróirí, eochracha API agus dintiúir uirlis chuardaigh a cuireadh leis trí Chomhéadan na Socruithe. Caomhnófar an comhad configuration.lua."
+
+msgid "Response Font: %1"
+msgstr "Cló Freagartha: %1"
+
+msgid "Response Settings"
+msgstr "Socruithe Freagra"
+
+msgid "Response Text Font Size"
+msgstr "Méid Cló Téacs Freagra"
+
+msgid "Right to Left"
+msgstr "Deas go Clé"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Ról & Feidhm"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Seol roghnuithe gearra chuig an bhFoclóir AI in ionad an Aistritheora.\n"
+"\n"
+"- Áirítear mar ghearr: suas le 5 fhocal; do théacs CJK, nach bhfuil\n"
+"  deighilteoirí focal ann, suas le 8 gcarachtar.\n"
+"- Osclaíonn roghnuithe gearra an Foclóir AI; aistrítear roghnuithe\n"
+"  níos faide mar is gnách."
+
+msgid "Runtime"
+msgstr "Am Rite"
+
+msgid "Save"
+msgstr "Sábháil"
+
+msgid "Save conversation to"
+msgstr "Sábháil comhrá chuig"
+
+msgid "Saved as Annotation"
+msgstr "Sábháilte mar Anótáil"
+
+msgid "Saved to: %1"
+msgstr "Sábháilte chuig: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Sábhálann sé an comhrá chuig Nótaí AI"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Sábhálann sé an focal chuig an Tógálaí Stór Focal."
+
+msgid "Scroll"
+msgstr "Scrolláil"
+
+msgid "Search"
+msgstr "Cuardaigh"
+
+msgid "Search Models"
+msgstr "Cuardaigh samhlacha"
+
+msgid "Search keywords are empty."
+msgstr "Tá na heochairfhocail cuardaigh folamh."
+
+msgid "Search tool data not initialized."
+msgstr "Níl sonraí na huirlise cuardaigh tosaithe."
+
+msgid "Search tool not found."
+msgstr "Níor aimsíodh an uirlis chuardaigh."
+
+msgid "Search tool record must be a table."
+msgstr "Caithfidh taifead na huirlise cuardaigh a bheith ina thábla."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Ag cuardach le %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Roghnaigh Nóta AI"
+
+msgid "Select a model:"
+msgstr "Roghnaigh samhail:"
+
+msgid "Set"
+msgstr "Socraigh"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Socraigh meiteashonraí an leabhair?\n"
+"Teideal: %1\n"
+"Údar: %2"
+
+msgid "Settings"
+msgstr "Socruithe"
+
+msgid "Show Follow-up Questions"
+msgstr "Taispeáin Ceisteanna Leantacha"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Taispeáin an Téacs Aibhsithe ag an mBarr"
+
+msgid "Show Reasoning"
+msgstr "Taispeáin Réasúnaíocht"
+
+msgid "Show Reasoning Text"
+msgstr "Taispeáin Téacs Réasúnaíochta"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Taispeáin próiseas domhain smaointeoireachta (réasúnaíocht) ó fhreagra an AI má tá sé ann."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Taispeáin ceisteanna leantacha a bhaineann le hábhar an fhreagra."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Taispeánann sé an freagra ina aonar: gan teidil Úsáideora/Cúntóra, gan aon chéad ró cnaipí, gan aon réasúnaíocht agus gan aon cheisteanna leantacha. Ní choinníonn sé ach na gníomhartha ar an bhfreagra féin (Anótaigh, Tógálaí Foclóra) in aice le Dún. Cuireann sé Téacs Réasúnaíochta agus Ceisteanna Leantacha as feidhm agus é gníomhach."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Taispeánann sé an téacs a ndearnadh prompt a dhíriú air mar bhloc dá chuid féin ag barr an bhabhta, os cionn na ceiste, ionas gur féidir an bunleagan a chur i gcomparáid leis an bhfreagra. Ansin ní athráíonn an bolgán ceiste é a thuilleadh."
+
+msgid "Similar Books Recommendations"
+msgstr "Moltaí do Leabhair Chomhchosúla"
+
+msgid "Simplify"
+msgstr "Simpligh"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Cuardach Cliste Foclóra le haghaidh 'Aistrigh'"
+
+msgid "Standard - standard definitions"
+msgstr "Caighdeánach - sainmhínithe caighdeánacha"
+
+msgid "Stop"
+msgstr "Stad"
+
+msgid "Stopped Reason: "
+msgstr "Cúis Stoptha: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Uathscrollú Téacs Srutha"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Tháinig deireadh leis an sruth gan ábhar agus gan glaonna uirlisí."
+
+msgid "Stream failed with no error message."
+msgstr "Theip ar an sruth gan teachtaireacht earráide."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struchtúr & Clásail"
+
+msgid "Summarize"
+msgstr "Achoimrigh"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Achoimre ag Úsáid Aibhsithe agus Nótaí"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Achoimre ar an leabhar ag baint úsáide as do chuid aibhsithe agus nótaí."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Achoimre ar an leabhar, beathaisnéis an údair, comhthéacs stairiúil, agus liosta de mholtaí leabhar comhchosúla le tuairiscí."
+
+msgid "Switch"
+msgstr "Athraigh"
+
+msgid "Synonyms"
+msgstr "Comhchiallaigh"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "Tóg Nótaí Tapa"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Tóg nótaí tapa a shábhálfar i do Nótaí AI."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Tapáil cárta chun é a chur in eagar nó a bhaint."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "X-Ray Téarma"
+
+msgid "Terms & Concepts"
+msgstr "Téarmaí & Coincheapa"
+
+msgid "Test"
+msgstr "Tástáil"
+
+msgid "Text Appearance"
+msgstr "Cuma an Téacs"
+
+msgid "Text Direction: %1"
+msgstr "Treo an Téacs: %1"
+
+msgid "Text Size: %1"
+msgstr "Méid Téacs: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Cóipeáladh an téacs chuig an ngearrthaisce."
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Bhí JSON neamhbhailí de chártaí splanc sa fhreagra AI."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Bhí an iomarca cártaí splanc sa fhreagra AI."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Ní raibh aon chárta splanc sa fhreagra AI."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Ní raibh sonraí bailí cártaí splanc sa fhreagra AI."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Sábhálfaidh an 'Aistrigh' ionsuite a thoradh mar anótáil agus taispeánfaidh sé i bhforleagan beag é."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Níor aimsíodh an láimhseálaí do %1. Déan cinnte go bhfuil an láimhseálaí san eolaire api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Níorbh fhéidir leis an tsamhail an leabhar seo a aithint."
+
+msgid "Thinking ..."
+msgstr "Ag smaoineamh ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Ní féidir téacs an leabhair seo a léamh ón mbainisteoir comhad. Oscail an leabhar agus úsáid Aithin an Leabhar Seo."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Cruthaíonn an cnaipe seo nóta tapa leis an téacs aibhsithe."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Tá an comhad seo %2:\n"
+"\n"
+"%1\n"
+"\n"
+"An bhfuil tú cinnte gur mhaith leat é a oscailt?\n"
+"\n"
+"Seans go dtógfaidh sé tamall comhaid mhóra a oscailt."
+
+msgid "This is a custom prompt"
+msgstr "Is pras saincheaptha é seo"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Feidhmíonn an leid seo mar fhoclóir atá feasach ar an leabhar don téacs aibhsithe, síos go dtí focal nó frása."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Déanann an pras seo anailís ar ghramadach an téacs aibhsithe, ag soláthar míniú mionsonraithe ar a struchtúr agus ar aon earráidí gramadaí."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Déanann an pras seo anailís ar stór focal an téacs aibhsithe, ag aithint focal casta agus ag soláthar sainmhínithe, comhchiallaigh, agus samplaí úsáide."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Cruthaíonn an pras seo córas struchtúrtha chun sainmhínithe comhthéacsúla a ghiniúint d'fhocail nó d'fhrásaí ó litríocht trí anailís a dhéanamh ar an téarma aibhsithe laistigh den téacs máguaird, chun míniúcháin mhínuaire a sholáthar a ghabhann an bhrí litriúil agus an tábhacht chomhthéacsúil araon."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Míníonn an pras seo an téacs aibhsithe amhail is dá mba do leanbh cúig bliana d'aois é, ag simpliú coincheapa casta go téarmaí atá éasca le tuiscint."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Míníonn an pras seo an téacs aibhsithe go mion, ag cinntiú soiléireachta agus tuisceana."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Baineann an pras seo na príomhphointí as an téacs aibhsithe agus liostaíonn sé iad, ag cinntiú soiléireachta agus eagrúcháin."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Gineann an pras seo alt cuimsitheach i stíl Vicipéide bunaithe ar an téacs aibhsithe, ag cinntiú cruinnis fhíorais agus neodrachta."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Soláthraíonn an pras seo comhthéacs stairiúil mionsonraithe don téacs aibhsithe, ag míniú a thábhachta agus a chúlra."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Simplíonn an pras seo an téacs aibhsithe chun é a dhéanamh níos éasca le tuiscint."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Déanann an pras seo achoimre ar an téacs aibhsithe, ag gabháil a phríomhphointí agus a shonraí riachtanacha."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Aistríonn an pras seo an téacs aibhsithe go teanga eile."
+
+msgid "Timeline"
+msgstr "Amlíne"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Leid: cuir isteach user/repo le haghaidh forc (an phríomhbhrainse) nó user/repo@branch le haghaidh brainse nó clib ar leith."
+
+msgid "Title"
+msgstr "Teideal"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Tá meiteashonraí an teidil nó an údair ar iarraidh nó neamhiomlán, mar sin b'fhéidir nach mbeadh toradh an AI iontaofa. Úsáid Aithin (AI) chun iad a shocrú ar dtús."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"Chun é a iompórtáil in AnkiDroid, roghnaigh an comhad TSV ag:\n"
+"%1\n"
+"\n"
+"Socraigh an deighilteoir ar Tab, roghnaigh an cineál nóta Basic, mapáil réimse 1 go Front agus réimse 2 go Back, ansin roghnaigh deic agus iompórtáil. Níl aon ró ceannteidil sa chomhad; is cárta amháin gach ró."
+
+msgid "To-Do / Action Items"
+msgstr "Le Déanamh / Gníomhartha"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "An iomarca babhtaí de ghlaonna uirlisí; ag cur ar ceal."
+
+msgid "Tool call did not include id."
+msgstr "Ní raibh id san áireamh sa ghlao uirlise."
+
+msgid "Tool call did not include search keywords."
+msgstr "Ní raibh eochairfhocail chuardaigh san áireamh sa ghlao uirlise."
+
+msgid "Translate"
+msgstr "Aistrigh"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Aistrigh (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Aistríonn sé cur síos an leabhair le AI."
+
+msgid "Translation"
+msgstr "Aistriúchán"
+
+msgid "Type your question here"
+msgstr "Clóscríobh do cheist anseo"
+
+msgid "Type your question here..."
+msgstr "Scríobh do cheist anseo..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Údar Anaithnid"
+
+msgid "Unknown Title"
+msgstr "Teideal Anaithnid"
+
+msgid "Unknown error"
+msgstr "Earráid anaithnid"
+
+msgid "Unknown search tool: %1"
+msgstr "Uirlis chuardaigh anaithnid: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Prótacal API neamhthacaithe."
+
+msgid "Update"
+msgstr "Nuashonraigh"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Leideanna Úsáide\n"
+"\n"
+"Roghnaigh:\n"
+"Aibhsigh téacs (nó focal) sa leabhar, ansin brúigh [Cúntóir AI] sa roghchlár a thagann aníos.\n"
+"\n"
+"Brú Fada:\n"
+"- Ar Chnaipe Prompt: Cuir le roghchlár aibhsiú.\n"
+"- Ar chnaipe sa roghchlár aibhsiú chun é a bhaint.\n"
+"- Ar an gcnaipe Dún le filleadh ar an leabhar i gcéim amháin.\n"
+"\n"
+"Brú An-Fhada (os cionn 3 soicind):\n"
+"Ar fhocal amháin sa leabhar chun roghchlár aibhsiú a thaispeáint (in ionad an fhoclóra).\n"
+"\n"
+"Il-Swipe (m.sh., %1, %2, %3):\n"
+"Ar an dialóg toraidh le dúnadh (mar go bhfuil an cnaipe Dún i bhfad uait).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Úsáid an Cúntóir AI le haghaidh 'Aistriú'"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Úsáid Téacs an Leabhair le haghaidh X-Ray agus Recap"
+
+msgid "Use web search"
+msgstr "Úsáid cuardach gréasáin"
+
+msgid "User:"
+msgstr "Úsáideoir:"
+
+msgid "Version Info"
+msgstr "Eolas Leagan"
+
+msgid "View"
+msgstr "Féach"
+
+msgid "Vocabulary"
+msgstr "Stór Focal"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Tógálaí Foclóra"
+
+msgid "Waiting for the model ..."
+msgstr "Ag fanacht leis an tsamhail ..."
+
+msgid "Web Search"
+msgstr "Cuardach Gréasáin"
+
+msgid "Web Search %1 %2"
+msgstr "Cuardach Gréasáin %1 %2"
+
+msgid "WebSearch API"
+msgstr "API WebSearch"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Cad é atá ann"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Nuair a chumasófar é, áireoidh gnéithe Recap agus X-Ray téacs an leabhair suas go dtí do shuíomh léitheoireachta reatha mar chomhthéacs go huathoibríoch. Ní théann sé seo i bhfeidhm ach ar ghnéithe ar leibhéal an leabhair, ní ar na promptanna i roghchlár na mbéimnithe, agus méadaíonn sé úsáid tokens go suntasach."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Cá stop an gníomh:"
+
+msgid "Wikipedia"
+msgstr "Vicipéid"
+
+msgid "Word Form & Lemma"
+msgstr "Foirm Fhocail & Leama"
+
+msgid "Word Origin"
+msgstr "Bunús an Fhocail"
+
+msgid "Write a question"
+msgstr "Scríobh ceist"
+
+msgid "Write an answer"
+msgstr "Scríobh freagra"
+
+msgid "Write quick notes here"
+msgstr "Scríobh nótaí tapa anseo"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Tá"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Tá tú díreach tar éis tosú ar an leabhar seo (níos lú ná 3% críochnaithe). B'fhéidir gur fearr duit tosú ag léamh ar dtús. An dteastaíonn achoimre AI uait fós?"
+
+msgid "Your API key"
+msgstr "Do eochair API"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Do phrómpaí féin atá sainithe sa chomhad cumraíochta"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "Ní pacáiste bailí assistant.koplugin í an chartlann"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "brainse, clib, user/repo nó user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: tá na soláthraithe múnla neamhbhailí."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "m.sh. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: theip ar na sonraí a tugadh ar ais a pharsáil"
+
+msgid "invalid repository or branch/tag"
+msgstr "stórlann neamhbhailí nó brainse/clib neamhbhailí"

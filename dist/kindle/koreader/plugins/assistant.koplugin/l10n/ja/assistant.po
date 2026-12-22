@@ -1,0 +1,1748 @@
+# Japanese translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid " - p. %1/%2"
+msgstr " - %1/%2ページ"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "「X-Ray」の書籍要約。登場人物、場所、テーマ、用語・概念、タイムライン、再没入などのセクションに分類されます。"
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### 以下のトピックに興味があるかもしれません:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - アクションを選択してください"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 ハンドラーは接続テストに対応していません"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "「翻訳」を注釈として"
+
+msgid "(No response)"
+msgstr "（応答なし）"
+
+msgid "(empty response body)"
+msgstr "（空のレスポンス本文）"
+
+msgid "(none)"
+msgstr "（なし）"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"このボタンをハイライトメニューに追加しますか？"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AIノートファイル:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>APIビジー</b>\n"
+"試行 %1/%2 ... (%d秒後に再試行)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>APIエラー</b>\n"
+"%1\n"
+"\n"
+"<b>プロバイダー:</b> %2\n"
+"<b>モデル:</b> %3\n"
+"\n"
+"設定ダイアログで別のプロバイダーをお試しください。"
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>APIがエラーを返しました</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>APIから有効な回答が返されませんでした</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Term X-Rayのため、書籍のコンテキストを分析中...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>この本について質問する:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>ログの既定フォルダーにアクセスできません: %1</b>\n"
+"元の場所を使用します。"
+
+msgid "<b>Detail:</b>"
+msgstr "<b>詳細：</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>ダウンロード中 ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>ブランチ/タグ: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>エラー:</b> フラッシュカードを受信できませんでした"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>エラー:</b> 応答がありませんでした"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>モデルを取得中...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>%1 をインストール中...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>モデルの回答:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>プロバイダーがまだ設定されていません。</b>\n"
+"設定またはconfiguration.luaでプロバイダーを追加してください。"
+
+msgid "<b>Parameters</b>"
+msgstr "<b>パラメータ</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>推論（最終回答なし）</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>推論:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>リクエスト</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>レスポンス</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>接続テスト中...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>不明な機能タイプ:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "%1 プラグインの新しいバージョン (%2) が利用可能です。更新してください！"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "現在の読書進捗までの、ネタバレなしの非常に簡潔な書籍要約。"
+
+msgid "AI Assistant"
+msgstr "AIアシスタント"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AIアシスタント: アップデートの確認に失敗しました: %1"
+
+msgid "AI Dictionary"
+msgstr "AI辞書"
+
+msgid "AI Language: "
+msgstr "AI言語: "
+
+msgid "AI Note Name"
+msgstr "AIノート名"
+
+msgid "AI Notes"
+msgstr "AIノート"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AIノート（AI会話ログ）"
+
+msgid "AI Notes Folder"
+msgstr "AIノートフォルダ"
+
+msgid "AI Notes Folder: %1"
+msgstr "AIノートフォルダ: %1"
+
+msgid "AI Notes Settings"
+msgstr "AIノート設定"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AIノートフォルダのパス:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AIノートは会話ログです。AIの回答とクイックノートが追記されます。ログを整理するために複数のAIノートを作成できます。"
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AIノートのパスがディレクトリではありません: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AIノートの保存に失敗しました。続行します..."
+
+msgid "AI Notes: %1"
+msgstr "AIノート: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "長期間読んでいない本を次に開いたときに、AIあらすじが有効になります。"
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AIあらすじ"
+
+msgid "AI Response Language"
+msgstr "AI応答言語"
+
+msgid "AI Response Language Setting"
+msgstr "AI応答言語の設定"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI用語X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Wikipedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AIが応答中"
+
+msgid "AI note name cannot be empty."
+msgstr "AIノート名は空にできません。"
+
+msgid "AI note name cannot contain '..'."
+msgstr "AIノート名に「..」を含めることはできません。"
+
+msgid "AI note name cannot contain path separators."
+msgstr "AIノート名にパス区切り文字を含めることはできません。"
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AIノート名はスペースまたはピリオドで終わることはできません。"
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AIノート名にファイルシステムでサポートされていない文字が含まれています。"
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AIノート名はファイルシステムで予約されています。"
+
+msgid "AI note name must be text."
+msgstr "AIノート名はテキストである必要があります。"
+
+msgid "AI note path is not a file: %1"
+msgstr "AIノートのパスはファイルではありません: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AIノートのパスを利用できません。"
+
+msgid "API Key"
+msgstr "APIキー"
+
+msgid "API error: %1"
+msgstr "APIエラー: %1"
+
+msgid "API key is required for %1."
+msgstr "%1にはAPIキーが必要です。"
+
+msgid "API key is required."
+msgstr "APIキーは必須です。"
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "%1 のAPIキーにはスペースや改行を含めることはできません。"
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "APIキーにはスペースや改行を含めることはできません。"
+
+msgid "About the Author"
+msgstr "著者について"
+
+msgid "Actionable Takeaways"
+msgstr "実践可能なポイント"
+
+msgid "Active: %1"
+msgstr "アクティブ: %1"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Add %1"
+msgstr "%1を追加"
+
+msgid "Add %1 Provider"
+msgstr "%1プロバイダーを追加"
+
+msgid "Add Book Metadata as Context"
+msgstr "書籍メタデータをコンテキストとして追加"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "周辺ページのテキストをコンテキストとして追加"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"メインメニューからプロバイダーを追加します:\n"
+"%1 -> AIアシスタント -> 設定 -> プロバイダーAPI"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "<b>[%1 (AI)]</b> を追加しました"
+
+msgid "Added to vocabulary builder"
+msgstr "単語帳に追加しました"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "辞書で調べたすべての単語を、結果が表示され次第すぐに語彙ビルダーに追加します。"
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "本のハイライト、ノート、AIノートの内容を分析します。"
+
+msgid "Annotate"
+msgstr "注記"
+
+msgid "Annotation added successfully"
+msgstr "注記を追加しました"
+
+msgid "Answer"
+msgstr "解答"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"アシスタントプラグインの設定を消去してもよろしいですか？\n"
+"これにより、アシスタントプラグインは最初にインストールしたときの状態にリセットされます。\n"
+"\n"
+"configuration.lua は安全です。消去されるのは設定のみです。"
+
+msgid "Ask"
+msgstr "質問する"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "別の質問をする"
+
+msgid "Ask a Question"
+msgstr "質問する"
+
+msgid "Ask a general question"
+msgstr "一般的な質問をする"
+
+msgid "Ask a question about the highlighted text"
+msgstr "ハイライトしたテキストについて質問する"
+
+msgid "Ask anything about this book..."
+msgstr "この本について何でも質問してください..."
+
+msgid "Ask anything..."
+msgstr "何でも質問してください..."
+
+msgid "Ask the AI a question"
+msgstr "AIに質問する"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "開いている本の冒頭テキストからタイトルと著者をAIに特定させます。"
+
+msgid "Assistant settings are not available."
+msgstr "アシスタント設定を利用できません。"
+
+msgid "Attach Prior Text"
+msgstr "前のテキストを添付"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "回答を現在のハイライトへの書籍メモとして添付し、このウィンドウを閉じます"
+
+msgid "Author"
+msgstr "著者"
+
+msgid "Auto"
+msgstr "自動"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "単語を語彙ビルダーに自動追加"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "長期間読んでいない本を開いたときに自動であらすじを作成"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "会話をAIノートに自動保存"
+
+msgid "Base URL"
+msgstr "ベースURL"
+
+msgid "Base URL is required for %1."
+msgstr "%1にはベースURLが必要です。"
+
+msgid "Base URL is required."
+msgstr "ベースURLは必須です。"
+
+msgid "Base URL must not contain spaces."
+msgstr "ベースURLにはスペースを含めることはできません。"
+
+msgid "Base URL must start with http:// or https://"
+msgstr "ベースURLは http:// または https:// で始まる必要があります。"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "ベースURL（例: https://example.com/v1）"
+
+msgid "Book Analysis"
+msgstr "書籍分析"
+
+msgid "Book Info (AI)"
+msgstr "ブック情報 (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "書籍情報"
+
+msgid "Book Insights"
+msgstr "ブックインサイト"
+
+msgid "Book Summary & Recs"
+msgstr "書籍の要約とおすすめ"
+
+msgid "Book metadata updated."
+msgstr "本のメタデータを更新しました。"
+
+msgid "Both Question and Answer are required."
+msgstr "問題と解答の両方が必要です。"
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "ブランチ/タグ \"%1\" が見つかりませんでした。"
+
+msgid "Browse Models"
+msgstr "モデルを参照"
+
+msgid "Browse available models from the current provider"
+msgstr "現在のプロバイダーから利用可能なモデルを参照します"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"組み込み検索はプロバイダーのネイティブ検索ツールを使用します：\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"カード %1\n"
+"問題: %2\n"
+"解答: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "登場人物"
+
+msgid "Checking for updates..."
+msgstr "更新を確認中..."
+
+msgid "Choose Definition Sections"
+msgstr "定義セクションを選択"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "ノートを保存するAIノートを選択してください。"
+
+msgid "Clear"
+msgstr "クリア"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Composing answer ..."
+msgstr "回答を作成中..."
+
+msgid "Concise - reply in short sentences"
+msgstr "簡潔 - 短い文で回答"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "設定が見つかりません。最初に configuration.lua を設定してください。"
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "AI LLMの応答言語を設定します。デフォルトはKOReaderのインターフェース言語です。"
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "設定されたAIノートフォルダにアクセスできません: %1"
+
+msgid "Connection test successful."
+msgstr "接続テストに成功しました。"
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "文脈の限界"
+
+msgid "Context Settings"
+msgstr "コンテキスト設定"
+
+msgid "Contextual Connections"
+msgstr "文脈上の関連"
+
+msgid "Contextual Notes"
+msgstr "文脈ノート"
+
+msgid "Contextual Notes / Reflections"
+msgstr "文脈ノート / 考察"
+
+msgid "Continue"
+msgstr "続行"
+
+msgid "Contradictions / Open Questions"
+msgstr "矛盾 / 未解決の疑問"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "会話をAIノートに保存しました"
+
+msgid "Copied to clipboard."
+msgstr "クリップボードにコピーしました。"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copy to Clipboard"
+msgstr "クリップボードにコピー"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "中心となる主張"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "核となるアイデア"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "フラッシュカードのエクスポート用に一意のファイル名を決定できませんでした。"
+
+msgid "Could not close AI note file."
+msgstr "AIノートファイルを閉じられませんでした。"
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "AIノートフォルダを作成できませんでした: %1"
+
+msgid "Could not create AI note."
+msgstr "AIノートを作成できませんでした。"
+
+msgid "Could not create AI note: %1"
+msgstr "AIノートを作成できませんでした: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSVファイルを作成できませんでした: %1"
+
+msgid "Could not extract text from this book."
+msgstr "この本からテキストを抽出できませんでした。"
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSVファイルの書き込みを完了できませんでした: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "AIノートフォルダの一覧を取得できませんでした: %1"
+
+msgid "Could not open AI note file."
+msgstr "AIノートファイルを開けませんでした。"
+
+msgid "Could not parse the identification result."
+msgstr "特定結果を解析できませんでした。"
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"選択したAIノートに保存できませんでした。\n"
+"保存先: %1"
+
+msgid "Could not select AI note."
+msgstr "AIノートを選択できませんでした。"
+
+msgid "Could not write AI note file."
+msgstr "AIノートファイルに書き込めませんでした。"
+
+msgid "Create"
+msgstr "作成"
+
+msgid "Create an AI note."
+msgstr "AIノートを作成します。"
+
+msgid "Cultural Significance"
+msgstr "文化的意義"
+
+msgid "Current Chapter Only"
+msgstr "現在の章のみ"
+
+msgid "Current version:"
+msgstr "現在のバージョン:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Custom Prompt"
+msgstr "カスタムプロンプト"
+
+msgid "Custom Prompts"
+msgstr "カスタムプロンプト"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"ファイルを削除しますか？\n"
+"%1\n"
+"この操作は元に戻せません。"
+
+msgid "Delete provider %1?"
+msgstr "プロバイダー%1を削除しますか？"
+
+msgid "Description: %1"
+msgstr "説明: %1"
+
+msgid "Development branch:"
+msgstr "開発ブランチ:"
+
+msgid "Device"
+msgstr "デバイス"
+
+msgid "Dictionary"
+msgstr "辞書"
+
+msgid "Dictionary Language"
+msgstr "辞書の言語"
+
+msgid "Dictionary Popup Buttons"
+msgstr "辞書ポップアップのボタン"
+
+msgid "Dictionary Settings"
+msgstr "辞書設定"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"辞書と翻訳のどちらにしますか？\n"
+"\n"
+"この選択範囲は単語または短いフレーズのようです。\n"
+"\n"
+"これは後で設定 > その他の設定 > 「翻訳」のスマート辞書検索から変更できます。"
+
+msgid "Display name"
+msgstr "表示名"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"AIあらすじを作成しますか？\n"
+"『%1』（%2 著）\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit %1"
+msgstr "%1を編集"
+
+msgid "Edit Card %1"
+msgstr "カード %1 を編集"
+
+msgid "Empty Error"
+msgstr "空のエラー"
+
+msgid "Enable Stream Response"
+msgstr "ストリーム応答を有効にする"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "AIでKOReaderの体験を向上させましょう"
+
+msgid "Enter Model ID"
+msgstr "モデルIDを入力"
+
+msgid "Enter a question before proceeding."
+msgstr "質問を入力してから続行してください。"
+
+msgid "Enter a question to ask the AI."
+msgstr "AIに質問を入力してください。"
+
+msgid "Enter a word to look up..."
+msgstr "調べる単語を入力してください..."
+
+msgid "Enter text to search for"
+msgstr "検索するテキストを入力"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "時代と背景"
+
+msgid "Error Correction (If Applicable)"
+msgstr "誤りの訂正（該当する場合）"
+
+msgid "Error Message"
+msgstr "エラーメッセージ"
+
+msgid "Essential Facts & Conclusions"
+msgstr "重要な事実と結論"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "変遷と関連性"
+
+msgid "Example"
+msgstr "例文"
+
+msgid "Explain"
+msgstr "説明"
+
+msgid "Export to AnkiDroid"
+msgstr "AnkiDroid にエクスポート"
+
+msgid "Failed to fetch models"
+msgstr "モデルの取得に失敗しました"
+
+msgid "Failed to save provider."
+msgstr "プロバイダーを保存できませんでした。"
+
+msgid "Failed to save search tool."
+msgstr "検索ツールの保存に失敗しました。"
+
+msgid "Failed to start subprocess for request"
+msgstr "リクエストのサブプロセスを開始できませんでした"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"ファイルが存在しません。\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "フィルター: \"%1\""
+
+msgid "Find"
+msgstr "検索"
+
+msgid "Find first"
+msgstr "最初を検索"
+
+msgid "Find next"
+msgstr "次を検索"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "フラッシュカード %1 に問題または解答がありません。"
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "フラッシュカード %1 は有効な問題・解答形式のカードではありません。"
+
+msgid "Flashcards"
+msgstr "フラッシュカード"
+
+msgid "Flashcards exported to %1"
+msgstr "フラッシュカードを %1 にエクスポートしました"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "詳細は、GitHubの「Configuration」wikiページを参照してください。"
+
+msgid "Full - full definitions"
+msgstr "完全 - 完全な定義"
+
+msgid "Fun Analogy"
+msgstr "楽しい例え"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "一般的な会話"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"一般的に、複数を選択することは<b>避けて</b>ください。お使いのモデルとプラットフォームに合ったパラメータを1つ選んでください。誤ったパラメータはAPIエラーを引き起こす可能性があります。 \n"
+"\n"
+"選択した値は設定の additional_parameters を上書きします。選択したオプションが同じキーを共有している場合、リスト内の最後のものだけが使用されます。"
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "指定されたテキストから簡潔な問題・解答形式のフラッシュカードを生成します。"
+
+msgid "Genre"
+msgstr "ジャンル"
+
+msgid "Grammar"
+msgstr "文法"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "ハンドラー %1 はプロバイダー %2 では利用できません。"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "ハンドラーが見つかりません: %1。configuration.lua ファイルを確認してください。"
+
+msgid "Highlight & Note Analysis"
+msgstr "ハイライトとノートの分析"
+
+msgid "Highlight functionality not available"
+msgstr "ハイライト機能は利用できません"
+
+msgid "Highlighted text:"
+msgstr "ハイライトしたテキスト:"
+
+msgid "Historical Context"
+msgstr "歴史的背景"
+
+msgid "Historical and Cultural Context"
+msgstr "歴史的・文化的背景"
+
+msgid "Identify (AI)"
+msgstr "特定 (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "この本を特定"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"リアルタイムのウェブ検索結果で応答精度が向上します。\n"
+"注: トークン使用量が増え、追加のAPI費用がかかります。"
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "開いている本の冒頭テキストからタイトルと著者を推定し、カスタムメタデータとして保存します。"
+
+msgid "Integrated Summary"
+msgstr "統合サマリー"
+
+msgid "Invalid AI note entry."
+msgstr "無効なAIノートエントリです。"
+
+msgid "Invalid AI note filename."
+msgstr "AIノートのファイル名が無効です。"
+
+msgid "Justify"
+msgstr "両端揃え"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "辞書の回答は短く保ちます：各セクションにつき最大1～2文。"
+
+msgid "Key Points"
+msgstr "重要ポイント"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "重要なポイント"
+
+msgid "Large Streaming Window"
+msgstr "大きなストリーミングウィンドウ"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "%1時間前に最後に読んだ。"
+
+msgid "Latest version:"
+msgstr "最新バージョン:"
+
+msgid "Leave blank to use: %1"
+msgstr "空欄の場合は%1を使用します"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "これらのフィールドを空欄にすると、UI言語（%1）を使用します"
+
+msgid "Left to Right"
+msgstr "左から右"
+
+msgid "Locations"
+msgstr "場所"
+
+msgid "Look Up"
+msgstr "調べる"
+
+msgid "Main Themes"
+msgstr "主要テーマ"
+
+msgid "Markdown Engine"
+msgstr "Markdownエンジン"
+
+msgid "Meaning & Usage"
+msgstr "意味と用法"
+
+msgid "Metadata could not be saved."
+msgstr "メタデータを保存できませんでした。"
+
+msgid "Minimalist Mode"
+msgstr "ミニマリストモード"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Model Built-In"
+msgstr "モデル内蔵"
+
+msgid "Model reset: %1"
+msgstr "モデルをリセットしました: %1"
+
+msgid "Model: %1"
+msgstr "モデル: %1"
+
+msgid "Models"
+msgstr "モデル"
+
+msgid "Models: %1"
+msgstr "モデル: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "モデル: %1 (一致)"
+
+msgid "Multiple AI Notes"
+msgstr "複数のAIノート"
+
+msgid "Narrative element in focus:"
+msgstr "焦点となっている物語要素："
+
+msgid "New AI Note"
+msgstr "新規AIノート"
+
+msgid "New AI Note..."
+msgstr "新規AIノート..."
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "No AI Notes folder is set."
+msgstr "AIノートフォルダが設定されていません。"
+
+msgid "No AI notes yet"
+msgstr "AIノートはまだありません"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "アクティブなプロバイダーが設定されていません。設定で追加してください。"
+
+msgid "No base folder is available for AI Notes."
+msgstr "AIノートに使用できるベースフォルダがありません。"
+
+msgid "No book is open."
+msgstr "本が開かれていません。"
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "本が開かれていません。ファイルマネージャーで本を長押しし、「ブック情報 (AI)」を選択してください。"
+
+msgid "No cards remain. Close this preview."
+msgstr "残っているカードはありません。このプレビューを閉じてください。"
+
+msgid "No common parameters are available for handler %1."
+msgstr "ハンドラ %1 に利用可能な共通パラメータはありません。"
+
+msgid "No folder is available for the flashcard export."
+msgstr "フラッシュカードのエクスポート先となるフォルダがありません。"
+
+msgid "No highlight to annotate"
+msgstr "注釈を付けるハイライトがありません"
+
+msgid "No models available."
+msgstr "利用可能なモデルがありません。"
+
+msgid "No models matching \"%1\"."
+msgstr "\"%1\" に一致するモデルがありません。"
+
+msgid "No path is available for the default AI note."
+msgstr "デフォルトのAIノートに使用できるパスがありません。"
+
+msgid "No response received."
+msgstr "応答がありませんでした。"
+
+msgid "No text left to annotate"
+msgstr "注記するテキストが残っていません"
+
+msgid "No text selected"
+msgstr "テキストが選択されていません"
+
+msgid "No text to annotate"
+msgstr "注記するテキストがありません"
+
+msgid "No valid custom prompt found"
+msgstr "有効なカスタムプロンプトが見つかりません"
+
+msgid "No word to add"
+msgstr "追加する単語がありません"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Not found."
+msgstr "見つかりません。"
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTAアップデートOK。\n"
+" 再起動が必要です。"
+
+msgid "OTA Update"
+msgstr "OTAアップデート"
+
+msgid "OTA update canceled."
+msgstr "OTAアップデートはキャンセルされました。"
+
+msgid "OTA update failed: %1"
+msgstr "OTAアップデートに失敗しました: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTAアップデートに失敗しました: 入力 %1 が無効です。ブランチ、タグ、user/repo、または user/repo@branch を指定してください。"
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "このスイッチに従うのは、内蔵の「翻訳」アクション（\"Use AI Assistant for 'Translate'\"で置き換えられるもの）のみです。その結果は結果ウィンドウの代わりに、選択範囲の新しいハイライトのメモとして保存され、その上に小さなフローティングオーバーレイで表示されます。アシスタント独自の翻訳ボタンは常に結果ウィンドウを開きます。保存に失敗した場合は、通常どおり結果ウィンドウが開きます。"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "書籍コンテキストを有効にしたプロンプトでのみ使用されます（デフォルト：解説、歴史的背景、要約、重要ポイント、ELI5）。有効にすると、ハイライトされたページと隣接ページのテキストが背景情報としてAIに送信されます。テキストの選択が必要で、トークン使用量が増加します。"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Open conflict or mystery:"
+msgstr "未解決の対立または謎："
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI互換のChat Completions API"
+
+msgid "Other Settings"
+msgstr "その他の設定"
+
+msgid "Outstanding questions:"
+msgstr "未解決の疑問："
+
+msgid "Page"
+msgstr "ページ"
+
+msgid "Parts of Speech & Tenses"
+msgstr "品詞と時制"
+
+msgid "Pick one via Browse Models"
+msgstr "「モデルを参照」から選択してください"
+
+msgid "Platform"
+msgstr "プラットフォーム"
+
+msgid "Please enter a note before saving."
+msgstr "保存する前にメモを入力してください。"
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "あらすじをリクエストする前に、この本を開いて読書を開始してください。"
+
+msgid "Plot Summary"
+msgstr "あらすじ"
+
+msgid "Plugin is not configured."
+msgstr "プラグインが設定されていません。"
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "書籍コンテキストを有効にしたプロンプト（デフォルト：解説、歴史的背景、要約、重要ポイント、ELI5）の先頭に書籍のメタデータ（タイトル、著者、章を含む現在の読書位置）を付加します。プロンプトごとの動作は、設定ファイルの use_book_context で上書きできます。"
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI辞書のセクションのプリセットリスト。"
+
+msgid "Prevailing emotional state/tone:"
+msgstr "支配的な感情状態・トーン："
+
+msgid "Pronunciation"
+msgstr "発音"
+
+msgid "Protagonist's current objective:"
+msgstr "主人公の現在の目的："
+
+msgid "Protocol: %1"
+msgstr "プロトコル: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "プロバイダ %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "プロバイダ %1 未設定"
+
+msgid "Provider API"
+msgstr "プロバイダーAPI"
+
+msgid "Provider Name"
+msgstr "プロバイダー名"
+
+msgid "Provider data not initialized."
+msgstr "プロバイダーデータが初期化されていません。"
+
+msgid "Provider name is required."
+msgstr "プロバイダー名は必須です。"
+
+msgid "Provider not found."
+msgstr "プロバイダーが見つかりません。"
+
+msgid "Provider record must be a table."
+msgstr "プロバイダー設定はテーブルである必要があります。"
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "プロバイダー設定が見つかりません: %1。configuration.lua ファイルを確認してください。"
+
+msgid "Providers and Models"
+msgstr "プロバイダーとモデル"
+
+msgid "Publication Date"
+msgstr "出版日"
+
+msgid "Publisher"
+msgstr "出版社"
+
+msgid "Purge"
+msgstr "消去"
+
+msgid "Purge Settings"
+msgstr "設定を消去"
+
+msgid "Question"
+msgstr "質問"
+
+msgid "Quick Note"
+msgstr "クイックノート"
+
+msgid "Quick note saved successfully"
+msgstr "クイックノートを保存しました。"
+
+msgid "Re-immersion"
+msgstr "再没入"
+
+msgid "Reader settings are not available."
+msgstr "リーダー設定は利用できません。"
+
+msgid "Reading progress"
+msgstr "読書の進捗"
+
+msgid "Reasoning Option"
+msgstr "推論オプション"
+
+msgid "Reasoning Options - %1"
+msgstr "推論オプション - %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "あらすじ"
+
+msgid "Recap (AI)"
+msgstr "あらすじ (AI)"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Remove Card %1?"
+msgstr "カード %1 を削除しますか?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "ハイライトメニューから [%s] を削除しますか？"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "<b>[%1 (AI)]</b> を削除しました"
+
+msgid "Request Cancelled by user."
+msgstr "ユーザーによってリクエストがキャンセルされました。"
+
+msgid "Request cancelled by user."
+msgstr "ユーザーによってリクエストがキャンセルされました。"
+
+msgid "Request failed: %1"
+msgstr "リクエストに失敗しました: %1"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Reset Assistant Settings"
+msgstr "アシスタント設定をリセット"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"assistant.koplugin の設定をすべてリセットしますか？\n"
+"\n"
+"プラグインを工場出荷時の既定値に戻します。設定 UI で追加したプロバイダー、API キー、検索ツールの認証情報は削除されます。\n"
+"configuration.lua ファイルは保持されます。"
+
+msgid "Response Font: %1"
+msgstr "応答フォント: %1"
+
+msgid "Response Settings"
+msgstr "応答設定"
+
+msgid "Response Text Font Size"
+msgstr "応答テキストのフォントサイズ"
+
+msgid "Right to Left"
+msgstr "右から左"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "役割と機能"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"短い選択範囲は翻訳機能ではなくAI辞書に送られます。\n"
+"\n"
+"- 短いと見なされる範囲：最大5語。単語の区切りがないCJKテキストでは\n"
+"  最大8文字。\n"
+"- 短い選択範囲はAI辞書を開き、長い選択範囲は通常どおり\n"
+"  翻訳されます。"
+
+msgid "Runtime"
+msgstr "ランタイム"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save conversation to"
+msgstr "会話の保存先"
+
+msgid "Saved as Annotation"
+msgstr "注釈として保存しました"
+
+msgid "Saved to: %1"
+msgstr "保存先: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "会話をAIノートに保存します"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "単語を単語帳に保存します"
+
+msgid "Scroll"
+msgstr "スクロール"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Search Models"
+msgstr "モデルを検索"
+
+msgid "Search keywords are empty."
+msgstr "検索キーワードが空です。"
+
+msgid "Search tool data not initialized."
+msgstr "検索ツールのデータが初期化されていません。"
+
+msgid "Search tool not found."
+msgstr "検索ツールが見つかりません。"
+
+msgid "Search tool record must be a table."
+msgstr "検索ツールのレコードはテーブルである必要があります。"
+
+msgid "Searching with %1 ... [%2]"
+msgstr "%1 で検索中 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "AIノートを選択"
+
+msgid "Select a model:"
+msgstr "モデルを選択:"
+
+msgid "Set"
+msgstr "設定"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"本のメタデータを設定しますか？\n"
+"タイトル: %1\n"
+"著者: %2"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Show Follow-up Questions"
+msgstr "フォローアップ質問を表示"
+
+msgid "Show Highlighted Text at Top"
+msgstr "ハイライトしたテキストを上部に表示"
+
+msgid "Show Reasoning"
+msgstr "推論を表示"
+
+msgid "Show Reasoning Text"
+msgstr "推論テキストを表示"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "AI応答に含まれる場合、深く考えた過程（推論）を表示します。"
+
+msgid "Show follow up questions related to the response content."
+msgstr "応答内容に関連するフォローアップ質問を表示します。"
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "回答のみを表示します。ユーザー／アシスタントの見出し、最初のボタン行、推論、追加の質問は表示されません。「閉じる」の隣に、回答自体に対する操作（注釈、ボキャブラリービルダー）だけを残します。有効な間は「推論テキスト」と「追加の質問」をオフにします。"
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "プロンプトが参照したテキストを、そのターンの上部に質問の上に独立したブロックとして表示します。これにより、原文と回答を比較できます。質問バブル内ではこのテキストが繰り返されなくなります。"
+
+msgid "Similar Books Recommendations"
+msgstr "類似書籍のおすすめ"
+
+msgid "Simplify"
+msgstr "簡略化"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "「翻訳」のスマート辞書検索"
+
+msgid "Standard - standard definitions"
+msgstr "標準 - 標準的な定義"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stopped Reason: "
+msgstr "停止理由: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "ストリームテキストの自動スクロール"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "コンテンツもツール呼び出しもないままストリームが終了しました。"
+
+msgid "Stream failed with no error message."
+msgstr "エラーメッセージなしでストリームが失敗しました。"
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "構造と節"
+
+msgid "Summarize"
+msgstr "要約"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "ハイライトとノートを使った要約"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "ハイライトとメモを使った書籍の要約。"
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "書籍の要約、著者略歴、歴史的背景、説明付きの類似書籍のおすすめリスト。"
+
+msgid "Switch"
+msgstr "切り替え"
+
+msgid "Synonyms"
+msgstr "類義語"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "TL;DR"
+
+msgid "Take Quick Notes"
+msgstr "クイックノートを取る"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "クイックノートを作成すると、AIノートに保存されます。"
+
+msgid "Tap a card to edit or remove it."
+msgstr "カードをタップすると編集または削除できます。"
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "用語X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "用語と概念"
+
+msgid "Test"
+msgstr "テスト"
+
+msgid "Text Appearance"
+msgstr "テキストの外観"
+
+msgid "Text Direction: %1"
+msgstr "テキストの方向: %1"
+
+msgid "Text Size: %1"
+msgstr "テキストサイズ: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "テキストをクリップボードにコピーしました"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AIの応答に無効なフラッシュカードJSONが含まれていました。"
+
+msgid "The AI response contained too many flashcards."
+msgstr "AIの応答に含まれるフラッシュカードが多すぎます。"
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AIの応答にフラッシュカードが含まれていませんでした。"
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AIの応答に有効なフラッシュカードデータが含まれていませんでした。"
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "内蔵の「翻訳」は結果を注釈として保存し、小さなオーバーレイで表示します。"
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "%1 のハンドラーが見つかりませんでした。api_handlers ディレクトリにハンドラーが存在することを確認してください。"
+
+msgid "The model could not identify this book."
+msgstr "モデルはこの本を特定できませんでした。"
+
+msgid "Thinking ..."
+msgstr "思考中..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "この書籍の本文はファイルマネージャーから読み取れません。書籍を開いて「この書籍を識別」を使用してください。"
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "このボタンは、選択したテキストを含むクイックノートを作成します。"
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"このファイルは%2です:\n"
+"\n"
+"%1\n"
+"\n"
+"本当に開きますか?\n"
+"\n"
+"大きなファイルを開くには時間がかかることがあります。"
+
+msgid "This is a custom prompt"
+msgstr "これはカスタムプロンプトです"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "このプロンプトは、ハイライトされたテキスト（単語またはフレーズ）に対して、書籍を理解した辞書として機能します。"
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "このプロンプトは、選択したテキストの文法を分析し、その構造と文法上の誤りについて詳しく説明します。"
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "このプロンプトは、選択したテキストの語彙を分析し、難しい単語を特定して、定義、類義語、使用例を提供します。"
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "このプロンプトは、選択した語句を周囲のテキスト内で分析し、文字通りの意味と文脈上の重要性の両方を捉えたニュアンスのある説明を提供することで、文学作品の語句に対する文脈を考慮した定義を生成するための構造化されたシステムを作成します。"
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "このプロンプトは、選択したテキストを5歳児に説明するように、複雑な概念をわかりやすい言葉に単純化して説明します。"
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "このプロンプトは、選択したテキストを詳しく説明し、明確さと理解を確保します。"
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "このプロンプトは、選択したテキストから重要ポイントを抽出して一覧表示し、明確で整理された形にします。"
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "このプロンプトは、選択したテキストに基づいて、事実の正確さと中立性を確保した包括的なWikipediaスタイルの記事を生成します。"
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "このプロンプトは、選択したテキストの詳細な歴史的背景を提供し、その重要性と背景を説明します。"
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "このプロンプトは、選択したテキストをわかりやすく簡略化します。"
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "このプロンプトは、選択したテキストを要約し、要点と重要な詳細をまとめます。"
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "このプロンプトは、選択したテキストを別の言語に翻訳します。"
+
+msgid "Timeline"
+msgstr "タイムライン"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "ヒント: フォーク(メインブランチ)の場合は user/repo を、特定のブランチまたはタグの場合は user/repo@branch を入力してください。"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "タイトルまたは著者のメタデータが欠落しているか不完全なため、AIの結果は信頼できない可能性があります。先に「特定 (AI)」で設定してください。"
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroid でインポートするには、次の場所にある TSV ファイルを選択してください:\n"
+"%1\n"
+"\n"
+"区切り文字をタブに設定し、ノートタイプとして「Basic」を選択し、フィールド1を「Front」、フィールド2を「Back」に割り当ててから、デッキを選んでインポートします。このファイルにはヘッダー行がなく、各行が1枚のカードです。"
+
+msgid "To-Do / Action Items"
+msgstr "やること / アクション項目"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "ツール呼び出しのラウンドが多すぎるため、中止します。"
+
+msgid "Tool call did not include id."
+msgstr "ツール呼び出しにIDが含まれていません。"
+
+msgid "Tool call did not include search keywords."
+msgstr "ツール呼び出しに検索キーワードが含まれていません。"
+
+msgid "Translate"
+msgstr "翻訳"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "翻訳 (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "AI で書籍の説明を翻訳します。"
+
+msgid "Translation"
+msgstr "翻訳"
+
+msgid "Type your question here"
+msgstr "ここに質問を入力してください"
+
+msgid "Type your question here..."
+msgstr "ここに質問を入力してください..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "著者不明"
+
+msgid "Unknown Title"
+msgstr "タイトル不明"
+
+msgid "Unknown error"
+msgstr "不明なエラー"
+
+msgid "Unknown search tool: %1"
+msgstr "不明な検索ツール: %1"
+
+msgid "Unsupported API protocol."
+msgstr "サポートされていないAPIプロトコルです。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"使い方のヒント\n"
+"\n"
+"選択:\n"
+"本の中でテキスト（または単語）をハイライトし、表示されたメニューの[AIアシスタント]を押します。\n"
+"\n"
+"長押し:\n"
+"- プロンプトボタン上: ハイライトメニューに追加します。\n"
+"- ハイライトメニューのボタン上: 削除します。\n"
+"- 閉じるボタン上: 1ステップで本に戻ります。\n"
+"\n"
+"超長押し（3秒以上）:\n"
+"本の中の単語上で、（辞書の代わりに）ハイライトメニューを表示します。\n"
+"\n"
+"マルチスワイプ（例: %1、%2、%3）:\n"
+"結果ダイアログ上で閉じます（閉じるボタンが遠いため）。\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "「翻訳」にAIアシスタントを使用"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "X-Rayとあらすじに本文を使用"
+
+msgid "Use web search"
+msgstr "Web検索を使用"
+
+msgid "User:"
+msgstr "ユーザー:"
+
+msgid "Version Info"
+msgstr "バージョン情報"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Vocabulary"
+msgstr "語彙"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "ボキャブラリービルダー"
+
+msgid "Waiting for the model ..."
+msgstr "モデルを待機中..."
+
+msgid "Web Search"
+msgstr "Web検索"
+
+msgid "Web Search %1 %2"
+msgstr "Web検索 %1 %2"
+
+msgid "WebSearch API"
+msgstr "Web検索API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "それは何か"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "有効にすると、あらすじとX-Ray機能は、現在の読書位置までの本文をコンテキストとして自動的に含めます。これは本全体を対象とする機能にのみ影響し、ハイライトメニューのプロンプトには影響しません。また、トークン使用量が大幅に増加します。"
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "物語が中断した場所："
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "語形と見出し語"
+
+msgid "Word Origin"
+msgstr "語源"
+
+msgid "Write a question"
+msgstr "質問を入力"
+
+msgid "Write an answer"
+msgstr "回答を入力"
+
+msgid "Write quick notes here"
+msgstr "ここにクイックノートを入力してください"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "この書籍は読み始めたばかりです(読了率3%未満)。まずは本文を読み進めることをおすすめします。それでも AI Recap を生成しますか?"
+
+msgid "Your API key"
+msgstr "あなたのAPIキー"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "設定ファイルに定義された独自のプロンプト"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "archive は有効な assistant.koplugin パッケージではありません"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "ブランチ、タグ、user/repo、または user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: モデルプロバイダーが無効です。"
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "例: google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: 返されたデータの解析に失敗しました"
+
+msgid "invalid repository or branch/tag"
+msgstr "リポジトリまたはブランチ/タグが無効です"

@@ -1,0 +1,1750 @@
+# Estonian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - lk. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" kokkuvõte raamatust, mis on jaotatud osadeks nagu tegelased, asukohad, teemad, terminid ja mõisted, ajatelg ning uuesti sisseelamine."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Järgmised teemad võivad sulle huvi pakkuda:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - vali toiming"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 käsitleja ei toeta ühenduse testimist"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Tõlgi' annotatsioonina"
+
+msgid "(No response)"
+msgstr "(Vastus puudub)"
+
+msgid "(empty response body)"
+msgstr "(tühi vastuse keha)"
+
+msgid "(none)"
+msgstr "(puudub)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Kas lisada see nupp esiletõstmise menüüsse?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>AI-märkmete fail:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API on hõivatud</b>\n"
+"Katsed %1/%2 ... Uus katse (%d sek pärast)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>API viga</b>\n"
+"%1\n"
+"\n"
+"<b>Pakkuja:</b> %2\n"
+"<b>Mudel:</b> %3\n"
+"\n"
+"Proovige seadete dialoogis teist pakkujat."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API tagastas vea</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API ei tagastanud kasutatavat vastust</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Analüüsin raamatu konteksti Term X-Ray jaoks...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Esita küsimus selle raamatu kohta:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Logide vaikimisi kaustale ei pääse ligi: %1</b>\n"
+"Kasutatakse algset asukohta."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Üksikasjad:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Allalaadimine ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Haru/tag: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Viga:</b> Kaarte ei saadud"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Viga:</b> Vastust ei saadud"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Laen mudeleid...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Installimine: %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Mudeli vastus:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Ühtegi teenusepakkujat pole veel seadistatud.</b>\n"
+"Palun lisage teenusepakkuja seadetes või configuration.lua failis."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Parameetrid</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Arutluskäik (lõplikku vastust pole)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Arutlemine:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Päring</b> – POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Vastus</b> – HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Ühenduse testimine...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Tundmatu funktsiooni tüüp:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Saadaval on %1 plugini uus versioon (%2). Palun värskenda!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Väga lühike, spoilerivaba kokkuvõte raamatust kuni praeguse lugemise edenemiseni."
+
+msgid "AI Assistant"
+msgstr "AI-assistent"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI-assistent: uuenduste kontrollimine ebaõnnestus: %1"
+
+msgid "AI Dictionary"
+msgstr "AI-sõnaraamat"
+
+msgid "AI Language: "
+msgstr "AI keel: "
+
+msgid "AI Note Name"
+msgstr "AI-märkme nimi"
+
+msgid "AI Notes"
+msgstr "AI-märkmed"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI-märkmed (AI vestluse logi)"
+
+msgid "AI Notes Folder"
+msgstr "AI-märkmete kaust"
+
+msgid "AI Notes Folder: %1"
+msgstr "AI-märkmete kaust: %1"
+
+msgid "AI Notes Settings"
+msgstr "AI-märkmete seaded"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"AI-märkmete kausta asukoht:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI-märkmed on sinu vestluse logi: AI vastused ja kiirmärkmed lisatakse sinna. Saad luua mitu AI-märget, et oma logisid korrastada."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "AI-märkmete asukoht ei ole kaust: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "AI-märkmete salvestamine ebaõnnestus. Jätkan..."
+
+msgid "AI Notes: %1"
+msgstr "AI-märkmed: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI kokkuvõte lubatakse järgmisel korral, kui avatakse kaua mitteloetud raamat."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI kokkuvõtted"
+
+msgid "AI Response Language"
+msgstr "AI vastuse keel"
+
+msgid "AI Response Language Setting"
+msgstr "AI vastuse keele seadistus"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI mõiste X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Vikipeedia"
+
+msgid "AI X-Ray"
+msgstr "AI X-Ray"
+
+msgid "AI is responding"
+msgstr "AI vastab"
+
+msgid "AI note name cannot be empty."
+msgstr "AI-märkme nimi ei tohi olla tühi."
+
+msgid "AI note name cannot contain '..'."
+msgstr "AI-märkme nimi ei tohi sisaldada '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "AI-märkme nimi ei tohi sisaldada tee eraldajaid."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "AI-märkme nimi ei tohi lõppeda tühiku ega punktiga."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "AI-märkme nimi sisaldab märke, mida failisüsteem ei toeta."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "AI märkuse nimi on failisüsteemi poolt reserveeritud."
+
+msgid "AI note name must be text."
+msgstr "AI märkuse nimi peab olema tekst."
+
+msgid "AI note path is not a file: %1"
+msgstr "AI märkuse tee ei ole fail: %1"
+
+msgid "AI note path is unavailable."
+msgstr "AI märkuse tee ei ole saadaval."
+
+msgid "API Key"
+msgstr "API-võti"
+
+msgid "API error: %1"
+msgstr "API viga: %1"
+
+msgid "API key is required for %1."
+msgstr "API-võti on vajalik %1 jaoks."
+
+msgid "API key is required."
+msgstr "API-võti on kohustuslik."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API-võti ei tohi %1 puhul sisaldada tühikuid ega reavahetusi."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API-võti ei tohi sisaldada tühikuid ega reavahetusi."
+
+msgid "About the Author"
+msgstr "Autorist"
+
+msgid "Actionable Takeaways"
+msgstr "Rakendatavad järeldused"
+
+msgid "Active: %1"
+msgstr "Aktiivne: %1"
+
+msgid "Add"
+msgstr "Lisa"
+
+msgid "Add %1"
+msgstr "Lisa %1"
+
+msgid "Add %1 Provider"
+msgstr "Lisa %1 teenusepakkuja"
+
+msgid "Add Book Metadata as Context"
+msgstr "Lisa raamatu metaandmed kontekstina"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Lisa lähedaloleva lehe tekst kontekstina"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Lisa teenusepakkujad peamenüüst:\n"
+"%1 -> AI Assistant -> Seaded -> API-pakkuja"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Lisatud <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Lisatud sõnavara koostajasse"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Lisab iga sõnaraamatust otsitud sõna Vocabulary Builderisse niipea, kui tulemus ilmub."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Sinu esiletõstete, märkmete ja AI märkuste sisu analüüs raamatust."
+
+msgid "Annotate"
+msgstr "Annoteeri"
+
+msgid "Annotation added successfully"
+msgstr "Märkus on edukalt lisatud"
+
+msgid "Answer"
+msgstr "Vastus"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Kas oled kindel, et soovid assistendi plugina seaded kustutada?\n"
+"See lähtestab assistendi plugina esmase paigaldamise järgsesse olekusse.\n"
+"\n"
+"configuration.lua jääb puutumata, kustutatakse ainult seaded."
+
+msgid "Ask"
+msgstr "Küsi"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Küsi veel üks küsimus"
+
+msgid "Ask a Question"
+msgstr "Esita küsimus"
+
+msgid "Ask a general question"
+msgstr "Küsi üldist küsimust"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Küsi küsimus esiletõstetud teksti kohta"
+
+msgid "Ask anything about this book..."
+msgstr "Küsi selle raamatu kohta ükskõik mida..."
+
+msgid "Ask anything..."
+msgstr "Küsi ükskõik mida..."
+
+msgid "Ask the AI a question"
+msgstr "Esita AI-le küsimus"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Palu tehisintellektil tuvastada avatud raamatu pealkiri ja autor selle algteksti põhjal."
+
+msgid "Assistant settings are not available."
+msgstr "Assistendi sätted pole saadaval."
+
+msgid "Attach Prior Text"
+msgstr "Manusta eelnev tekst"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Lisab vastuse raamatu märkusena praegusele esiletõstule ja sulgeb seejärel selle akna"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Auto"
+msgstr "Automaatne"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Lisa sõna automaatselt Vocabulary Builderisse"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Automaatne kokkuvõte kaua mitteloetud raamatute avamisel"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Vestluste automaatne salvestamine AI märkustesse"
+
+msgid "Base URL"
+msgstr "Baas-URL"
+
+msgid "Base URL is required for %1."
+msgstr "Baas-URL on vajalik %1 jaoks."
+
+msgid "Base URL is required."
+msgstr "Baas-URL on kohustuslik."
+
+msgid "Base URL must not contain spaces."
+msgstr "Baas-URL ei tohi sisaldada tühikuid."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Baas-URL peab algama http:// või https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Baas-URL, nt https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Raamatu analüüs"
+
+msgid "Book Info (AI)"
+msgstr "Raamatu info (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Raamatu teave"
+
+msgid "Book Insights"
+msgstr "Raamatu ülevaated"
+
+msgid "Book Summary & Recs"
+msgstr "Raamatu kokkuvõte ja soovitused"
+
+msgid "Book metadata updated."
+msgstr "Raamatu metaandmed on uuendatud."
+
+msgid "Both Question and Answer are required."
+msgstr "Nii küsimus kui ka vastus on kohustuslikud."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Haru/silt \"%1\" ei leitud."
+
+msgid "Browse Models"
+msgstr "Sirvi mudeleid"
+
+msgid "Browse available models from the current provider"
+msgstr "Sirvi praeguse teenusepakkuja saadaolevaid mudeleid"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Sisseehitatud otsing kasutab teenusepakkuja natiivset otsingutööriista:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Tühista"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Kaart %1\n"
+"Küsimus: %2\n"
+"Vastus: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Tegelased"
+
+msgid "Checking for updates..."
+msgstr "Värskenduste kontrollimine..."
+
+msgid "Choose Definition Sections"
+msgstr "Vali määratluse jaotised"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Vali, millisesse AI märkusesse sinu märkmed salvestatakse."
+
+msgid "Clear"
+msgstr "Tühjenda"
+
+msgid "Close"
+msgstr "Sule"
+
+msgid "Composing answer ..."
+msgstr "Vastuse koostamine ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Lühike – vasta lühikeste lausetega"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Konfiguratsiooni ei leitud. Palun seadistage esmalt configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Seadista AI LLM-i vastuste keel. Vaikimisi on KOReaderi liidese keel."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Seadistatud AI märkuste kaust ei ole kättesaadav: %1"
+
+msgid "Connection test successful."
+msgstr "Ühenduse test õnnestus."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Konteksti piirangud"
+
+msgid "Context Settings"
+msgstr "Konteksti seaded"
+
+msgid "Contextual Connections"
+msgstr "Kontekstuaalsed seosed"
+
+msgid "Contextual Notes"
+msgstr "Kontekstuaalsed märkused"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Kontekstuaalsed märkused / mõtisklused"
+
+msgid "Continue"
+msgstr "Jätka"
+
+msgid "Contradictions / Open Questions"
+msgstr "Vastuolud / lahtised küsimused"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Vestlus on salvestatud AI märkustesse"
+
+msgid "Copied to clipboard."
+msgstr "Lõikelauale kopeeritud."
+
+msgid "Copy"
+msgstr "Kopeeri"
+
+msgid "Copy to Clipboard"
+msgstr "Kopeeri lõikelauale"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Põhiargumendid"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Põhiidee"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Kaartide eksportimiseks ei õnnestunud valida unikaalset failinime."
+
+msgid "Could not close AI note file."
+msgstr "AI märkuse faili ei õnnestunud sulgeda."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "AI märkuste kausta ei õnnestunud luua: %1"
+
+msgid "Could not create AI note."
+msgstr "AI märkust ei õnnestunud luua."
+
+msgid "Could not create AI note: %1"
+msgstr "AI märkust ei õnnestunud luua: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "TSV-faili ei õnnestunud luua: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Sellest raamatust ei õnnestunud teksti eraldada."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "TSV-faili kirjutamist ei õnnestunud lõpetada: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "AI märkuste kausta ei õnnestunud loetleda: %1"
+
+msgid "Could not open AI note file."
+msgstr "AI märkuse faili ei õnnestunud avada."
+
+msgid "Could not parse the identification result."
+msgstr "Tuvastamise tulemust ei õnnestunud töödelda."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Valitud AI märkusesse ei õnnestunud salvestada.\n"
+"Salvestatud: %1"
+
+msgid "Could not select AI note."
+msgstr "AI märkust ei õnnestunud valida."
+
+msgid "Could not write AI note file."
+msgstr "AI märkuse faili ei õnnestunud kirjutada."
+
+msgid "Create"
+msgstr "Loo"
+
+msgid "Create an AI note."
+msgstr "Loo AI märkus."
+
+msgid "Cultural Significance"
+msgstr "Kultuuriline tähtsus"
+
+msgid "Current Chapter Only"
+msgstr "Ainult praegune peatükk"
+
+msgid "Current version:"
+msgstr "Praegune versioon:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Custom Prompt"
+msgstr "Kohandatud prompt"
+
+msgid "Custom Prompts"
+msgstr "Kohandatud päringud"
+
+msgid "Default"
+msgstr "Vaikimisi"
+
+msgid "Delete"
+msgstr "Kustuta"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Kustuta fail?\n"
+"%1\n"
+"Seda toimingut ei saa tagasi võtta."
+
+msgid "Delete provider %1?"
+msgstr "Kustuta teenusepakkuja %1?"
+
+msgid "Description: %1"
+msgstr "Kirjeldus: %1"
+
+msgid "Development branch:"
+msgstr "Arendusharu:"
+
+msgid "Device"
+msgstr "Seade"
+
+msgid "Dictionary"
+msgstr "Sõnaraamat"
+
+msgid "Dictionary Language"
+msgstr "Sõnaraamatu keel"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Sõnaraamatu hüpikakna nupud"
+
+msgid "Dictionary Settings"
+msgstr "Sõnaraamatu seaded"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Sõnaraamat või tõlge?\n"
+"\n"
+"See valik sarnaneb sõnale või lühikesele fraasile.\n"
+"\n"
+"Saad seda hiljem muuta: Seaded > Muud seaded > Nutikas sõnaraamatuotsing valiku „Tõlgi“ jaoks."
+
+msgid "Display name"
+msgstr "Kuvatav nimi"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Kas soovid AI kokkuvõtet?\n"
+"Raamatu %1 (autor %2) kohta.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Muuda"
+
+msgid "Edit %1"
+msgstr "Muuda %1"
+
+msgid "Edit Card %1"
+msgstr "Muuda kaarti %1"
+
+msgid "Empty Error"
+msgstr "Tühi viga"
+
+msgid "Enable Stream Response"
+msgstr "Luba voogedastusega vastus"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Täienda oma KOReaderi kogemust AI abil"
+
+msgid "Enter Model ID"
+msgstr "Sisesta mudeli ID"
+
+msgid "Enter a question before proceeding."
+msgstr "Enne jätkamist sisesta küsimus."
+
+msgid "Enter a question to ask the AI."
+msgstr "Sisesta küsimus, mida AI-lt küsida."
+
+msgid "Enter a word to look up..."
+msgstr "Sisesta otsitav sõna..."
+
+msgid "Enter text to search for"
+msgstr "Sisesta otsitav tekst"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Ajastu ja taust"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Vigade parandus (kui asjakohane)"
+
+msgid "Error Message"
+msgstr "Veateade"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Olulised faktid ja järeldused"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Areng ja seosed"
+
+msgid "Example"
+msgstr "Näide"
+
+msgid "Explain"
+msgstr "Selgita"
+
+msgid "Export to AnkiDroid"
+msgstr "Ekspordi AnkiDroidi"
+
+msgid "Failed to fetch models"
+msgstr "Mudelite laadimine ebaõnnestus"
+
+msgid "Failed to save provider."
+msgstr "Teenusepakkuja salvestamine ebaõnnestus."
+
+msgid "Failed to save search tool."
+msgstr "Otsingutööriista salvestamine ebaõnnestus."
+
+msgid "Failed to start subprocess for request"
+msgstr "Päringu alamprotsessi käivitamine ebaõnnestus"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Faili pole olemas.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Filter: \"%1\""
+
+msgid "Find"
+msgstr "Otsi"
+
+msgid "Find first"
+msgstr "Otsi esimene"
+
+msgid "Find next"
+msgstr "Otsi järgmine"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "Kaardil %1 puudub küsimus või vastus."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Kaart %1 ei ole korrektne küsimus-vastus-kaart."
+
+msgid "Flashcards"
+msgstr "Kaardid"
+
+msgid "Flashcards exported to %1"
+msgstr "Kaardid eksporditud asukohta %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "Üksikasjadeks külasta GitHubi viki-lehte 'Configuration'."
+
+msgid "Full - full definitions"
+msgstr "Täielik – täielikud määratlused"
+
+msgid "Fun Analogy"
+msgstr "Lõbus analoogia"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Üldine vestlus"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Üldiselt <b>MITTE</b> valida rohkem kui üks - valige parameeter, mis sobib teie mudeli ja platvormiga. Vale parameeter võib põhjustada API-vigu. \n"
+"\n"
+"Valitud väärtus alistab konfiguratsiooni additional_parameters. Kui valitud valikutel on sama võti, kasutatakse ainult loendi viimast."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Loo antud tekstist ülevaatlikud küsimus-vastus-kaardid."
+
+msgid "Genre"
+msgstr "Žanr"
+
+msgid "Grammar"
+msgstr "Grammatika"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Töötleja %1 ei ole pakkuja %2 jaoks saadaval."
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Töötlejat ei leitud: %1. Palun kontrollige oma configuration.lua faili."
+
+msgid "Highlight & Note Analysis"
+msgstr "Esiletõstmiste ja märkmete analüüs"
+
+msgid "Highlight functionality not available"
+msgstr "Esiletõstmise funktsioon pole saadaval"
+
+msgid "Highlighted text:"
+msgstr "Esiletõstetud tekst:"
+
+msgid "Historical Context"
+msgstr "Ajalooline kontekst"
+
+msgid "Historical and Cultural Context"
+msgstr "Ajalooline ja kultuuriline kontekst"
+
+msgid "Identify (AI)"
+msgstr "Tuvasta (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Tuvasta see raamat"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Parandab vastuste täpsust reaalajas veebitulemustega. \n"
+"Märkus: suurem tokenite kasutus ja täiendavad API-tasud."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Tuleta avatud raamatu pealkiri ja autor selle algteksti põhjal ning salvesta need kohandatud metaandmetena."
+
+msgid "Integrated Summary"
+msgstr "Integreeritud kokkuvõte"
+
+msgid "Invalid AI note entry."
+msgstr "Vigane AI märkuse kirje."
+
+msgid "Invalid AI note filename."
+msgstr "Vigane AI-märkme failinimi."
+
+msgid "Justify"
+msgstr "Rööpjoonda"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Hoia sõnaraamatu vastused lühikesed: kõige rohkem üks või kaks lauset jaotise kohta."
+
+msgid "Key Points"
+msgstr "Põhipunktid"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Peamised järeldused"
+
+msgid "Large Streaming Window"
+msgstr "Suur voogedastuse aken"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Viimati loetud tund aega tagasi."
+msgstr[1] "Viimati loetud %1 tundi tagasi."
+
+msgid "Latest version:"
+msgstr "Uusim versioon:"
+
+msgid "Leave blank to use: %1"
+msgstr "Jäta tühjaks, et kasutada: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Jäta need väljad tühjaks, et kasutada kasutajaliidese keelt: %1"
+
+msgid "Left to Right"
+msgstr "Vasakult paremale"
+
+msgid "Locations"
+msgstr "Asukohad"
+
+msgid "Look Up"
+msgstr "Otsi üles"
+
+msgid "Main Themes"
+msgstr "Peamised teemad"
+
+msgid "Markdown Engine"
+msgstr "Markdowni mootor"
+
+msgid "Meaning & Usage"
+msgstr "Tähendus ja kasutus"
+
+msgid "Metadata could not be saved."
+msgstr "Metaandmeid ei õnnestunud salvestada."
+
+msgid "Minimalist Mode"
+msgstr "Minimalistlik režiim"
+
+msgid "Model"
+msgstr "Mudel"
+
+msgid "Model Built-In"
+msgstr "Mudeli sisseehitatud"
+
+msgid "Model reset: %1"
+msgstr "Mudel lähtestatud: %1"
+
+msgid "Model: %1"
+msgstr "Mudel: %1"
+
+msgid "Models"
+msgstr "Mudelid"
+
+msgid "Models: %1"
+msgstr "Mudelid: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Mudelid: %1 (vastavad)"
+
+msgid "Multiple AI Notes"
+msgstr "Mitu AI-märget"
+
+msgid "Narrative element in focus:"
+msgstr "Fookuses olev narratiivne element:"
+
+msgid "New AI Note"
+msgstr "Uus AI-märge"
+
+msgid "New AI Note..."
+msgstr "Uus AI-märge..."
+
+msgid "No"
+msgstr "Ei"
+
+msgid "No AI Notes folder is set."
+msgstr "AI-märkmete kausta pole määratud."
+
+msgid "No AI notes yet"
+msgstr "AI-märkmeid veel pole"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Aktiivset teenusepakkujat pole konfigureeritud. Palun lisa see seadetes."
+
+msgid "No base folder is available for AI Notes."
+msgstr "AI-märkmete jaoks pole baaskausta saadaval."
+
+msgid "No book is open."
+msgstr "Ühtegi raamatut pole avatud."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Ühtegi raamatut pole avatud. Vajuta failihalduris raamatule pikalt ja vali Raamatu info (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Ühtegi kaarti ei jäänud alles. Sulge see eelvaade."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Töötleja %1 jaoks pole ühiseid parameetreid saadaval."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Kaartide eksportimiseks pole ühtegi kausta saadaval."
+
+msgid "No highlight to annotate"
+msgstr "Märkimiseks pole esiletõstetud teksti"
+
+msgid "No models available."
+msgstr "Mudeleid pole saadaval."
+
+msgid "No models matching \"%1\"."
+msgstr "Ühtegi mudelit, mis vastaks \"%1\", ei leitud."
+
+msgid "No path is available for the default AI note."
+msgstr "Vaikimisi AI-märkme jaoks pole teed saadaval."
+
+msgid "No response received."
+msgstr "Vastust ei saadud."
+
+msgid "No text left to annotate"
+msgstr "Pole enam teksti, mida annoteerida"
+
+msgid "No text selected"
+msgstr "Teksti pole valitud"
+
+msgid "No text to annotate"
+msgstr "Pole teksti, mida annoteerida"
+
+msgid "No valid custom prompt found"
+msgstr "Kehtivat kohandatud päringut ei leitud."
+
+msgid "No word to add"
+msgstr "Pole sõna, mida lisada"
+
+msgid "None"
+msgstr "Puudub"
+
+msgid "Not found."
+msgstr "Ei leitud."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA-VÄRSKENDUS ÕNNESTUS.\n"
+" Taaskäivitus on vajalik."
+
+msgid "OTA Update"
+msgstr "OTA-värskendus"
+
+msgid "OTA update canceled."
+msgstr "OTA-värskendus tühistati."
+
+msgid "OTA update failed: %1"
+msgstr "OTA-värskendus ebaõnnestus: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "OTA-värskendus ebaõnnestus: vigane sisend %1. Kasuta haru, silti, user/repo või user/repo@branch."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Seda lülitit järgib ainult sisseehitatud toiming 'Tõlgi' (see, mille asendab valik \"Kasuta 'Tõlgi' jaoks tehisintellekti assistenti\"): selle tulemus salvestatakse valiku uue esiletõstu märkusena ja kuvatakse tulemuse akna asemel selle kohal väikeses hõljuvas ülekatteaknas. Assistendi enda tõlkenupud avavad alati tulemuse akna. Salvestamise ebaõnnestumisel avaneb tavapäraselt tulemuse aken."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Kasutavad ainult need promptid, mis kasutavad raamatu konteksti (vaikimisi: Selgita, Ajalooline kontekst, Kokkuvõte, Põhipunktid ja ELI5). Kui see on lubatud, saadetakse esiletõstetud lehekülje ja külgnevate lehekülgede tekst AI-le taustateabena. Nõuab teksti valimist ja suurendab tokenite kasutust."
+
+msgid "Open"
+msgstr "Ava"
+
+msgid "Open conflict or mystery:"
+msgstr "Avatud konflikt või mõistatus:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-ühilduv Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Muud seaded"
+
+msgid "Outstanding questions:"
+msgstr "Lahtised küsimused:"
+
+msgid "Page"
+msgstr "Lehekülg"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Sõnaliigid ja ajavormid"
+
+msgid "Pick one via Browse Models"
+msgstr "Vali üks, kasutades 'Sirvi mudeleid'"
+
+msgid "Platform"
+msgstr "Platvorm"
+
+msgid "Please enter a note before saving."
+msgstr "Palun sisesta enne salvestamist märge."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Palun ava see raamat ja alusta lugemist enne kokkuvõtte küsimist."
+
+msgid "Plot Summary"
+msgstr "Süžee kokkuvõte"
+
+msgid "Plugin is not configured."
+msgstr "Plugin pole konfigureeritud."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Lisab raamatu konteksti kasutavatele promptidele ette raamatu metaandmed (pealkiri, autor ja praegune lugemisasukoht, sh peatükk) (vaikimisi: Selgita, Ajalooline kontekst, Kokkuvõte, Põhipunktid ja ELI5). Iga prompti käitumist saab konfiguratsioonifailis parameetriga use_book_context alistada."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "AI-sõnaraamatu jaotiste eelmääratud loend."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Valitsev emotsionaalne seisund/toon:"
+
+msgid "Pronunciation"
+msgstr "Hääldus"
+
+msgid "Protagonist's current objective:"
+msgstr "Peategelase praegune eesmärk:"
+
+msgid "Protocol: %1"
+msgstr "Protokoll: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Teenusepakkuja %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Teenusepakkuja %1 POLE KONFIGUREERITUD"
+
+msgid "Provider API"
+msgstr "Pakkuja API"
+
+msgid "Provider Name"
+msgstr "Teenusepakkuja nimi"
+
+msgid "Provider data not initialized."
+msgstr "Pakkuja andmed on lähtestamata."
+
+msgid "Provider name is required."
+msgstr "Pakkuja nimi on kohustuslik."
+
+msgid "Provider not found."
+msgstr "Pakkujat ei leitud."
+
+msgid "Provider record must be a table."
+msgstr "Pakkuja kirje peab olema tabel."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Pakkuja sätteid ei leitud: %1. Palun kontrollige oma configuration.lua faili."
+
+msgid "Providers and Models"
+msgstr "Teenusepakkujad ja mudelid"
+
+msgid "Publication Date"
+msgstr "Ilmumisaeg"
+
+msgid "Publisher"
+msgstr "Kirjastaja"
+
+msgid "Purge"
+msgstr "Puhasta"
+
+msgid "Purge Settings"
+msgstr "Puhasta sätted"
+
+msgid "Question"
+msgstr "Küsimus"
+
+msgid "Quick Note"
+msgstr "Kiirmärge"
+
+msgid "Quick note saved successfully"
+msgstr "Kiirmärge salvestati edukalt"
+
+msgid "Re-immersion"
+msgstr "Uuesti sisseelamine"
+
+msgid "Reader settings are not available."
+msgstr "Lugeja seaded pole saadaval."
+
+msgid "Reading progress"
+msgstr "Lugemise edenemine"
+
+msgid "Reasoning Option"
+msgstr "Arutlusvalik"
+
+msgid "Reasoning Options - %1"
+msgstr "Arutlusvalikud – %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Kokkuvõte"
+
+msgid "Recap (AI)"
+msgstr "Kokkuvõte (AI)"
+
+msgid "Remove"
+msgstr "Eemalda"
+
+msgid "Remove Card %1?"
+msgstr "Kas eemaldada kaart %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Eemaldada [%s] esiletõstmise menüüst?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Eemaldatud <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Kasutaja tühistas päringu."
+
+msgid "Request cancelled by user."
+msgstr "Kasutaja tühistas päringu."
+
+msgid "Request failed: %1"
+msgstr "Päring ebaõnnestus: %1"
+
+msgid "Reset"
+msgstr "Lähtesta"
+
+msgid "Reset Assistant Settings"
+msgstr "Lähtesta assistendi seaded"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Kas lähtestada kõik assistant.koplugin seaded?\n"
+"\n"
+"See taastab plugina tehasevaikeseaded. Teenusepakkujad, API-võtmed ja\n"
+"otsingutööriista mandaadid, mis on lisatud seadete kasutajaliidese kaudu, eemaldatakse.\n"
+"Fail configuration.lua säilitatakse."
+
+msgid "Response Font: %1"
+msgstr "Vastuse font: %1"
+
+msgid "Response Settings"
+msgstr "Vastuse sätted"
+
+msgid "Response Text Font Size"
+msgstr "Vastuse teksti kirjasuurus"
+
+msgid "Right to Left"
+msgstr "Paremalt vasakule"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Roll ja funktsioon"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Suuna lühikesed valikud tõlkija asemel AI-sõnaraamatusse.\n"
+"\n"
+"- Lühikeseks loetakse kuni 5 sõna; CJK-teksti puhul, milles puuduvad\n"
+"  sõnaeraldajad, kuni 8 märki.\n"
+"- Lühikesed valikud avavad AI-sõnaraamatu; pikemad valikud\n"
+"  tõlgitakse tavapäraselt."
+
+msgid "Runtime"
+msgstr "Käitusaeg"
+
+msgid "Save"
+msgstr "Salvesta"
+
+msgid "Save conversation to"
+msgstr "Salvesta vestlus asukohta"
+
+msgid "Saved as Annotation"
+msgstr "Salvestatud annotatsioonina"
+
+msgid "Saved to: %1"
+msgstr "Salvestatud: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Salvestab vestluse AI märkmetesse"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Salvestab sõna sõnavara koostajasse"
+
+msgid "Scroll"
+msgstr "Keri"
+
+msgid "Search"
+msgstr "Otsi"
+
+msgid "Search Models"
+msgstr "Otsi mudeleid"
+
+msgid "Search keywords are empty."
+msgstr "Otsingumärksõnad on tühjad."
+
+msgid "Search tool data not initialized."
+msgstr "Otsingutööriista andmed pole lähtestatud."
+
+msgid "Search tool not found."
+msgstr "Otsingutööriista ei leitud."
+
+msgid "Search tool record must be a table."
+msgstr "Otsingutööriista kirje peab olema tabel."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Otsin: %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Vali AI-märge"
+
+msgid "Select a model:"
+msgstr "Vali mudel:"
+
+msgid "Set"
+msgstr "Määra"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Kas määrata raamatu metaandmed?\n"
+"Pealkiri: %1\n"
+"Autor: %2"
+
+msgid "Settings"
+msgstr "Seaded"
+
+msgid "Show Follow-up Questions"
+msgstr "Näita järelküsimusi"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Kuva esiletõstetud tekst ülaosas"
+
+msgid "Show Reasoning"
+msgstr "Näita arutluskäiku"
+
+msgid "Show Reasoning Text"
+msgstr "Näita arutluse teksti"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Näita AI vastuse põhjalikku mõttekäiku (arutlust), kui see on olemas."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Näita vastuse sisuga seotud järelküsimusi."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Kuvab ainult vastust: ei kasutaja/assistendi pealkirju, esimest nuppude rida, arutluskäiku ega järelküsimusi. Alles jäävad vaid vastuse enda toimingud (Märkuse lisamine, Sõnavara koostaja) sulgemisnupu kõrval. Aktiivsena lülitab välja Arutluskäigu teksti ja Järelküsimused."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Kuvab teksti, millele viip osutas, eraldi plokina vooru ülaosas, küsimuse kohal, et originaali saaks vastusega võrrelda. Seejärel lakkab küsimusemull seda kordamast."
+
+msgid "Similar Books Recommendations"
+msgstr "Sarnaste raamatute soovitused"
+
+msgid "Simplify"
+msgstr "Lihtsusta"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Nutikas sõnaraamatuotsing valiku „Tõlgi“ jaoks"
+
+msgid "Standard - standard definitions"
+msgstr "Standardne – standardsed määratlused"
+
+msgid "Stop"
+msgstr "Peata"
+
+msgid "Stopped Reason: "
+msgstr "Peatamise põhjus: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Voogedastuse teksti automaatkerimine"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Voog lõppes ilma sisu ja tööriistaväljakutseteta."
+
+msgid "Stream failed with no error message."
+msgstr "Voog ebaõnnestus ilma veateateta."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Struktuur ja laused"
+
+msgid "Summarize"
+msgstr "Kokkuvõte"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Kokkuvõte esiletõstmistest ja märkmetest"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Raamatu kokkuvõte, kasutades sinu esiletõstetud lõike ja märkmeid."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Raamatu kokkuvõte, autori elulugu, ajalooline kontekst ja sarnaste raamatute soovituste loend kirjeldustega."
+
+msgid "Switch"
+msgstr "Vaheta"
+
+msgid "Synonyms"
+msgstr "Sünonüümid"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Lühikokkuvõte"
+
+msgid "Take Quick Notes"
+msgstr "Tee kiirmärkmeid"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Tee kiireid märkmeid, mis salvestatakse sinu AI-märkmetesse."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Kaardi muutmiseks või eemaldamiseks puuduta seda."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Mõiste X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Terminid ja mõisted"
+
+msgid "Test"
+msgstr "Testi"
+
+msgid "Text Appearance"
+msgstr "Teksti välimus"
+
+msgid "Text Direction: %1"
+msgstr "Teksti suund: %1"
+
+msgid "Text Size: %1"
+msgstr "Teksti suurus: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Tekst kopeeriti lõikelauale"
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "AI vastus sisaldas vigast mälukaartide JSONi."
+
+msgid "The AI response contained too many flashcards."
+msgstr "AI vastus sisaldas liiga palju mälukaarte."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "AI vastus ei sisaldanud ühtegi mälukaarti."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "AI vastus ei sisaldanud kehtivaid mälukaardi andmeid."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Sisseehitatud toiming 'Tõlgi' salvestab oma tulemuse annotatsioonina ja kuvab seda väikeses ülekatteaknas."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Töötlejat %1 ei leitud. Palun veenduge, et töötleja on olemas api_handlers kataloogis."
+
+msgid "The model could not identify this book."
+msgstr "Mudel ei suutnud seda raamatut tuvastada."
+
+msgid "Thinking ..."
+msgstr "Mõtleb ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Selle raamatu teksti ei saa failihaldurist lugeda. Ava raamat ja kasuta valikut „Tuvasta see raamat“."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "See nupp loob esiletõstetud tekstiga kiirmärke."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"See fail on %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Kas oled kindel, et soovid selle avada?\n"
+"\n"
+"Suurte failide avamine võib võtta aega."
+
+msgid "This is a custom prompt"
+msgstr "See on kohandatud päring"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "See prompt toimib raamatutundliku sõnaraamatuna esiletõstetud tekstile – sõnale või fraasile."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "See prompt analüüsib esiletõstetud teksti grammatikat, pakkudes üksikasjalikku selgitust selle struktuuri ja kõigi grammatikavigade kohta."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "See prompt analüüsib esiletõstetud teksti sõnavara, tuvastades keerulised sõnad ning pakkudes definitsioone, sünonüüme ja kasutusnäiteid."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "See prompt loob struktureeritud süsteemi kirjandusest pärinevate sõnade või fraaside kontekstitundlike definitsioonide genereerimiseks, analüüsides esiletõstetud terminit seda ümbritsevas tekstis, et pakkuda nüansirikkaid selgitusi, mis hõlmavad nii sõnasõnalist tähendust kui ka kontekstuaalset tähtsust."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "See prompt selgitab esiletõstetud teksti nii, nagu räägiks viieaastasele, lihtsustades keerulised mõisted kergesti arusaadavateks terminiteks."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "See prompt selgitab esiletõstetud teksti üksikasjalikult, tagades selguse ja mõistmise."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "See prompt eraldab ja loetleb esiletõstetud teksti põhipunktid, tagades selguse ja korrastatuse."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "See prompt genereerib esiletõstetud teksti põhjal põhjaliku Wikipedia-stiilis artikli, tagades faktilise täpsuse ja erapooletuse."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "See prompt annab esiletõstetud tekstile üksikasjaliku ajaloolise konteksti, selgitades selle tähtsust ja tausta."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "See prompt lihtsustab esiletõstetud teksti, et seda oleks lihtsam mõista."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "See prompt võtab esiletõstetud teksti kokku, hõlmates selle põhipunktid ja olulised üksikasjad."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "See prompt tõlgib esiletõstetud teksti teise keelde."
+
+msgid "Timeline"
+msgstr "Ajajoon"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Vihje: fork'i (põhiharu) jaoks sisesta user/repo või konkreetse haru/sildi jaoks user/repo@branch."
+
+msgid "Title"
+msgstr "Pealkiri"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Pealkirja või autori metaandmed on puudulikud, seega AI tulemus ei pruugi olla usaldusväärne. Kasuta esmalt funktsiooni Tuvasta (AI), et need määrata."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"AnkiDroidi importimiseks vali TSV-fail asukohas:\n"
+"%1\n"
+"\n"
+"Määra eraldajaks Tab, vali märkme tüübiks Basic, seosta väli 1 väljaga Front ja väli 2 väljaga Back, seejärel vali pakk ja impordi. Failil puudub päisirida; iga rida on üks kaart."
+
+msgid "To-Do / Action Items"
+msgstr "Tegevused / ülesanded"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Liiga palju tööriistaväljakutsete voorusid; katkestan."
+
+msgid "Tool call did not include id."
+msgstr "Tööriistakutse ei sisaldanud id-d."
+
+msgid "Tool call did not include search keywords."
+msgstr "Tööriistakutse ei sisaldanud otsingumärksõnu."
+
+msgid "Translate"
+msgstr "Tõlgi"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Tõlgi (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Tõlgib raamatu kirjelduse AI abil."
+
+msgid "Translation"
+msgstr "Tõlge"
+
+msgid "Type your question here"
+msgstr "Sisesta oma küsimus siia"
+
+msgid "Type your question here..."
+msgstr "Sisesta oma küsimus siia..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Tundmatu autor"
+
+msgid "Unknown Title"
+msgstr "Tundmatu pealkiri"
+
+msgid "Unknown error"
+msgstr "Tundmatu viga"
+
+msgid "Unknown search tool: %1"
+msgstr "Tundmatu otsingutööriist: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Toetamata API-protokoll."
+
+msgid "Update"
+msgstr "Värskenda"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Kasutusnõuanded\n"
+"\n"
+"Valik:\n"
+"Tõstke raamatus esile tekst (või sõna), seejärel vajutage hüpikmenüüs [AI-assistent].\n"
+"\n"
+"Pikk vajutus:\n"
+"- Päringunupul: lisa esiletõstmise menüüsse.\n"
+"- Esiletõstmise menüü nupul: eemalda see.\n"
+"- Sulgemisnupul: mine tagasi raamatu juurde ühe sammuga.\n"
+"\n"
+"Väga pikk vajutus (üle 3 sekundi):\n"
+"Raamatus ühel sõnal, et kuvada esiletõstmise menüü (sõnaraamatu asemel).\n"
+"\n"
+"Mitmikpühkimine (nt %1, %2, %3):\n"
+"Tulemuse dialoogil sulgemiseks (kuna sulgemisnupp on kaugel).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Kasuta AI-assistenti 'Tõlgi' jaoks"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Kasuta X-Ray ja kokkuvõtte jaoks raamatu teksti"
+
+msgid "Use web search"
+msgstr "Kasuta veebiotsingut"
+
+msgid "User:"
+msgstr "Kasutaja:"
+
+msgid "Version Info"
+msgstr "Versiooniteave"
+
+msgid "View"
+msgstr "Vaata"
+
+msgid "Vocabulary"
+msgstr "Sõnavara"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Sõnavara koostaja"
+
+msgid "Waiting for the model ..."
+msgstr "Ootan mudelit ..."
+
+msgid "Web Search"
+msgstr "Veebiotsing"
+
+msgid "Web Search %1 %2"
+msgstr "Veebiotsing %1 %2"
+
+msgid "WebSearch API"
+msgstr "Veebiotsingu API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Mis see on"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Kui see on lubatud, lisavad kokkuvõtte ja X-Ray funktsioonid kontekstina automaatselt raamatu teksti kuni sinu praeguse lugemispositsioonini. See mõjutab ainult raamatu tasandi funktsioone, mitte esiletõstemenüü promptisid, ja suurendab oluliselt tokenite kasutust."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Kus tegevus peatus:"
+
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgid "Word Form & Lemma"
+msgstr "Sõnavorm ja lemma"
+
+msgid "Word Origin"
+msgstr "Sõna päritolu"
+
+msgid "Write a question"
+msgstr "Kirjuta küsimus"
+
+msgid "Write an answer"
+msgstr "Kirjuta vastus"
+
+msgid "Write quick notes here"
+msgstr "Kirjuta siia kiirmärkmeid"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Jah"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Sa oled seda raamatut alles alustanud (vähem kui 3% loetud). Võib-olla tasuks esmalt lugemist alustada. Kas soovid siiski AI kokkuvõtet?"
+
+msgid "Your API key"
+msgstr "Sinu API-võti"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Teie enda konfiguratsioonifailis määratletud päringud"
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "arhiiv ei ole kehtiv assistant.koplugin pakett"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "haru, silt, user/repo või user/repo@branch"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: mudeliteenuse pakkujad on vigased."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "nt google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: tagastatud andmete parsimine ebaõnnestus"
+
+msgid "invalid repository or branch/tag"
+msgstr "vigane hoidla või haru/silt"

@@ -1,0 +1,1750 @@
+# Bulgarian translations for assistant.koplugin package.
+# Copyright (C) 2026 THE assistant.koplugin'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the assistant.koplugin package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: assistant.koplugin 1.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 14:11+0800\n"
+"PO-Revision-Date: 2026-08-13 10:35+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid " - p. %1/%2"
+msgstr " - стр. %1/%2"
+
+msgid "\"X-Ray\" summary for a book, structured into specific sections like Characters, Locations, Themes, Terms & Concepts, Timeline, and Re-immersion."
+msgstr "\"X-Ray\" резюме за книга, структурирано в конкретни раздели като Герои, Места, Теми, Термини и понятия, Хронология и Повторно потапяне."
+
+msgid "##### You may find these topics interesting:"
+msgstr "##### Може да намерите тези теми за интересни:"
+
+msgid "%1 - choose an action"
+msgstr "%1 - изберете действие"
+
+msgid "%1 handler does not support connection testing"
+msgstr "%1 обработчикът не поддържа тестване на връзката"
+
+#. @translators: 'Translate' is the built-in selection action; its result goes straight into the annotations.
+msgid "'Translate' as Annotation"
+msgstr "'Превод' като анотация"
+
+msgid "(No response)"
+msgstr "(Няма отговор)"
+
+msgid "(empty response body)"
+msgstr "(празно тяло на отговора)"
+
+msgid "(none)"
+msgstr "(няма)"
+
+msgid ""
+"<b>%1:</b> %2\n"
+"\n"
+"Add this button to the Highlight Menu?"
+msgstr ""
+"<b>%1:</b> %2\n"
+"\n"
+"Да се добави ли този бутон към менюто за маркиране?"
+
+msgid ""
+"<b>AI Notes file:</b>\n"
+"\n"
+"%1"
+msgstr ""
+"<b>Файл с AI бележки:</b>\n"
+"\n"
+"%1"
+
+msgid ""
+"<b>API Busy</b>\n"
+"Attempts %1/%2 ... Retry in (%d secs)"
+msgstr ""
+"<b>API е зает</b>\n"
+"Опити %1/%2 ... Повторен опит след (%d сек.)"
+
+msgid ""
+"<b>API Error</b>\n"
+"%1\n"
+"\n"
+"<b>Provider:</b> %2\n"
+"<b>Model:</b> %3\n"
+"\n"
+"Try another provider in the settings dialog."
+msgstr ""
+"<b>Грешка в API</b>\n"
+"%1\n"
+"\n"
+"<b>Доставчик:</b> %2\n"
+"<b>Модел:</b> %3\n"
+"\n"
+"Опитайте с друг доставчик в диалога за настройки."
+
+msgid "<b>API returned an error</b>"
+msgstr "<b>API върна грешка</b>"
+
+msgid "<b>API returned no usable answer</b>"
+msgstr "<b>API не върна използваем отговор</b>"
+
+msgid "<b>Analyzing book context for Term X-Ray...</b>"
+msgstr "<b>Анализиране на контекста на книгата за Term X-Ray...</b>"
+
+msgid ""
+"<b>Ask a question about this book:</b>\n"
+"%1"
+msgstr ""
+"<b>Задайте въпрос за тази книга:</b>\n"
+"%1"
+
+msgid ""
+"<b>Cannot access default folder for logs: %1</b>\n"
+"Using original location."
+msgstr ""
+"<b>Няма достъп до папката по подразбиране за логове: %1</b>\n"
+"Използва се оригиналното местоположение."
+
+msgid "<b>Detail:</b>"
+msgstr "<b>Подробности:</b>"
+
+msgid ""
+"<b>Downloading ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Branch/Tag: </b>%2"
+msgstr ""
+"<b>Изтегляне ...</b>\n"
+"<b>URL: </b>%1\n"
+"<b>Клон/Етикет: </b>%2"
+
+msgid "<b>Error:</b> No flashcards received"
+msgstr "<b>Грешка:</b> Не са получени флашкарти"
+
+msgid "<b>Error:</b> No response received"
+msgstr "<b>Грешка:</b> Не е получен отговор"
+
+msgid "<b>Fetching models...</b>"
+msgstr "<b>Зареждане на модели...</b>"
+
+msgid "<b>Installing %1...</b>"
+msgstr "<b>Инсталиране на %1...</b>"
+
+msgid "<b>Model reply:</b> %1"
+msgstr "<b>Отговор на модела:</b> %1"
+
+msgid ""
+"<b>No provider set up yet.</b>\n"
+"Please add a provider in Settings or configuration.lua."
+msgstr ""
+"<b>Все още няма настроен доставчик.</b>\n"
+"Моля, добавете доставчик в Настройки или configuration.lua."
+
+msgid "<b>Parameters</b>"
+msgstr "<b>Параметри</b>"
+
+msgid "<b>Reasoning (no final answer)</b> - %1"
+msgstr "<b>Разсъждения (без краен отговор)</b> - %1"
+
+msgid "<b>Reasoning:</b> %1"
+msgstr "<b>Разсъждения:</b> %1"
+
+msgid "<b>Request</b> - POST %1"
+msgstr "<b>Заявка</b> - POST %1"
+
+msgid "<b>Response</b> - HTTP %1"
+msgstr "<b>Отговор</b> - HTTP %1"
+
+msgid "<b>Testing connection...</b>"
+msgstr "<b>Тестване на връзката...</b>"
+
+msgid "<b>Unknown feature type:</b> %1"
+msgstr "<b>Неизвестен тип функция:</b> %1"
+
+msgid "A new version of the %1 plugin (%2) is available. Please update!"
+msgstr "Налична е нова версия на приставката %1 (%2). Моля, актуализирайте!"
+
+msgid "A very brief, spoiler-free summary of the book up to current reading progress."
+msgstr "Много кратко резюме на книгата без спойлери до текущия напредък в четенето."
+
+msgid "AI Assistant"
+msgstr "ИИ асистент"
+
+msgid "AI Assistant: Failed to check updates: %1"
+msgstr "AI асистент: Неуспешна проверка за актуализации: %1"
+
+msgid "AI Dictionary"
+msgstr "ИИ речник"
+
+msgid "AI Language: "
+msgstr "AI език: "
+
+msgid "AI Note Name"
+msgstr "Име на AI бележка"
+
+msgid "AI Notes"
+msgstr "AI бележки"
+
+msgid "AI Notes (AI Conversation Log)"
+msgstr "AI бележки (Дневник на AI разговора)"
+
+msgid "AI Notes Folder"
+msgstr "Папка за AI бележки"
+
+msgid "AI Notes Folder: %1"
+msgstr "Папка за AI бележки: %1"
+
+msgid "AI Notes Settings"
+msgstr "Настройки на AI бележки"
+
+msgid ""
+"AI Notes folder path:\n"
+"%1"
+msgstr ""
+"Път до папката за AI бележки:\n"
+"%1"
+
+msgid "AI Notes is your conversation log: AI answers and quick notes are appended to it. You can create multiple AI notes to organize your logs."
+msgstr "AI бележките са вашият дневник на разговора: AI отговорите и бързите бележки се добавят към него. Можете да създадете няколко AI бележки, за да организирате дневниците си."
+
+msgid "AI Notes path is not a directory: %1"
+msgstr "Пътят за AI бележки не е директория: %1"
+
+msgid "AI Notes save failed. Continuing..."
+msgstr "Неуспешно запазване на AI бележките. Продължава..."
+
+msgid "AI Notes: %1"
+msgstr "AI бележки: %1"
+
+#. @translators Confirmation notice. Same "Recap" feature: a brief spoiler-free summary of what was already read.
+msgid "AI Recap will be enabled the next time a long-unread book is opened."
+msgstr "AI резюмето ще бъде активирано при следващото отваряне на дълго нечетена книга."
+
+#. @translators Action title. "Recap" is short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "AI Recaps"
+msgstr "AI резюмета"
+
+msgid "AI Response Language"
+msgstr "Език на отговорите на AI"
+
+msgid "AI Response Language Setting"
+msgstr "Настройка на езика на отговорите на AI"
+
+#. @translators Settings option. Same "Term X-Ray" feature as the popup button: explains the selected word by scanning every occurrence across the book. "AI" marks it as AI-powered. Translate consistently with "Term X-Ray". Keep it short.
+msgid "AI Term X-Ray"
+msgstr "AI Термин X-Ray"
+
+msgid "AI Wikipedia"
+msgstr "AI Уикипедия"
+
+msgid "AI X-Ray"
+msgstr "ИИ X-Ray"
+
+msgid "AI is responding"
+msgstr "AI отговаря"
+
+msgid "AI note name cannot be empty."
+msgstr "Името на AI бележката не може да бъде празно."
+
+msgid "AI note name cannot contain '..'."
+msgstr "Името на AI бележката не може да съдържа '..'."
+
+msgid "AI note name cannot contain path separators."
+msgstr "Името на AI бележката не може да съдържа разделители на път."
+
+msgid "AI note name cannot end with a space or dot."
+msgstr "Името на AI бележката не може да завършва с интервал или точка."
+
+msgid "AI note name contains characters that are not supported by the filesystem."
+msgstr "Името на AI бележката съдържа символи, които не се поддържат от файловата система."
+
+msgid "AI note name is reserved by the filesystem."
+msgstr "Името на AI бележката е резервирано от файловата система."
+
+msgid "AI note name must be text."
+msgstr "Името на AI бележката трябва да е текст."
+
+msgid "AI note path is not a file: %1"
+msgstr "Пътят на AI бележката не е файл: %1"
+
+msgid "AI note path is unavailable."
+msgstr "Пътят на AI бележката е недостъпен."
+
+msgid "API Key"
+msgstr "API ключ"
+
+msgid "API error: %1"
+msgstr "Грешка в API: %1"
+
+msgid "API key is required for %1."
+msgstr "За %1 е необходим API ключ."
+
+msgid "API key is required."
+msgstr "API ключът е задължителен."
+
+msgid "API key must not contain spaces or line breaks for %1."
+msgstr "API ключът не трябва да съдържа интервали или нови редове за %1."
+
+msgid "API key must not contain spaces or line breaks."
+msgstr "API ключът не трябва да съдържа интервали или нови редове."
+
+msgid "About the Author"
+msgstr "За автора"
+
+msgid "Actionable Takeaways"
+msgstr "Приложими изводи"
+
+msgid "Active: %1"
+msgstr "Активна: %1"
+
+msgid "Add"
+msgstr "Добави"
+
+msgid "Add %1"
+msgstr "Добавяне на %1"
+
+msgid "Add %1 Provider"
+msgstr "Добавяне на доставчик %1"
+
+msgid "Add Book Metadata as Context"
+msgstr "Добавяне на метаданни на книгата като контекст"
+
+msgid "Add Nearby Page Text as Context"
+msgstr "Добавяне на текст от близките страници като контекст"
+
+msgid ""
+"Add providers from the main menu:\n"
+"%1 -> AI Assistant -> Settings -> Provider API"
+msgstr ""
+"Добавете доставчици от главното меню:\n"
+"%1 -> AI асистент -> Настройки -> API на доставчика"
+
+msgid "Added <b>[%1 (AI)]</b>"
+msgstr "Добавено <b>[%1 (AI)]</b>"
+
+msgid "Added to vocabulary builder"
+msgstr "Добавено в речниковия конструктор"
+
+msgid "Adds every word you look up in the dictionary to the Vocabulary Builder as soon as the result appears."
+msgstr "Добавя всяка дума, която потърсите в речника, към Vocabulary Builder веднага щом се появи резултатът."
+
+msgid "Analysis of your highlights, notes, and AI Notes content from the book."
+msgstr "Анализ на вашите маркирания, бележки и съдържанието на AI бележките от книгата."
+
+msgid "Annotate"
+msgstr "Анотиране"
+
+msgid "Annotation added successfully"
+msgstr "Анотацията е добавена успешно"
+
+msgid "Answer"
+msgstr "Отговор"
+
+msgid "Anthropic Messages API"
+msgstr "Anthropic Messages API"
+
+msgid ""
+"Are you sure to purge the assistant plugin settings?\n"
+"This resets the assistant plugin to the status the first time you installed it.\n"
+"\n"
+"configuration.lua is safe, only the settings are purged."
+msgstr ""
+"Сигурни ли сте, че искате да изчистите настройките на приставката за асистента?\n"
+"Това връща приставката за асистента в състоянието от първото ѝ инсталиране.\n"
+"\n"
+"configuration.lua е в безопасност, изчистват се само настройките."
+
+msgid "Ask"
+msgstr "Питай"
+
+#. @translators button text, keep it short, like: Ask Another
+msgid "Ask Another Question"
+msgstr "Задай друг въпрос"
+
+msgid "Ask a Question"
+msgstr "Задайте въпрос"
+
+msgid "Ask a general question"
+msgstr "Задай общ въпрос"
+
+msgid "Ask a question about the highlighted text"
+msgstr "Задай въпрос за маркирания текст"
+
+msgid "Ask anything about this book..."
+msgstr "Попитай каквото и да е за тази книга..."
+
+msgid "Ask anything..."
+msgstr "Попитай каквото и да е..."
+
+msgid "Ask the AI a question"
+msgstr "Задайте въпрос на ИИ"
+
+msgid "Ask the AI to identify the open book's title and author from its opening text."
+msgstr "Помолете AI да разпознае заглавието и автора на отворената книга от началния ѝ текст."
+
+msgid "Assistant settings are not available."
+msgstr "Настройките на асистента не са налични."
+
+msgid "Attach Prior Text"
+msgstr "Прикрепи предишен текст"
+
+msgid "Attaches the answer as a book note to the current highlight, then closes this window"
+msgstr "Прикрепя отговора като бележка към текущото маркиране в книгата, след което затваря този прозорец"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Auto"
+msgstr "Автоматично"
+
+#. @translators Settings switch: sends every looked-up word to the Vocabulary Builder as soon as its result appears. Keep it short.
+msgid "Auto Add Word to Vocabulary Builder"
+msgstr "Автоматично добавяне на дума към Vocabulary Builder"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary offered when reopening a long-unread book. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Auto-recap on Opening Long-unread Books"
+msgstr "Автоматично резюме при отваряне на дълго нечетени книги"
+
+msgid "Auto-save Conversations to AI Notes"
+msgstr "Автоматично запазване на разговорите в AI бележки"
+
+msgid "Base URL"
+msgstr "Базов URL"
+
+msgid "Base URL is required for %1."
+msgstr "За %1 е необходим базов URL."
+
+msgid "Base URL is required."
+msgstr "Базовият URL е задължителен."
+
+msgid "Base URL must not contain spaces."
+msgstr "Базовият URL адрес не трябва да съдържа интервали."
+
+msgid "Base URL must start with http:// or https://"
+msgstr "Базовият URL трябва да започва с http:// или https://"
+
+msgid "Base URL, e.g. https://example.com/v1"
+msgstr "Базов URL, напр. https://example.com/v1"
+
+msgid "Book Analysis"
+msgstr "Анализ на книгата"
+
+msgid "Book Info (AI)"
+msgstr "Информация за книгата (AI)"
+
+#. @translators book_info section headers and sub-fields
+msgid "Book Information"
+msgstr "Информация за книгата"
+
+msgid "Book Insights"
+msgstr "Прозрения за книгата"
+
+msgid "Book Summary & Recs"
+msgstr "Резюме на книгата и препоръки"
+
+msgid "Book metadata updated."
+msgstr "Метаданните на книгата са обновени."
+
+msgid "Both Question and Answer are required."
+msgstr "И въпросът, и отговорът са задължителни."
+
+msgid "Branch/Tag \"%1\" was not found."
+msgstr "Клон/таг \"%1\" не беше намерен."
+
+msgid "Browse Models"
+msgstr "Разглеждане на модели"
+
+msgid "Browse available models from the current provider"
+msgstr "Разгледайте наличните модели от текущия доставчик"
+
+msgid ""
+"Builtin search uses the provider native search tool:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+msgstr ""
+"Вграденото търсене използва собствения инструмент за търсене на доставчика:\n"
+"- Gemini\n"
+"- Anthropic\n"
+"- Responses (OpenAI Responses API)\n"
+
+msgid "Cancel"
+msgstr "Отказ"
+
+msgid ""
+"Card %1\n"
+"Question: %2\n"
+"Answer: %3"
+msgstr ""
+"Карта %1\n"
+"Въпрос: %2\n"
+"Отговор: %3"
+
+#. @translators xray section headers
+msgid "Characters"
+msgstr "Герои"
+
+msgid "Checking for updates..."
+msgstr "Проверка за актуализации..."
+
+msgid "Choose Definition Sections"
+msgstr "Избор на секции за определения"
+
+msgid "Choose which AI note your notes are saved to."
+msgstr "Изберете в коя AI бележка да се запазват бележките ви."
+
+msgid "Clear"
+msgstr "Изчисти"
+
+msgid "Close"
+msgstr "Затвори"
+
+msgid "Composing answer ..."
+msgstr "Съставяне на отговор ..."
+
+msgid "Concise - reply in short sentences"
+msgstr "Сбито – отговаряй с кратки изречения"
+
+msgid "Configuration not found. Please set up configuration.lua first."
+msgstr "Конфигурацията не е намерена. Моля, първо настройте configuration.lua."
+
+msgid "Configure the response language of the AI LLM. Defaults to the KOReader interface language."
+msgstr "Настройка на езика за отговор на AI LLM. По подразбиране е езикът на интерфейса на KOReader."
+
+msgid "Configured AI Notes folder is not accessible: %1"
+msgstr "Конфигурираната папка за AI бележки не е достъпна: %1"
+
+msgid "Connection test successful."
+msgstr "Тестът за връзка е успешен."
+
+#. @translators term_xray: "Context Limitations" section header
+msgid "Context Limitations"
+msgstr "Ограничения на контекста"
+
+msgid "Context Settings"
+msgstr "Настройки на контекста"
+
+msgid "Contextual Connections"
+msgstr "Контекстуални връзки"
+
+msgid "Contextual Notes"
+msgstr "Контекстуални бележки"
+
+msgid "Contextual Notes / Reflections"
+msgstr "Контекстуални бележки / Размисли"
+
+msgid "Continue"
+msgstr "Продължи"
+
+msgid "Contradictions / Open Questions"
+msgstr "Противоречия / Открити въпроси"
+
+msgid "Conversation is saved to AI Notes"
+msgstr "Разговорът е запазен в AI бележки"
+
+msgid "Copied to clipboard."
+msgstr "Копирано в клипборда."
+
+msgid "Copy"
+msgstr "Копирай"
+
+msgid "Copy to Clipboard"
+msgstr "Копиране в клипборда"
+
+#. @translators key_points section headers
+msgid "Core Arguments"
+msgstr "Основни аргументи"
+
+#. @translators ELI5 section headers
+msgid "Core Idea"
+msgstr "Основна идея"
+
+msgid "Could not choose a unique filename for the flashcard export."
+msgstr "Не може да се избере уникално име на файл за експорта на флашкарти."
+
+msgid "Could not close AI note file."
+msgstr "Файлът на AI бележката не можа да бъде затворен."
+
+msgid "Could not create AI Notes folder: %1"
+msgstr "Папката за AI бележки не можа да бъде създадена: %1"
+
+msgid "Could not create AI note."
+msgstr "AI бележка не можа да бъде създадена."
+
+msgid "Could not create AI note: %1"
+msgstr "AI бележка не можа да бъде създадена: %1"
+
+msgid "Could not create the TSV file: %1"
+msgstr "Не може да се създаде TSV файлът: %1"
+
+msgid "Could not extract text from this book."
+msgstr "Неуспешно извличане на текст от тази книга."
+
+msgid "Could not finish writing the TSV file: %1"
+msgstr "Не може да се завърши записването на TSV файла: %1"
+
+msgid "Could not list AI Notes folder: %1"
+msgstr "Съдържанието на папката за AI бележки не можа да бъде изброено: %1"
+
+msgid "Could not open AI note file."
+msgstr "Файлът на AI бележката не можа да бъде отворен."
+
+msgid "Could not parse the identification result."
+msgstr "Резултатът от разпознаването не можа да бъде анализиран."
+
+msgid ""
+"Could not save to the selected AI note.\n"
+"Saved to: %1"
+msgstr ""
+"Не можа да се запази в избраната AI бележка.\n"
+"Запазено в: %1"
+
+msgid "Could not select AI note."
+msgstr "AI бележка не можа да бъде избрана."
+
+msgid "Could not write AI note file."
+msgstr "Файлът на AI бележката не можа да бъде записан."
+
+msgid "Create"
+msgstr "Създай"
+
+msgid "Create an AI note."
+msgstr "Създаване на AI бележка."
+
+msgid "Cultural Significance"
+msgstr "Културна значимост"
+
+msgid "Current Chapter Only"
+msgstr "Само текущата глава"
+
+msgid "Current version:"
+msgstr "Текуща версия:"
+
+#. @translators Button text: means custom input, keep translation short
+msgid "Custom"
+msgstr "Персонализиран"
+
+msgid "Custom Prompt"
+msgstr "Персонализиран промпт"
+
+msgid "Custom Prompts"
+msgstr "Персонализирани промпти"
+
+msgid "Default"
+msgstr "По подразбиране"
+
+msgid "Delete"
+msgstr "Изтриване"
+
+msgid ""
+"Delete file?\n"
+"%1\n"
+"This operation is not reversible."
+msgstr ""
+"Да изтрия ли файла?\n"
+"%1\n"
+"Това действие е необратимо."
+
+msgid "Delete provider %1?"
+msgstr "Да се изтрие ли доставчикът %1?"
+
+msgid "Description: %1"
+msgstr "Описание: %1"
+
+msgid "Development branch:"
+msgstr "Клон за разработка:"
+
+msgid "Device"
+msgstr "Устройство"
+
+msgid "Dictionary"
+msgstr "Речник"
+
+msgid "Dictionary Language"
+msgstr "Език на речника"
+
+msgid "Dictionary Popup Buttons"
+msgstr "Бутони в изскачащия прозорец на речника"
+
+msgid "Dictionary Settings"
+msgstr "Настройки на речника"
+
+msgid ""
+"Dictionary or Translation?\n"
+"\n"
+"This selection looks like a word or short phrase.\n"
+"\n"
+"You can change this later in Settings > Other Settings > Smart Dictionary Lookup for 'Translate'."
+msgstr ""
+"Речник или превод?\n"
+"\n"
+"Тази селекция изглежда като дума или кратка фраза.\n"
+"\n"
+"Можете да промените това по-късно в Настройки > Други настройки > Умно търсене в речник за „Превод“."
+
+msgid "Display name"
+msgstr "Показвано име"
+
+#. @translators Prompt offering a "Recap" (a brief spoiler-free summary of what was already read, to refresh memory after a break). %1 is the book title, %2 is the author.
+msgid ""
+"Do you want an AI Recap?\n"
+"For %1 by %2.\n"
+"\n"
+msgstr ""
+"Искате ли AI резюме?\n"
+"За %1 от %2.\n"
+"\n"
+
+#. @translators Button label, acronym for "Explain Like I'm 5": explains the highlighted text in very simple terms a child could understand. Keep the acronym if it is widely recognized; otherwise translate the meaning briefly. Keep it short and consistent wherever "ELI5" appears.
+msgid "ELI5"
+msgstr "ELI5"
+
+msgid "Edit"
+msgstr "Редактиране"
+
+msgid "Edit %1"
+msgstr "Редактиране на %1"
+
+msgid "Edit Card %1"
+msgstr "Редактиране на карта %1"
+
+msgid "Empty Error"
+msgstr "Празна грешка"
+
+msgid "Enable Stream Response"
+msgstr "Активиране на стрийминг на отговора"
+
+msgid "Enhance your KOReader experience with AI"
+msgstr "Подобрете изживяването си с KOReader с AI"
+
+msgid "Enter Model ID"
+msgstr "Въведете ID на модела"
+
+msgid "Enter a question before proceeding."
+msgstr "Въведете въпрос, преди да продължите."
+
+msgid "Enter a question to ask the AI."
+msgstr "Въведете въпрос, който да зададете на AI."
+
+msgid "Enter a word to look up..."
+msgstr "Въведете дума за търсене..."
+
+msgid "Enter text to search for"
+msgstr "Въведете текст за търсене"
+
+#. @translators historical_context section headers
+msgid "Era & Background"
+msgstr "Епоха и предистория"
+
+msgid "Error Correction (If Applicable)"
+msgstr "Коригиране на грешки (ако е приложимо)"
+
+msgid "Error Message"
+msgstr "Съобщение за грешка"
+
+msgid "Essential Facts & Conclusions"
+msgstr "Съществени факти и заключения"
+
+#. @translators term_xray: "Evolution & Connections" section header
+msgid "Evolution & Connections"
+msgstr "Еволюция и връзки"
+
+msgid "Example"
+msgstr "Пример"
+
+msgid "Explain"
+msgstr "Обяснение"
+
+msgid "Export to AnkiDroid"
+msgstr "Експорт към AnkiDroid"
+
+msgid "Failed to fetch models"
+msgstr "Неуспешно зареждане на модели"
+
+msgid "Failed to save provider."
+msgstr "Неуспешно запазване на доставчика."
+
+msgid "Failed to save search tool."
+msgstr "Неуспешно запазване на инструмента за търсене."
+
+msgid "Failed to start subprocess for request"
+msgstr "Неуспешно стартиране на подпроцес за заявката"
+
+msgid ""
+"File does not exist.\n"
+"\n"
+"%1"
+msgstr ""
+"Файлът не съществува.\n"
+"\n"
+"%1"
+
+msgid "Filter: \"%1\""
+msgstr "Филтър: \"%1\""
+
+msgid "Find"
+msgstr "Намери"
+
+msgid "Find first"
+msgstr "Намери първия"
+
+msgid "Find next"
+msgstr "Намери следващия"
+
+msgid "Flashcard %1 is missing a question or answer."
+msgstr "На флашкарта %1 липсва въпрос или отговор."
+
+msgid "Flashcard %1 is not a valid question-and-answer card."
+msgstr "Флашкарта %1 не е валидна карта с въпрос и отговор."
+
+msgid "Flashcards"
+msgstr "Флашкарти"
+
+msgid "Flashcards exported to %1"
+msgstr "Флашкартите са експортирани в %1"
+
+msgid "For details, visit the 'Configuration' wiki page on github."
+msgstr "За подробности посетете уики страницата 'Configuration' в github."
+
+msgid "Full - full definitions"
+msgstr "Пълно – пълни определения"
+
+msgid "Fun Analogy"
+msgstr "Забавна аналогия"
+
+msgid "Gemini API"
+msgstr "Gemini API"
+
+msgid "General Conversation"
+msgstr "Общ разговор"
+
+msgid ""
+"Generally do <b>NOT</b> select more than one - pick a parameter that matches your model and platform. A wrong parameter may cause API errors. \n"
+"\n"
+"Selected value overrides additional_parameters of configuration. If selected options share the same key, only the last one in the list is used."
+msgstr ""
+"Обикновено <b>НЕ</b> избирайте повече от един - изберете параметър, който съответства на вашия модел и платформа. Грешен параметър може да предизвика грешки в API. \n"
+"\n"
+"Избраната стойност замества additional_parameters на конфигурацията. Ако избраните опции имат един и същ ключ, се използва само последната в списъка."
+
+msgid "Generate concise question-and-answer flashcards from the supplied text."
+msgstr "Генерирайте кратки флашкарти с въпроси и отговори от предоставения текст."
+
+msgid "Genre"
+msgstr "Жанр"
+
+msgid "Grammar"
+msgstr "Граматика"
+
+msgid "Handler %1 not available for provider: %2"
+msgstr "Обработчикът %1 не е наличен за доставчика: %2"
+
+msgid "Handler not found for: %1. Please check your configuration.lua file."
+msgstr "Обработчикът не е намерен за: %1. Моля, проверете файла си configuration.lua."
+
+msgid "Highlight & Note Analysis"
+msgstr "Анализ на маркирани текстове и бележки"
+
+msgid "Highlight functionality not available"
+msgstr "Функцията за маркиране не е налична."
+
+msgid "Highlighted text:"
+msgstr "Маркиран текст:"
+
+msgid "Historical Context"
+msgstr "Исторически контекст"
+
+msgid "Historical and Cultural Context"
+msgstr "Исторически и културен контекст"
+
+msgid "Identify (AI)"
+msgstr "Разпознай (AI)"
+
+#. @translators Action title: infer a book's title/author from its opening text.
+msgid "Identify This Book"
+msgstr "Разпознай тази книга"
+
+msgid ""
+"Improves response accuracy with real-time web results. \n"
+"Note: Higher token usage and additional API charges apply."
+msgstr ""
+"Подобрява точността на отговорите с резултати от интернет в реално време. \n"
+"Забележка: Прилагат се по-висок разход на токени и допълнителни такси за API."
+
+msgid "Infer the open book's title and author from its opening text and save them as custom metadata."
+msgstr "Определя заглавието и автора на отворената книга от началния ѝ текст и ги запазва като потребителски метаданни."
+
+msgid "Integrated Summary"
+msgstr "Интегрирано резюме"
+
+msgid "Invalid AI note entry."
+msgstr "Невалиден запис на AI бележка."
+
+msgid "Invalid AI note filename."
+msgstr "Невалидно име на файл за AI бележка."
+
+msgid "Justify"
+msgstr "Двустранно подравняване"
+
+msgid "KOReader"
+msgstr "KOReader"
+
+msgid "Keep dictionary answers short: at most one or two sentences per section."
+msgstr "Отговорите от речника да са кратки: най-много едно-две изречения на секция."
+
+msgid "Key Points"
+msgstr "Ключови точки"
+
+#. @translators annotations section headers
+msgid "Key Takeaways"
+msgstr "Основни изводи"
+
+msgid "Large Streaming Window"
+msgstr "Голям прозорец за стрийминг"
+
+msgid "Last read an hour ago."
+msgid_plural "Last read %1 hours ago."
+msgstr[0] "Последно четено преди час."
+msgstr[1] "Последно четено преди %1 часа."
+
+msgid "Latest version:"
+msgstr "Последна версия:"
+
+msgid "Leave blank to use: %1"
+msgstr "Оставете празно, за да се използва: %1"
+
+msgid "Leave these fields blank to use the UI language: %1"
+msgstr "Оставете тези полета празни, за да се използва езикът на интерфейса: %1"
+
+msgid "Left to Right"
+msgstr "Отляво надясно"
+
+msgid "Locations"
+msgstr "Места"
+
+msgid "Look Up"
+msgstr "Търси"
+
+msgid "Main Themes"
+msgstr "Основни теми"
+
+msgid "Markdown Engine"
+msgstr "Двигател за Markdown"
+
+msgid "Meaning & Usage"
+msgstr "Значение и употреба"
+
+msgid "Metadata could not be saved."
+msgstr "Метаданните не можаха да бъдат запазени."
+
+msgid "Minimalist Mode"
+msgstr "Минималистичен режим"
+
+msgid "Model"
+msgstr "Модел"
+
+msgid "Model Built-In"
+msgstr "Вграден в модела"
+
+msgid "Model reset: %1"
+msgstr "Моделът е нулиран: %1"
+
+msgid "Model: %1"
+msgstr "Модел: %1"
+
+msgid "Models"
+msgstr "Модели"
+
+msgid "Models: %1"
+msgstr "Модели: %1"
+
+msgid "Models: %1 (matched)"
+msgstr "Модели: %1 (съответстващи)"
+
+msgid "Multiple AI Notes"
+msgstr "Множество AI бележки"
+
+msgid "Narrative element in focus:"
+msgstr "Наративен елемент във фокус:"
+
+msgid "New AI Note"
+msgstr "Нова AI бележка"
+
+msgid "New AI Note..."
+msgstr "Нова AI бележка..."
+
+msgid "No"
+msgstr "Не"
+
+msgid "No AI Notes folder is set."
+msgstr "Не е зададена папка за AI бележки."
+
+msgid "No AI notes yet"
+msgstr "Още няма AI бележки"
+
+msgid "No active provider configured. Please add one in Settings."
+msgstr "Няма конфигуриран активен доставчик. Моля, добавете такъв в Настройки."
+
+msgid "No base folder is available for AI Notes."
+msgstr "Няма налична основна папка за AI бележки."
+
+msgid "No book is open."
+msgstr "Няма отворена книга."
+
+msgid "No book is open. Long-press a book in the file manager and choose Book Info (AI)."
+msgstr "Няма отворена книга. Натиснете продължително върху книга във файловия мениджър и изберете Информация за книгата (AI)."
+
+msgid "No cards remain. Close this preview."
+msgstr "Не останаха карти. Затворете този преглед."
+
+msgid "No common parameters are available for handler %1."
+msgstr "Няма налични общи параметри за манипулатора %1."
+
+msgid "No folder is available for the flashcard export."
+msgstr "Няма налична папка за експорта на флашкарти."
+
+msgid "No highlight to annotate"
+msgstr "Няма маркиран текст за анотиране"
+
+msgid "No models available."
+msgstr "Няма налични модели."
+
+msgid "No models matching \"%1\"."
+msgstr "Няма модели, съответстващи на \"%1\"."
+
+msgid "No path is available for the default AI note."
+msgstr "Няма наличен път за AI бележката по подразбиране."
+
+msgid "No response received."
+msgstr "Не е получен отговор."
+
+msgid "No text left to annotate"
+msgstr "Няма останал текст за анотиране"
+
+msgid "No text selected"
+msgstr "Няма избран текст"
+
+msgid "No text to annotate"
+msgstr "Няма текст за анотиране"
+
+msgid "No valid custom prompt found"
+msgstr "Не е намерен валиден персонализиран промпт."
+
+msgid "No word to add"
+msgstr "Няма дума за добавяне"
+
+msgid "None"
+msgstr "Няма"
+
+msgid "Not found."
+msgstr "Не е намерено."
+
+msgid "OK"
+msgstr "OK"
+
+msgid ""
+"OTA UPDATE OK.\n"
+" Restart is required."
+msgstr ""
+"OTA АКТУАЛИЗАЦИЯТА Е УСПЕШНА.\n"
+" Изисква се рестартиране."
+
+msgid "OTA Update"
+msgstr "OTA актуализация"
+
+msgid "OTA update canceled."
+msgstr "OTA актуализацията е отменена."
+
+msgid "OTA update failed: %1"
+msgstr "Неуспешна OTA актуализация: %1"
+
+msgid "OTA update failed: invalid input %1. Use a branch, tag, user/repo or user/repo@branch."
+msgstr "Неуспешна OTA актуализация: невалиден вход %1. Използвайте клон, таг, потребител/репо или потребител/репо@клон."
+
+msgid "Only the built-in 'Translate' action (the one replaced by \"Use AI Assistant for 'Translate'\") follows this switch: its result is saved as the note of a new highlight for the selection and shown in a small floating overlay above it, instead of the result window. The Assistant's own Translate buttons always open the result window. When saving fails, the result window opens as usual."
+msgstr "Само вграденото действие 'Превод' (това, което се заменя от \"Използвай AI асистент за 'Превод'\") следва този превключвател: резултатът му се запазва като бележка на ново маркиране за селекцията и се показва в малко плаващо наслагване над него, вместо в прозореца с резултата. Собствените бутони за превод на асистента винаги отварят прозореца с резултата. При неуспешно запазване прозорецът с резултата се отваря както обикновено."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Only used by prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). When enabled, the text of the highlighted page and the adjacent pages is sent to the AI as background reference. Requires a text selection and increases token usage."
+msgstr "Използва се само от подканите, които са избрали да ползват контекст на книгата (по подразбиране: Explain, Historical Context, Summarize, Key Points и ELI5). Когато е включено, текстът на маркираната страница и на съседните страници се изпраща на AI като фонова справка. Изисква избрано съдържание и увеличава изразходването на токени."
+
+msgid "Open"
+msgstr "Отвори"
+
+msgid "Open conflict or mystery:"
+msgstr "Неразрешен конфликт или загадка:"
+
+msgid "OpenAI Responses API"
+msgstr "OpenAI Responses API"
+
+msgid "OpenAI-compatible Chat Completions API"
+msgstr "OpenAI-съвместим Chat Completions API"
+
+msgid "Other Settings"
+msgstr "Други настройки"
+
+msgid "Outstanding questions:"
+msgstr "Неизяснени въпроси:"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Parts of Speech & Tenses"
+msgstr "Части на речта и времена"
+
+msgid "Pick one via Browse Models"
+msgstr "Изберете чрез Преглед на модели"
+
+msgid "Platform"
+msgstr "Платформа"
+
+msgid "Please enter a note before saving."
+msgstr "Моля, въведете бележка преди запазване."
+
+msgid "Please open this book and start reading before requesting a recap."
+msgstr "Моля, отворете тази книга и започнете да четете, преди да поискате обобщение."
+
+msgid "Plot Summary"
+msgstr "Резюме на сюжета"
+
+msgid "Plugin is not configured."
+msgstr "Приставката не е конфигурирана."
+
+#. @translators "ELI5" is the feature name used on the button (short for "Explain Like I'm 5"); translate it the same way as the "ELI5" button.
+msgid "Prepends book metadata (title, author and current reading position incl. chapter) to prompts that opt in to book context (by default: Explain, Historical Context, Summarize, Key Points and ELI5). Per-prompt behavior can be overridden with use_book_context in the configuration file."
+msgstr "Добавя метаданни за книгата (заглавие, автор и текуща позиция в четенето, вкл. глава) в началото на подканите, които са избрали да ползват контекст на книгата (по подразбиране: Explain, Historical Context, Summarize, Key Points и ELI5). Поведението за отделна подкана може да бъде заменено чрез use_book_context във файла с конфигурацията."
+
+msgid "Preset list of AI Dictionary sections."
+msgstr "Предварително зададен списък със секции на AI речника."
+
+msgid "Prevailing emotional state/tone:"
+msgstr "Преобладаващо емоционално състояние/тон:"
+
+msgid "Pronunciation"
+msgstr "Произношение"
+
+msgid "Protagonist's current objective:"
+msgstr "Текуща цел на главния герой:"
+
+msgid "Protocol: %1"
+msgstr "Протокол: %1"
+
+msgid "Provider %1 %2(%3)"
+msgstr "Доставчик %1 %2(%3)"
+
+msgid "Provider %1 NOT CONFIGURED"
+msgstr "Доставчик %1 НЕ Е КОНФИГУРИРАН"
+
+msgid "Provider API"
+msgstr "API на доставчика"
+
+msgid "Provider Name"
+msgstr "Име на доставчика"
+
+msgid "Provider data not initialized."
+msgstr "Данните за доставчика не са инициализирани."
+
+msgid "Provider name is required."
+msgstr "Името на доставчика е задължително."
+
+msgid "Provider not found."
+msgstr "Доставчикът не е намерен."
+
+msgid "Provider record must be a table."
+msgstr "Записът за доставчика трябва да бъде таблица."
+
+msgid "Provider settings not found for: %1. Please check your configuration.lua file."
+msgstr "Настройките за доставчика не са намерени за: %1. Моля, проверете файла си configuration.lua."
+
+msgid "Providers and Models"
+msgstr "Доставчици и модели"
+
+msgid "Publication Date"
+msgstr "Дата на публикуване"
+
+msgid "Publisher"
+msgstr "Издател"
+
+msgid "Purge"
+msgstr "Изчисти"
+
+msgid "Purge Settings"
+msgstr "Изчистване на настройките"
+
+msgid "Question"
+msgstr "Въпрос"
+
+msgid "Quick Note"
+msgstr "Бърза бележка"
+
+msgid "Quick note saved successfully"
+msgstr "Бързата бележка е запазена успешно"
+
+msgid "Re-immersion"
+msgstr "Повторно потапяне"
+
+msgid "Reader settings are not available."
+msgstr "Настройките на четеца не са налични."
+
+msgid "Reading progress"
+msgstr "Напредък в четенето"
+
+msgid "Reasoning Option"
+msgstr "Опция за разсъждение"
+
+msgid "Reasoning Options - %1"
+msgstr "Опции за разсъждение – %1"
+
+#. @translators Feature name, short for "recapitulation": a brief spoiler-free summary of what the reader has already read, to refresh memory. Keep consistent with "AI Recaps" / "AI Recap" elsewhere.
+msgid "Recap"
+msgstr "Резюме"
+
+msgid "Recap (AI)"
+msgstr "Обобщение (AI)"
+
+msgid "Remove"
+msgstr "Премахване"
+
+msgid "Remove Card %1?"
+msgstr "Да се премахне ли карта %1?"
+
+#, lua-format
+msgid "Remove [%s] from Highlight Menu?"
+msgstr "Премахване на [%s] от менюто за маркиране?"
+
+msgid "Removed <b>[%1 (AI)]</b>"
+msgstr "Премахнато <b>[%1 (AI)]</b>"
+
+msgid "Request Cancelled by user."
+msgstr "Заявката е отменена от потребителя."
+
+msgid "Request cancelled by user."
+msgstr "Заявката е отменена от потребителя."
+
+msgid "Request failed: %1"
+msgstr "Заявката не бе успешна: %1"
+
+msgid "Reset"
+msgstr "Нулиране"
+
+msgid "Reset Assistant Settings"
+msgstr "Нулиране на настройките на асистента"
+
+msgid ""
+"Reset all assistant.koplugin settings?\n"
+"\n"
+"This restores the plugin to its factory defaults. Providers, API keys and\n"
+"search tool credentials added via the Settings UI will be removed.\n"
+"File configuration.lua will be preserved."
+msgstr ""
+"Нулиране на всички настройки на assistant.koplugin?\n"
+"\n"
+"Това възстановява приставката до фабричните настройки. Доставчиците, API ключовете и\n"
+"удостоверенията за инструмента за търсене, добавени чрез интерфейса за настройки, ще бъдат премахнати.\n"
+"Файлът configuration.lua ще бъде запазен."
+
+msgid "Response Font: %1"
+msgstr "Шрифт на отговора: %1"
+
+msgid "Response Settings"
+msgstr "Настройки на отговора"
+
+msgid "Response Text Font Size"
+msgstr "Размер на шрифта на текстовия отговор"
+
+msgid "Right to Left"
+msgstr "Отдясно наляво"
+
+#. @translators term_xray: "Role & Function" section header
+msgid "Role & Function"
+msgstr "Роля и функция"
+
+msgid ""
+"Route short selections to the AI Dictionary instead of the Translator.\n"
+"\n"
+"- Counts as short: up to 5 words; for CJK text, which has no word\n"
+"  separators, up to 8 characters.\n"
+"- Short selections open the AI Dictionary; longer selections are\n"
+"  translated as usual."
+msgstr ""
+"Насочвай кратките селекции към AI речника вместо към преводача.\n"
+"\n"
+"- За кратки се считат: до 5 думи; за текст на CJK, който няма\n"
+"  разделители между думите, до 8 знака.\n"
+"- Кратките селекции отварят AI речника; по-дългите се\n"
+"  превеждат както обикновено."
+
+msgid "Runtime"
+msgstr "Среда за изпълнение"
+
+msgid "Save"
+msgstr "Запазване"
+
+msgid "Save conversation to"
+msgstr "Запазване на разговора в"
+
+msgid "Saved as Annotation"
+msgstr "Запазено като анотация"
+
+msgid "Saved to: %1"
+msgstr "Запазено в: %1"
+
+msgid "Saves the conversation to AI Notes"
+msgstr "Запазва разговора в AI Notes"
+
+msgid "Saves the word to the vocabulary builder"
+msgstr "Запазва думата в речниковия конструктор"
+
+msgid "Scroll"
+msgstr "Превъртане"
+
+msgid "Search"
+msgstr "Търсене"
+
+msgid "Search Models"
+msgstr "Търсене на модели"
+
+msgid "Search keywords are empty."
+msgstr "Ключовите думи за търсене са празни."
+
+msgid "Search tool data not initialized."
+msgstr "Данните на инструмента за търсене не са инициализирани."
+
+msgid "Search tool not found."
+msgstr "Инструментът за търсене не е намерен."
+
+msgid "Search tool record must be a table."
+msgstr "Записът на инструмента за търсене трябва да е таблица."
+
+msgid "Searching with %1 ... [%2]"
+msgstr "Търсене с %1 ... [%2]"
+
+msgid "Select AI Note"
+msgstr "Избор на AI бележка"
+
+msgid "Select a model:"
+msgstr "Изберете модел:"
+
+msgid "Set"
+msgstr "Задай"
+
+msgid ""
+"Set book metadata?\n"
+"Title: %1\n"
+"Author: %2"
+msgstr ""
+"Да се зададат ли метаданните на книгата?\n"
+"Заглавие: %1\n"
+"Автор: %2"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Show Follow-up Questions"
+msgstr "Показване на последващи въпроси"
+
+msgid "Show Highlighted Text at Top"
+msgstr "Показване на маркирания текст най-отгоре"
+
+msgid "Show Reasoning"
+msgstr "Показване на разсъжденията"
+
+msgid "Show Reasoning Text"
+msgstr "Показване на текста на разсъжденията"
+
+msgid "Show deeply thought process (reasoning) from the AI response if exists."
+msgstr "Показване на процеса на задълбочено мислене (разсъждения) от отговора на ИИ, ако има такъв."
+
+msgid "Show follow up questions related to the response content."
+msgstr "Показване на последващи въпроси, свързани със съдържанието на отговора."
+
+msgid "Shows the answer alone: no User/Assistant titles, no first button row, no reasoning and no follow-up questions. Keeps only the actions on the answer itself (Annotate, Vocabulary Builder) next to Close. Turns Reasoning Text and Follow-up Questions off while active."
+msgstr "Показва само отговора: без заглавия Потребител/Асистент, без първия ред с бутони, без разсъждения и без последващи въпроси. Запазва само действията върху самия отговор (Анотиране, Vocabulary Builder) до бутона Затваряне. Изключва Текст с разсъждения и Последващи въпроси, докато е активен."
+
+msgid "Shows the text a prompt was pointed at as its own block at the top of the turn, above the question, so the original can be compared with the answer. The question bubble then stops repeating it."
+msgstr "Показва текста, към който е насочен промптът, като отделен блок в началото на хода, над въпроса, за да може оригиналът да се сравни с отговора. Балонът с въпроса след това спира да го повтаря."
+
+msgid "Similar Books Recommendations"
+msgstr "Препоръки за подобни книги"
+
+msgid "Simplify"
+msgstr "Опростяване"
+
+msgid "Smart Dictionary Lookup for 'Translate'"
+msgstr "Умно търсене в речник за „Превод“"
+
+msgid "Standard - standard definitions"
+msgstr "Стандартно – стандартни определения"
+
+msgid "Stop"
+msgstr "Спри"
+
+msgid "Stopped Reason: "
+msgstr "Причина за спиране: "
+
+msgid "Stream Text Auto Scroll"
+msgstr "Автоматично превъртане на стрийминг текста"
+
+msgid "Stream ended with no content and no tool calls."
+msgstr "Потокът приключи без съдържание и без извиквания на инструменти."
+
+msgid "Stream failed with no error message."
+msgstr "Потокът не успя без съобщение за грешка."
+
+#. @translators grammar section headers
+msgid "Structure & Clauses"
+msgstr "Структура и изречения"
+
+msgid "Summarize"
+msgstr "Резюме"
+
+msgid "Summary Using Highlights & Notes"
+msgstr "Резюме от маркирани текстове и бележки"
+
+msgid "Summary of the book using your highlights and notes."
+msgstr "Резюме на книгата, използвайки вашите маркирания и бележки."
+
+msgid "Summary of the book, author biography, historical context, and a list of similar book recommendations with descriptions."
+msgstr "Резюме на книгата, биография на автора, исторически контекст и списък с препоръки за подобни книги с описания."
+
+msgid "Switch"
+msgstr "Смени"
+
+msgid "Synonyms"
+msgstr "Синоними"
+
+#. @translators summary_using_annotations output structure sections
+msgid "TL;DR"
+msgstr "Накратко"
+
+msgid "Take Quick Notes"
+msgstr "Бързи бележки"
+
+msgid "Take quick notes that will be saved to your AI Notes."
+msgstr "Записвайте бързи бележки, които ще бъдат запазени в AI бележките ви."
+
+msgid "Tap a card to edit or remove it."
+msgstr "Докоснете карта, за да я редактирате или премахнете."
+
+#. @translators Button label. "Term X-Ray" explains the selected word by scanning every occurrence across the whole book (like an X-ray revealing hidden details). It is about one term, not the book-level "X-Ray". Translate "Term" and adapt "X-Ray" naturally; transliterate "X-Ray" if there is no natural equivalent. Keep it short.
+msgid "Term X-Ray"
+msgstr "Термин X-Ray"
+
+msgid "Terms & Concepts"
+msgstr "Термини и понятия"
+
+msgid "Test"
+msgstr "Тест"
+
+msgid "Text Appearance"
+msgstr "Външен вид на текста"
+
+msgid "Text Direction: %1"
+msgstr "Посока на текста: %1"
+
+msgid "Text Size: %1"
+msgstr "Размер на текста: %1"
+
+msgid "Text copied to the clipboard"
+msgstr "Текстът е копиран в клипборда."
+
+msgid "The AI response contained invalid flashcard JSON."
+msgstr "Отговорът на AI съдържаше невалиден JSON за флашкарти."
+
+msgid "The AI response contained too many flashcards."
+msgstr "Отговорът на AI съдържаше твърде много флашкарти."
+
+msgid "The AI response did not contain any flashcards."
+msgstr "Отговорът на AI не съдържаше никакви флашкарти."
+
+msgid "The AI response did not contain valid flashcard data."
+msgstr "Отговорът на AI не съдържаше валидни данни за флашкарти."
+
+msgid "The built-in 'Translate' will save its result as an annotation and show it in a small overlay."
+msgstr "Вграденото действие 'Превод' ще запази резултата си като анотация и ще го покаже в малко наслагване."
+
+msgid "The handler for %1 was not found. Please ensure the handler exists in api_handlers directory."
+msgstr "Обработчикът за %1 не беше намерен. Моля, уверете се, че обработчикът съществува в директорията api_handlers."
+
+msgid "The model could not identify this book."
+msgstr "Моделът не успя да разпознае тази книга."
+
+msgid "Thinking ..."
+msgstr "Мислене ..."
+
+msgid "This book's text cannot be read from the file manager. Open the book and use Identify This Book."
+msgstr "Текстът на тази книга не може да бъде прочетен от файловия мениджър. Отворете книгата и използвайте „Идентифициране на тази книга“."
+
+msgid "This button creates a quick note with highlighted text."
+msgstr "Този бутон създава бърза бележка с маркирания текст."
+
+msgid ""
+"This file is %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Are you sure you want to open it?\n"
+"\n"
+"Opening big files may take some time."
+msgstr ""
+"Този файл е %2:\n"
+"\n"
+"%1\n"
+"\n"
+"Сигурни ли сте, че искате да го отворите?\n"
+"\n"
+"Отварянето на големи файлове може да отнеме време."
+
+msgid "This is a custom prompt"
+msgstr "Това е персонализирана подкана"
+
+msgid "This prompt acts as a book-aware dictionary for the highlighted text, to a word or phrase."
+msgstr "Този промпт служи като речник, съобразен с книгата, за отбелязания текст – до отделна дума или фраза."
+
+msgid "This prompt analyzes the grammar of the highlighted text, providing a detailed explanation of its structure and any grammatical errors."
+msgstr "Тази подкана анализира граматиката на маркирания текст, като предоставя подробно обяснение на структурата му и евентуални граматически грешки."
+
+msgid "This prompt analyzes the vocabulary of the highlighted text, identifying complex words and providing definitions, synonyms, and usage examples."
+msgstr "Тази подкана анализира лексиката на маркирания текст, като идентифицира сложни думи и предоставя определения, синоними и примери за употреба."
+
+msgid "This prompt creates a structured system for generating context-aware definitions of words or phrases from literature by analyzing the highlighted term within its surrounding text to provide nuanced explanations that capture both literal meaning and contextual significance."
+msgstr "Тази подкана създава структурирана система за генериране на контекстно-зависими определения на думи или фрази от литература, като анализира маркирания термин в обграждащия го текст, за да предостави нюансирани обяснения, които улавят както буквалното значение, така и контекстуалната значимост."
+
+msgid "This prompt explains the highlighted text as if to a five-year-old, simplifying complex concepts into easily understandable terms."
+msgstr "Тази подкана обяснява маркирания текст, сякаш говори на петгодишно дете, като опростява сложните концепции до лесно разбираеми термини."
+
+msgid "This prompt explains the highlighted text in detail, ensuring clarity and understanding."
+msgstr "Тази подкана обяснява маркирания текст в детайли, като осигурява яснота и разбиране."
+
+msgid "This prompt extracts and lists the key points from the highlighted text, ensuring clarity and organization."
+msgstr "Тази подкана извлича и изброява ключовите точки от маркирания текст, като осигурява яснота и организация."
+
+msgid "This prompt generates a comprehensive Wikipedia-style article based on the highlighted text, ensuring factual accuracy and neutrality."
+msgstr "Тази подкана генерира изчерпателна статия в стила на Уикипедия въз основа на маркирания текст, като осигурява фактическа точност и неутралност."
+
+msgid "This prompt provides a detailed historical context for the highlighted text, explaining its significance and background."
+msgstr "Тази подкана предоставя подробен исторически контекст за маркирания текст, като обяснява неговото значение и предистория."
+
+msgid "This prompt simplifies the highlighted text to make it easier to understand."
+msgstr "Тази подкана опростява маркирания текст, за да го направи по-лесен за разбиране."
+
+msgid "This prompt summarizes the highlighted text, capturing its main points and essential details."
+msgstr "Тази подкана обобщава маркирания текст, като улавя основните му точки и съществените подробности."
+
+msgid "This prompt translates the highlighted text to another language."
+msgstr "Тази подкана превежда маркирания текст на друг език."
+
+msgid "Timeline"
+msgstr "Хронология"
+
+msgid "Tip: enter user/repo for a fork (main branch) or user/repo@branch for a specific branch or tag."
+msgstr "Съвет: въведете потребител/репо за форк (основен клон) или потребител/репо@клон за конкретен клон или таг."
+
+msgid "Title"
+msgstr "Заглавие"
+
+msgid "Title or author metadata is missing or incomplete, so the AI result may be unreliable. Use Identify (AI) to set it first."
+msgstr "Метаданните за заглавие или автор липсват или са непълни, затова резултатът от AI може да е ненадежден. Използвайте „Разпознай (AI)“, за да ги зададете първо."
+
+msgid ""
+"To import in AnkiDroid, select the TSV file at:\n"
+"%1\n"
+"\n"
+"Set the separator to Tab, choose the Basic note type, map field 1 to Front and field 2 to Back, then choose a deck and import. The file has no header row; each row is one card."
+msgstr ""
+"За да импортирате в AnkiDroid, изберете TSV файла на:\n"
+"%1\n"
+"\n"
+"Задайте разделител Tab, изберете типа бележка Basic, съпоставете поле 1 с Front и поле 2 с Back, след което изберете колода и импортирайте. Файлът няма заглавен ред; всеки ред е една карта."
+
+msgid "To-Do / Action Items"
+msgstr "Задачи / Действия"
+
+msgid "Too many tool-call rounds; aborting."
+msgstr "Твърде много цикли на извикване на инструменти; прекъсване."
+
+msgid "Tool call did not include id."
+msgstr "Извикването на инструмент не включва id."
+
+msgid "Tool call did not include search keywords."
+msgstr "Извикването на инструмент не включва ключови думи за търсене."
+
+msgid "Translate"
+msgstr "Превод"
+
+#. @translators Button text: translates the book description with AI. Keep it short.
+msgid "Translate (AI)"
+msgstr "Превод (AI)"
+
+msgid "Translates the book description with AI."
+msgstr "Превежда описанието на книгата с помощта на AI."
+
+msgid "Translation"
+msgstr "Превод"
+
+msgid "Type your question here"
+msgstr "Въведете въпроса си тук"
+
+msgid "Type your question here..."
+msgstr "Въведете въпроса си тук..."
+
+msgid "URL: %1"
+msgstr "URL: %1"
+
+msgid "Unknown Author"
+msgstr "Неизвестен автор"
+
+msgid "Unknown Title"
+msgstr "Неизвестно заглавие"
+
+msgid "Unknown error"
+msgstr "Неизвестна грешка"
+
+msgid "Unknown search tool: %1"
+msgstr "Неизвестен инструмент за търсене: %1"
+
+msgid "Unsupported API protocol."
+msgstr "Неподдържан API протокол."
+
+msgid "Update"
+msgstr "Актуализирай"
+
+msgid ""
+"Usage Tips\n"
+"\n"
+"Select:\n"
+"Highlight text (or a word) in the book, then press [AI assistant] in the poped up menu.\n"
+"\n"
+"Long Press:\n"
+"- On a Prompt Button: Add to the highlight menu.\n"
+"- On a highlight menu button to remove it.\n"
+"- On the Close button to go back to the book in 1 step.\n"
+"\n"
+"Very-Long Press (over 3 seconds):\n"
+"On a single word in the book to show the highlight menu (instead of the dictionary).\n"
+"\n"
+"Multi-Swipe (e.g., %1, %2, %3):\n"
+"On the result dialog to close (as the Close button is far to reach).\n"
+msgstr ""
+"Съвети за използване\n"
+"\n"
+"Избор:\n"
+"Маркирайте текст (или дума) в книгата, след което натиснете [AI assistant] в появилото се меню.\n"
+"\n"
+"Продължително натискане:\n"
+"- Върху бутон за подкана: добавяне в менюто за маркиране.\n"
+"- Върху бутон от менюто за маркиране, за да го премахнете.\n"
+"- Върху бутона Затваряне, за да се върнете към книгата с 1 стъпка.\n"
+"\n"
+"Много продължително натискане (над 3 секунди):\n"
+"Върху отделна дума в книгата, за да се покаже менюто за маркиране (вместо речника).\n"
+"\n"
+"Множествено плъзгане (напр. %1, %2, %3):\n"
+"Върху диалоговия прозорец с резултата, за да го затворите (тъй като бутонът Затваряне е твърде далеч).\n"
+
+#. @translators: 'Translate' is a built-in function
+msgid "Use AI Assistant for 'Translate'"
+msgstr "Използване на ИИ асистента за „Превод“"
+
+#. @translators Settings option. "Recap" is a brief spoiler-free summary of what was already read. Keep consistent with "Recap" / "AI Recap" elsewhere.
+msgid "Use Book Text for X-Ray and Recap"
+msgstr "Използване на текста на книгата за X-Ray и резюме"
+
+msgid "Use web search"
+msgstr "Използване на уеб търсене"
+
+msgid "User:"
+msgstr "Потребител:"
+
+msgid "Version Info"
+msgstr "Информация за версията"
+
+msgid "View"
+msgstr "Преглед"
+
+msgid "Vocabulary"
+msgstr "Лексика"
+
+#. @translators Button text: adds the word to the Vocabulary Builder. Keep it short.
+msgid "Vocabulary Builder"
+msgstr "Vocabulary Builder"
+
+msgid "Waiting for the model ..."
+msgstr "Изчакване на модела ..."
+
+msgid "Web Search"
+msgstr "Уеб търсене"
+
+msgid "Web Search %1 %2"
+msgstr "Уеб търсене %1 %2"
+
+msgid "WebSearch API"
+msgstr "WebSearch API"
+
+#. @translators term_xray section headers
+#. @translators term_xray: "What It Is" section header
+msgid "What It Is"
+msgstr "Какво представлява"
+
+#. @translators Explanation for the book-text option. "Recap" is a brief spoiler-free summary of what was already read.
+msgid "When enabled, the Recap and X-Ray features automatically include the book text up to your current reading position as context. This only affects book-level features, not the highlight-menu prompts, and significantly increases token usage."
+msgstr "Когато е включено, функциите Резюме и X-Ray автоматично добавят текста на книгата до текущата ви позиция за четене като контекст. Това засяга само функциите на ниво книга, но не и промптите в менюто за маркиран текст, и значително увеличава изразходването на токени."
+
+#. @translators xray Re-immersion sub-fields
+msgid "Where the action stopped:"
+msgstr "Къде спря действието:"
+
+msgid "Wikipedia"
+msgstr "Уикипедия"
+
+msgid "Word Form & Lemma"
+msgstr "Словоформа и лема"
+
+msgid "Word Origin"
+msgstr "Произход на думата"
+
+msgid "Write a question"
+msgstr "Напишете въпрос"
+
+msgid "Write an answer"
+msgstr "Напишете отговор"
+
+msgid "Write quick notes here"
+msgstr "Напишете бързи бележки тук"
+
+msgid "X-Ray"
+msgstr "X-Ray"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "You have just started this book (less than 3% finished). It may be better to start reading first. Do you still want an AI recap?"
+msgstr "Току-що започнахте тази книга (завършени под 3%). Може би е по-добре първо да започнете да четете. Все още ли искате AI резюме?"
+
+msgid "Your API key"
+msgstr "Вашият API ключ"
+
+msgid "Your own prompts defined in the configuration file"
+msgstr "Вашите собствени промпти, дефинирани в конфигурационния файл."
+
+msgid "archive is not a valid assistant.koplugin package"
+msgstr "Архивът не е валиден пакет assistant.koplugin"
+
+msgid "branch, tag, user/repo or user/repo@branch"
+msgstr "клон, таг, потребител/репо или потребител/репо@клон"
+
+msgid "configuration.lua: model providers are invalid."
+msgstr "configuration.lua: доставчиците на модели са невалидни."
+
+msgid "e.g. google/gemini-3.0-flash-exp:free"
+msgstr "напр. google/gemini-3.0-flash-exp:free"
+
+msgid "fetchJSON: failed to parse returned data"
+msgstr "fetchJSON: неуспешно разчитане на върнатите данни"
+
+msgid "invalid repository or branch/tag"
+msgstr "невалидно репо или клон/таг"

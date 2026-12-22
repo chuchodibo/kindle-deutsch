@@ -1,0 +1,10 @@
+# Large caches & intermediate build outputs (rebuilt by build/ scripts)
+data/cache/
+data/lexicon/lexicon.jsonl
+data/lexicon/forms.tsv
+data/lexicon/gloss_compact.tsv
+build/books/texts/
+*.bak
+__pycache__/
+*.pyc
+.DS_Store
